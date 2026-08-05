@@ -1,0 +1,90 @@
+# Dispel Preservation Project
+
+**We are hunting the lost media of _Dispel_ (디스펠)** — the 2000 Korean action-RPG by **Abalon Studio** / **E2Soft** — and documenting everything about the game with verifiable sources.
+
+## 🎯 #1 target: the lost English demo
+
+| | |
+|---|---|
+| File | **`Dispel_Eng_Demo.exe`** (`Dispel_Eng_D...` on the listing) |
+| Size / date | **349 MB**, uploaded **2001-09-25** |
+| Origin | E2Soft's download system, id **`demo00013`** [E2-LIST-0202] |
+| Downloads | 174 by 2001-12 → **1,093 by 2003-10** (7 archived snapshots [E2-LIST-CURVE]) — over a thousand people had it |
+| Why it matters | Dispel was signed to **Acclaim** for a Western release that never shipped [E2-HIS] — this demo is likely the **only English build ever made** [OG-RU] |
+| Why it's not on the Internet Archive | download sat behind a member login; the crawler saw only a login alert [E2-GATE] and 404s [E2-DEMO404] — full proof: [`research/wayback-e2soft.md`](research/wayback-e2soft.md) |
+| Status | ❌ **LOST** — zero trace on the indexable web after exhaustive sweeps ([`research/dead-ends.md`](research/dead-ends.md)) |
+
+**Also missing:** the sibling demos from the same 2001-09-25 batch (Droiyan 2 EN · War of Mirror EN/KR · Samguk Tongil) · IDG's promo video `dispel.avi` · Korean patches **1.22 / 1.23 / 1.40** · the official ad video **`dispel_ad4.zip`** · press kits from **TGS/E3/ECTS 2000** · the Korean **big box**. Full list: [`lost-media/`](lost-media/README.md).
+
+## 📣 Do you have any of this?
+
+You may have it **on an old HDD, CD-R, or magazine cover disc** without realising it is now lost media. If any name above rings a bell — **[open an issue](../../issues)** or see [CONTRIBUTING](CONTRIBUTING.md). Even "I remember downloading it" helps.
+
+| | |
+|---|---|
+| 🇰🇷 **한국어** | **아발론/E2소프트**의 《디스펠》 **영문 데모(349MB, 2001-09-25)**, 한국어 패치 1.40, **콜로세움 베타 CD(디스펠 멀티 베타시디)** 또는 그 밖의 미공개 빌드를 찾고 있습니다. 옛 CD나 하드에 있다면 연락 주세요. |
+| 🇬🇧 **English** | We seek the lost **Dispel English demo** (349 MB, 2001), a clean copy of the **Colosseum beta CD**, and any unreleased build — esp. from ex-**Abalon/E2Soft/Acclaim** staff. |
+| 🇵🇱 **Polski** | Szukamy zaginionego **dema Dispel** (349 MB, 2001), sprawnej kopii **bety Colosseum** i wszelkich niewydanych buildów. Masz stare płyty? Odezwij się. |
+| 🇷🇺 **Русский** | Ищем утерянную демоверсию **«Чернокнижника» (Dispel)** и бета-сборки. |
+| 🇹🇼 **中文** | 我們正在尋找《**神鬼戰將**》(Dispel) 已佚失的試玩版與測試版。 |
+| 🇬🇷 **Ελληνικά** | Το Dispel είχε συμβόλαιο εξαγωγής και για την **Ελλάδα** — παλιά περιοδικά PC/demo CD του 2001 ίσως βοηθήσουν. |
+
+*(Regional titles are sourced in [`docs/versions.md`](docs/versions.md).)*
+
+## What we have vs. what's lost
+
+| Artifact | Status |
+|---|---|
+| Full game — **we hold 5 languages** (PL, KR, TW, RU, ES) [OWNER] + archive.org/Redump mirrors | ✅ |
+| **Dispel Colosseum** (multiplayer) — retail CD documented, MD5 manifest, official credits recovered from disc | ✅ [DISCS] |
+| Patches — we have **PL 1.42/1.43/1.44 · KR 1.31/1.41/1.42 · RU 1.01** [OWNER] (+ Wayback copies [E2-PATCHES]) | ✅ |
+| **Trailers** — KR 1999 cover-CD video + PL "Prolog" (recovered on YouTube); FMVs on our discs | ✅ |
+| Official site, art, patches 1.31–1.42 | ♻️ recoverable from Wayback |
+| **English demo `demo00013`** | ❌ **LOST — primary target** |
+| **Colosseum beta CD v1.0** (multiplayer-expansion beta — the known copy is an aged CD-R, no longer readable; **we now hunt a second copy** — test discs went to multiple owners) | ⚠️ |
+| KR patch **1.40** · `dispel.avi` · press kits · KR big box | ❌ lost / wanted |
+
+Details: [`found-media/`](found-media/README.md) · dashboard: [`research/README.md`](research/README.md).
+
+## What is *Dispel*?
+
+An isometric Diablo-like ARPG (continent **DMAN**, hero **Adon** vs Pope **Piachi**; ~120-spell **morality system**) [E2-SITE]. Korea 2000 [GMECA-REV]; shown at **TGS, E3 1999/2000 and DIFECA 2000**, with an E2Soft company booth at **ECTS 2000** [AB-NEWS-2000] [E2-HIS] [DIFECA-2000]; exported to **PL/RU/ES/TW** (contracts also GR/CN) [E2-HIS]; multiplayer expansion **Colosseum** mailed free to registered owners (2001) [NAMU]. Full story: [`docs/`](docs/game.md).
+
+## Provenance policy
+
+Every claim carries a tag like **[E2-HIS]** resolving in the **[source registry](research/sources.md)** (exact URL + retrieval date). Inferences are marked as inferences; dead ends are documented in [`research/dead-ends.md`](research/dead-ends.md). If a claim has no source, it says so.
+
+## Repository map
+
+```
+docs/          game · developers · credits · versions · timeline · exhibitions · catalog
+lost-media/    dossiers on each missing artifact
+found-media/   what we hold + manifests (MD5) + Wayback-recoverable items
+research/      dashboard · source registry · search log · dead ends · leads ·
+               manual tasks & outreach drafts · keyword registry ·
+               community & institutions · coverdisc corpus · marketplaces
+tools/         zero-dependency Python: Wayback CDX/grab, ISO remote reader, probes
+assets/        recovered images + inventory
+```
+
+## Credits & license
+
+Thanks to **Anakin** (Colosseum retail + its beta CD) and every contributor. Docs licensed **CC BY-SA 4.0** ([LICENSE](LICENSE)); *Dispel* and its assets remain property of their rights holders — this is a non-commercial preservation effort and **no game binaries are hosted here**.
+
+<!-- Citations — registry: research/sources.md -->
+[E2-LIST-0202]: research/sources.md#e2-list-0202
+[E2-LIST-0310]: research/sources.md#e2-list-0310
+[E2-LIST-0206]: research/sources.md#e2-list-0206
+[E2-LIST-CURVE]: research/sources.md#e2-list-curve
+[E2-GATE]: research/sources.md#e2-gate
+[E2-DEMO404]: research/sources.md#e2-demo404
+[E2-HIS]: research/sources.md#e2-his
+[E2-SITE]: research/sources.md#e2-site
+[AB-NEWS-2000]: research/sources.md#ab-news-2000
+[GMECA-REV]: research/sources.md#gmeca-rev
+[OG-RU]: research/sources.md#og-ru
+[NAMU]: research/sources.md#namu
+[DISCS]: research/sources.md#discs
+[DIFECA-2000]: research/sources.md#difeca-2000
+[OWNER]: research/sources.md#owner
+[E2-PATCHES]: research/sources.md#e2-patches

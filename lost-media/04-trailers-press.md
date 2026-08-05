@@ -1,0 +1,65 @@
+# Trailers, videos, show materials & press
+
+Moving-image and promo material for *Dispel* is a valuable secondary target — trailers, show-floor footage, press kits and magazine coverage often survive outside the developer's own servers. The game's show history is now **confirmed from primary sources** (TGS · E3 · London ECTS [AB-NEWS-2000] [E2-HIS]), which makes these artifacts concrete, dateable targets. Source IDs resolve in the [source registry](../research/sources.md).
+
+## Known / suspected items
+
+| Item | Status | Evidence / notes |
+|---|---|---|
+| **PC파워진 1999-09 cover-CD Dispel video** | ✅ **RECOVERED** (2026-07-27) | *"Dispel - First Trailer - PC POWER ZINE September 1999"* on YouTube (Fureksu Clips, 3:06) [YT-TRAILERS] — matches the cover-CD video documented by [KGMA]. Disc-side provenance recovered 2026-08-05: the video lived under **`CDROM\DEMO\DISPEL\DISPEL_…`** and played via the disc's `EYE.exe` viewer (magazine's own instructions page, PC파워진 1999-09 p.121 [KGMA]). **Next:** archive the video bytes. *(Uploader closed as a lead 2026-08-05, owner's call — nothing more to obtain; context → private P8.)* |
+| **Polish "Prolog" cinematic trailer** (PC World Komputer jubilee, 2001) | ✅ **RECOVERED** (2026-07-27) | two YouTube uploads [YT-TRAILERS]; first-party context: PC World Komputer's jubilee issue is the stated origin per r/DispelRPG [YT-TRAILERS]. **Next:** archive both uploads; hunt the jubilee set on Polish second-hand markets — an archived Allegro auction titled it a **"4-CD"** set *(count from the listing title only — unverified; the archiwum page itself now redirects to live search, checked 2026-08-02 — but live Allegro currently shows **4 offers of the PL edition, from ~99 zł**)*. |
+| **IDG CyberJoy promo videos** (PL, Mar–Apr 2001): `dispel.avi` (43,984,978 B) · `dispelsshow.zip` (10,336,735 B) · `dispel.zip` / `prolog.zip` | ✅ **content likely recovered** / ❓ original bytes wanted | archived 2001 listing gives exact filenames/sizes [IDG-CYBERJOY]. `prolog.avi` → the recovered "Prolog" trailer; **the `dispel` preview surfaced 2026-08-02 as ["Dispel - zapowiedź gry" (2:01) on YouTube](https://www.youtube.com/watch?v=NJmSAgeBEo0)** [YT-TRAILERS] — title matches PC World's download page verbatim. For hash-grade originals: origin server dormant (522, not NXDOMAIN; 2026-07-30) — poll + ask IDG Poland / the maintainer of the archived fansite [dispel.cba.pl](http://web.archive.org/web/20180307004425/http://dispel.cba.pl/) *(address → private P6)* |
+| In-game FMV / intro movies | ✅ **we hold them first-hand** | on our PL CD2 [DISCS]: `Opening.avi` 41,137,756 B · `Credit.avi` 19,931,136 B · `E2Logo.avi` 4,527,934 B + `Prologue\` slideshow (wav + 6 bmp). Note: IDG's promo files (`dispel.avi` 43,984,978 B / `prolog.avi` 57,230,432 B [IDG-CYBERJOY]) have **different sizes** → separate encodes, still unrecovered |
+| **Official ad video `dispel_ad4.zip`** (13,089 KB) — *identified 2026-08-04* | ❌ **Lost** | the file behind abalonet.com's English "download" banner [AB-CDX]; the HelleS fan-guild download page names it *"디스펠 광고 버전 동영상"* and gives the size [HELLES-DL]; Wayback holds the URL **only as 404** (May & Oct 2000); no `ad1–3` siblings captured [AD-VIDEO]. Could match one of the recovered YouTube videos — compare content if bytes ever surface |
+| Official trailer (web, E2Soft `down02` movie category) — *swept 2026-08-05* | ❓ narrowed to **one candidate id** | the movie 자료실's only archived listing pages show **no Dispel row** (page 1 = Wanggun/WW2/Excalibug; page 2 never archived) [E2-DL-LISTS]. **`movie00006` — the library's oldest id, uploaded before 2001-09-25 — is unidentified** (handler = login gate); *if a Dispel video sat in the system, it is this id (inference)*. Gamemeca's parallel movie wing (single 2001-05 snapshot) also shows no Dispel row; its storage FTP **`ftp.gamemeca.com/gamemovie/`** was never crawled — exact-path ask for Zeus Media [GMECA-LIB] |
+| **TGS (Mar, ~1999) materials** | ❓ Wanted | show confirmed: *"3월 동경 게임쇼 출품"* [AB-NEWS-2000]; JP press/show dailies may have covered it |
+| **E3 (May, ~1999) materials** | ❓ Wanted | show confirmed: *"5월 LA에서 열린 E3쇼"* [AB-NEWS-2000]; US trade press may have an entry |
+| **ECTS press kit / preview disc** | ❓ Wanted — **high value** | standalone booth confirmed [E2-HIS]; Acclaim-era Western promo could carry a build or trailer. ⚠ note: per the on-site Korean report the booth's featured title was **World War 2**, Dispel unmentioned [GMECA-ECTS] |
+| **ECTS 2000 E2Soft booth photos** (`e2_4.jpg`, `e2_7.jpg`) — *identified 2026-08-05* | ❌ **Lost** (0 captures) | embedded on Gamemeca's pavilion page; the booth also drew **BBC/European TV** after the insignia incident — broadcast archives may hold footage [GMECA-ECTS] |
+| **ECTS 2000 Korea-pavilion video** `korea.asf` — *identified 2026-08-05* | ❌ **Lost** (mms:// — never crawlable) | `mms://media.gamemeca.com/256/ects/korea.asf`; ask Zeus Media/Gamemeca for server backups [GMECA-ECTS] |
+| **Acclaim promo material** | ❓ Wanted | contract confirmed [E2-HIS]; no Acclaim-side artifact located yet — press releases, catalogues, sell-sheets |
+| **DIFECA 2000 booth photos/coverage** (Aug 2000, SETEC Seoul) — *show found 2026-08-04* | ❓ Wanted | Abalon booth confirmed by the devs themselves [DIFECA-2000] [HELLES-13QA]; the HelleS guild met at the booth (meetup + ticket posts archived) [DIFECA-2000] — no booth photo is documented anywhere; the guild's own galleries were never image-archived. Korean press coverage = Naver News Library task |
+| Launch-event materials (용산/여의도, Seoul) | ❓ Unknown | events confirmed [AB-NEWS-2001] |
+| Magazine previews/reviews | ✅ **fully indexed 2026-08-05** | **every known Korean print appearance (1998-12 → 2003) with viewer links: [`press-coverage.md`](../research/press-coverage.md)** [KGMA] — incl. all pre-release previews, the making-of series, beta reports, ads, and the Colosseum review |
+| **English character-art set** (bilingual-named `.bmp/.gif` portraits: Yass Hen, Razkel, Kasra Aesh, White Dragon…) — *identified 2026-08-05* | ❌ **Lost** | the EN minisite's `/character/` directory listing survives, **the art files have 0 captures** [E2-ENG]. Zeus-ask item |
+| Screenshots / official art | ♻️ Partially recoverable | 27 images + site art [IMG-CDX] [E2-SITE]; EN `steel/game1–7-s.gif` thumbnails @200 — see [`../found-media/wayback-recoverable.md`](../found-media/wayback-recoverable.md) |
+
+## Where to look
+
+- **Korea Game Magazines Archive** [KGMA] — ask the curator about the **PC파워진 1999-09 cover-CD** and any 2000–2001 Dispel coverage/discs.
+- **E2Soft "movie" download category** — enumerate `down02` IDs in the archive ([tools](../tools/README.md)).
+- **Auction sites for press kits** (ECTS/E3/TGS, Acclaim) — watch-list in [`../research/marketplaces.md`](../research/marketplaces.md); Japanese venues (Yahoo Auctions, Suruga-ya) are strongest for show-era promo.
+- **YouTube / Vimeo / Nico Nico / Korean portals** — old Korean PC-game ads, show-floor footage.
+- **Print press scans** — retro game-magazine scan communities (KR/JP/EU/US); a dated show report would also pin the TGS/E3/ECTS years.
+
+## What counts as a find
+
+Even low-value-looking items help: a 10-second TV advert, a booth photo showing a monitor running Dispel, a magazine half-page preview, or a screenshot not present on the archived site. Log anything in [`../research/search-log.md`](../research/search-log.md).
+
+<!-- Citations — registry: ../research/sources.md -->
+[AD-VIDEO]: ../research/sources.md#ad-video
+[E2-ENG]: ../research/sources.md#e2-eng
+[GMECA-ECTS]: ../research/sources.md#gmeca-ects
+[DIFECA-2000]: ../research/sources.md#difeca-2000
+[HELLES-13QA]: ../research/sources.md#helles-13qa
+[AB-BOARD]: ../research/sources.md#ab-board
+[AB-CDX]: ../research/sources.md#ab-cdx
+[HELLES-DL]: ../research/sources.md#helles-dl
+[E2-LIST-0202]: ../research/sources.md#e2-list-0202
+[E2-SITE]: ../research/sources.md#e2-site
+[E2-HIS]: ../research/sources.md#e2-his
+[AB-NEWS-2000]: ../research/sources.md#ab-news-2000
+[AB-NEWS-2001]: ../research/sources.md#ab-news-2001
+[GMECA-REV]: ../research/sources.md#gmeca-rev
+[KGMA]: ../research/sources.md#kgma
+[MOBY]: ../research/sources.md#moby
+[NAMU]: ../research/sources.md#namu
+[IA-DPL]: ../research/sources.md#ia-dpl
+[IMG-CDX]: ../research/sources.md#img-cdx
+[YT-TRAILERS]: ../research/sources.md#yt-trailers
+[PCW-FTP]: ../research/sources.md#pcw-ftp
+[IDG-CYBERJOY]: ../research/sources.md#idg-cyberjoy
+[DISCS]: ../research/sources.md#discs
+[LOG]: ../research/sources.md#log
+[E2-DL-LISTS]: ../research/sources.md#e2-dl-lists
+[GMECA-LIB]: ../research/sources.md#gmeca-lib

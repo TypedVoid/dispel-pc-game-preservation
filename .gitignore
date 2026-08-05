@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# PRIVATE: personal data, contact details, first-hand conversation logs.
+# Never commit or publish this folder.
+private/
+
+# Tool output / scratch
+tools/output/
+*.log
+.DS_Store
+Thumbs.db
+
+# Large recovered binaries should NOT be committed to git.
+# Track them with checksums/manifests instead (see found-media/).
+*.exe
+*.zip
+*.rar
+*.7z
+*.iso
+*.bin
+*.cab
+*.avi
+*.mpg
+*.mpeg
+*.wmv
+# ...but DO keep small recovered images/screenshots under assets/
+!assets/**/*.jpg
+!assets/**/*.gif
+!assets/**/*.png

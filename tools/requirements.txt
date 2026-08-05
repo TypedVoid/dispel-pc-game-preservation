@@ -1,0 +1,12 @@
+# The Dispel tools are intentionally ZERO-DEPENDENCY: they use only the Python 3
+# standard library, so anyone who finds this repo can run them with a bare
+# `python` install (3.7+), on any OS, with no `pip install` step.
+#
+# Nothing is required here. This file exists only to document that fact and to
+# hold OPTIONAL niceties you may install if you want them:
+#
+#   requests        # friendlier HTTP (the scripts use urllib and do not need it)
+#   tqdm            # progress bars for wayback_grab.py on large --images runs
+#
+# To install the optional extras:
+#   pip install requests tqdm
