@@ -29,14 +29,14 @@ The official product pages survive on the Internet Archive under both `e2soft.co
 
 **Mythology (from the official prologue; © E2Soft/Abalon, paraphrased):** the gods created DMAN and its people, who turned to war. The destruction-god **Harass** (하라스) descended to slaughter humanity; the creation-god **Bara** (바라) opposed him and the gods split into warring camps. The power-god **Gid** (기드) forged colossal stone giants, the **Galgadol** (갈가돌); in answer **Hallom** (할롬), Bara's son and god of dreams, created **dragons**. Riding a white dragon, Hallom felled Harass, who was **sealed** on DMAN. Mourning the dead, Bara raised the paradise **Elohim** (엘로힘) and departed — but Harass foretold his return when mankind again filled the world.
 
-**Main plot:** the hero **Adon** (아돈) of Daemonlon rises against a tyrannical **Pope** who declares mass heresy, allying with the resistance leader and dragon-summoner **Shem** (쉠). The **final boss is Pope Piachi** (교황 피아치). *(Foreign localizations garble these names — the Russian description renders them "Piatstsi", "DVAN(E)", "DIMONLON" [OG-RU]; the Spanish thread spells the continent "Dman" [ABSOC]; the Korean spellings above are canonical.)*
+**Main plot:** the hero — **named "Adon" (아돈) in the pre-release materials, but in the shipped game the player names the character at creation** [OWNER]; the name occurs nowhere in the retail data files [GAMEDATA] — of Daemonlon rises against a tyrannical **Pope** who declares mass heresy, allying with the resistance leader and dragon-summoner **Shem** (쉠). The **final boss is Pope Piachi** (교황 피아치). *(Foreign localizations garble these names — the Russian description renders them "Piatstsi", "DVAN(E)", "DIMONLON" [OG-RU]; the Spanish thread spells the continent "Dman" [ABSOC]; the Korean spellings above are canonical.)*
 
 Story chapters on the site are titled e.g. **여명** ("Dawn") and a chapter set in the **Papal court** (교황청).
 
 ## Gameplay systems (confirmed) — sources: [E2-SITE] [NAMU]
 
 - **Morality ("Moral") system** — quest choices shift the hero good↔evil; good unlocks stronger **light magic**, evil stronger **dark magic**. Roughly **120 spells** total (~80 light, ~40 dark). (Story impact is modest.)
-- **Character creation** — gender / hair / class.
+- **Character creation** — **name** (the hero is player-named; "Adon" was only the pre-release/marketing name [E2-ENG] [GAMEDATA]), gender / hair / class.
 - **Weapon & armor "editor"** — an enhancement system: insert catalysts to upgrade gear; attempts can **fail and destroy the item**.
 - **Party / companions** — a fallen companion drops a **Soul Gem** (소울젬), revived at a **Resurrection Altar** (부활의 제단), one per nation.
 - **Adventure skills** — Pickpocket, Haggle, Lockpick, Perception, Trapdisarm; town-to-town **commerce** with variable prices.
@@ -47,7 +47,7 @@ Story chapters on the site are titled e.g. **여명** ("Dawn") and a chapter set
 
 ## Cut content (developer-confirmed)
 
-- **The kingdom of DAEMONLON as a playable area.** The official **English feature page** describes it as the *first* area: *"first area called 'Daemonlon' Section contains dark and poisonous swamps take about 20 hours playtime"*, and the story page names **NAHASHI, "capital of DAEMONON"**, as hero Adon's destination [E2-ENG]. Era Korean press (May 1999) had described the same region as the humid poison-rainforest of the **final battle**, one of 4 planned "Sections" [KGMA] ([press timeline](../research/press-timeline.md)) — so the region migrated from *last* to *first* in the plans before being cut entirely. The shipped game's playable lands are **Aesh, Shereg and Yam** [OWNER] [E2-SITE]. *(Any build containing a Daemonlon/Nahashi area would be a pre-release find of the first order.)*
+- **The kingdom of DAEMONLON as a playable area.** *(Confirmed from the files themselves 2026-08-06: the string `DAEMONLON` occurs nowhere in the shipped game data — only `Aesh`, `Shereg`, `Yam` and their towns do [GAMEDATA].)* The official **English feature page** describes it as the *first* area: *"first area called 'Daemonlon' Section contains dark and poisonous swamps take about 20 hours playtime"*, and the story page names **NAHASHI, "capital of DAEMONON"**, as hero Adon's destination [E2-ENG]. Era Korean press (May 1999) had described the same region as the humid poison-rainforest of the **final battle**, one of 4 planned "Sections" [KGMA] ([press timeline](../research/press-timeline.md)) — so the region migrated from *last* to *first* in the plans before being cut entirely. The shipped game's playable lands are **Aesh, Shereg and Yam** [OWNER] [E2-SITE]. *(Any build containing a Daemonlon/Nahashi area would be a pre-release find of the first order.)*
 - **The 1998–99 proto-lore.** The first previews describe a different world: **"Satanas" (사타나스), five continents**, villain **Cloud Moss of the kingdom Bama**, 120 planned spells — all replaced by the shipped Dman/Harass cosmology by Feb 2000 [KGMA] ([press timeline](../research/press-timeline.md)).
 - **Sylph's Wing (실프의 날개)** — an item the developers *"wanted to put in, but couldn't due to circumstances"* — confirmed by Abalon staff themselves in a fan-recorded Q&A, Aug 2000 [HELLES-13QA].
 - **"Yam's Spooky Corn" event** — deleted per the official Patch 1.31 release notes [E2-PATCHES].
@@ -68,6 +68,7 @@ E2Soft/Abalon siblings include **Droiyan / Droiyan 2** (드로이얀), **Samguk 
 [E2-ENG]: ../research/sources.md#e2-eng
 [KGMA]: ../research/sources.md#kgma
 [OWNER]: ../research/sources.md#owner
+[GAMEDATA]: ../research/sources.md#gamedata
 [DIFECA-2000]: ../research/sources.md#difeca-2000
 [E2-SITE]: ../research/sources.md#e2-site
 [AB-SITE]: ../research/sources.md#ab-site

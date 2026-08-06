@@ -72,9 +72,18 @@ ADON  SHEM  Haras  Piachi
 "Ronin Galluc"  "Yass Hen"  "Razkel"  "Yabo Yamm"  "Abell Yamm"  "Verukus Yam"
 ```
 
+**Second family — the in-game spellings** (read out of the retail data 2026-08-06 [GAMEDATA]). These are *not* zero-hit terms: they can legitimately appear in fan walkthroughs, so treat a hit as a lead only with context. Use them for **file/string grepping** and for verifying a candidate build:
+
+```
+Casra Aesh  Palchen Mute  Gin Monen  Hak Milan  Hara Tume  Haren Galuc
+Bandal Frondo  Beron Sron  Bercuss Yam  Ivan Shen  Arob Sennu  Abel Yam
+```
+
+> **Note on ADON**: the pre-release/marketing hero name only — the shipped game lets the player name the hero, and the string is absent from retail data [GAMEDATA]. So `ADON` inside a build = **pre-release material**.
+
 ## 7. Korean lore terms
 
-`에쉬` (Aesh) · `쉐레그` (Shereg) · `얌` (Yam) · `드만` (DMAN continent) · `아돈` (Adon) · `교황 피아치` (Pope Piachi) · `야스헨` (Yass Hen) · `르와츠켈` (Razkel) · `실프의 날개` (cut item) · `부활의 제단` (Resurrection Altar) · `소울젬` (Soul Gem) · `갈가돌` (Galgadol) · `하라스` (Haras) · `엘로힘` (Elohim). *(Daemonlon's Korean form is unattested in our recovered-era texts — the cut land appears mainly in EN materials [E2-ENG].)*
+`에쉬` (Aesh) · `쉐레그` (Shereg) · `얌` (Yam) · `드만` (DMAN continent) · `아돈` (Adon — pre-release hero name) · `교황 피아치` (Pope Piachi) · `야스헨` (Yass Hen) · `르와츠켈` (Razkel) · `실프의 날개` (cut item) · `부활의 제단` (Resurrection Altar) · `소울젬` (Soul Gem) · `갈가돌` (Galgadol) · `하라스` (Haras) · `엘로힘` (Elohim). *(Daemonlon's Korean form is unattested in our recovered-era texts — the cut land appears mainly in EN materials [E2-ENG].)*
 
 ## 8. Events & programs
 
@@ -109,6 +118,7 @@ ADON  SHEM  Haras  Piachi
 [ALI213]: sources.md#ali213
 [AB-NEWS-EN]: sources.md#ab-news-en
 [E2-ENG]: sources.md#e2-eng
+[GAMEDATA]: sources.md#gamedata
 [DIFECA-2000]: sources.md#difeca-2000
 [GMECA-ECTS]: sources.md#gmeca-ects
 [AB-NEWS-2000]: sources.md#ab-news-2000

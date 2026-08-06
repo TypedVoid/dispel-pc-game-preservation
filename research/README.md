@@ -24,7 +24,7 @@ One page to orient a human. Updated **2026-08-05**. Every claim links to the [so
 | 4 | Press kits: ECTS 2000 / E3 1999-2000 / TGS ~1999; Acclaim-side papers | [04-trailers-press](../lost-media/04-trailers-press.md) |
 | 5 | KR big box (초회판: 2 art sheets + world map) — physical | [marketplaces](marketplaces.md) |
 | 6 | **`dispel_ad4.zip`** — official ad video, 13,089 KB (Wayback = 404 only; found 2026-08-04) | [04-trailers-press](../lost-media/04-trailers-press.md) |
-| 7 | **KR patches 1.22 / 1.23** — fully documented (sizes/dates/ids on E2Soft's own Gamemeca 자료실), bytes 0 captures (found 2026-08-05) | [patch matrix](../found-media/full-game-releases.md) |
+| 7 | **KR patches `patch.zip` (pre-1.22) / 1.22 / 1.23** — documented down to size + server timestamp on **E2Soft's own open directory** as well as the 자료실; all three uncrawled (2026-08-05/06) | [patch matrix](../found-media/full-game-releases.md) |
 | 8 | **ECTS 2000 E2Soft booth photos + pavilion video** (`e2_4/e2_7.jpg`, `korea.asf`) — named, unarchived (found 2026-08-05) | [04-trailers-press](../lost-media/04-trailers-press.md) |
 | 9 | **Pre-release builds**: the SP **1차 beta** (Jan–Feb 2000; documented in print, board = 401-only) + the **Colosseum beta v1.0** (known CD-R unreadable) | [03-beta](../lost-media/03-beta.md) |
 
@@ -38,6 +38,7 @@ One page to orient a human. Updated **2026-08-05**. Every claim links to the [so
 6. **People**: ex-Abalon 박정수 (→Wemade) [ETNEWS-PARK]; ex-Acclaim Bilger/Cousens/Jafrato/Ma/Suarez/Jackson [ACCLAIM-CORP]; Anakin's E2Soft acquaintance (ask Anakin); **NEW (2026-08-04): Zeus Media (E2Soft's corporate successor — Gamemeca 자료실 backups?) + era witnesses the HelleS guild master (→ private P1) & 달팽이 (beta circle; handle live on Naver 2018)** — [community.md](community.md).
 7. **Marketplace alerts**: KOBAY/Bunjang/Ruliweb 장터 (KR big box), Ruten 首發大盒版 big box (TW), Yahoo JP/Suruga-ya (press kits) — [marketplaces](marketplaces.md).
 8. **Lost Media Wiki entry** + **publish this repo** (the beacon is still local-only).
+9. **NEW (2026-08-06)**: ask Zeus Media for the 자료실 **database rows** (the `file_url` column would name the demo file even without bytes) [E2-OPENDIR]; settle whether a **KR magazine covermount of the full game** existed [YT-MINE]; contact **live KR/RU owners on YouTube**, the **KGMA operator** (physical 부록 CDs) and the **National Library of Korea** (deposit copies incl. discs) — [manual-tasks](manual-tasks.md).
 
 ## 🪦 Closed vectors
 
@@ -67,3 +68,5 @@ See **[dead-ends.md](dead-ends.md)** — 50+ checked-and-closed vectors (Wayback
 [INST-ARCH]: sources.md#inst-arch
 [ETNEWS-PARK]: sources.md#etnews-park
 [ACCLAIM-CORP]: sources.md#acclaim-corp
+[E2-OPENDIR]: sources.md#e2-opendir
+[YT-MINE]: sources.md#yt-mine

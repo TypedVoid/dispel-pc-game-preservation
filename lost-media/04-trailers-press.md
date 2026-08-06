@@ -17,6 +17,7 @@ Moving-image and promo material for *Dispel* is a valuable secondary target — 
 | **ECTS press kit / preview disc** | ❓ Wanted — **high value** | standalone booth confirmed [E2-HIS]; Acclaim-era Western promo could carry a build or trailer. ⚠ note: per the on-site Korean report the booth's featured title was **World War 2**, Dispel unmentioned [GMECA-ECTS] |
 | **ECTS 2000 E2Soft booth photos** (`e2_4.jpg`, `e2_7.jpg`) — *identified 2026-08-05* | ❌ **Lost** (0 captures) | embedded on Gamemeca's pavilion page; the booth also drew **BBC/European TV** after the insignia incident — broadcast archives may hold footage [GMECA-ECTS] |
 | **ECTS 2000 Korea-pavilion video** `korea.asf` — *identified 2026-08-05* | ❌ **Lost** (mms:// — never crawlable) | `mms://media.gamemeca.com/256/ects/korea.asf`; ask Zeus Media/Gamemeca for server backups [GMECA-ECTS] |
+| **Abalon Studio Flash splash `abalon.swf`** — *identified 2026-08-06* | ❌ **Lost** (0 captures) | the sole asset of `abalon.e2soft.com`, the studio's own splash page on E2Soft's server (live 2001-08-10 → 2002-07-23); the wrapper HTML survives, the animation does not [E2-OPENDIR] |
 | **Acclaim promo material** | ❓ Wanted | contract confirmed [E2-HIS]; no Acclaim-side artifact located yet — press releases, catalogues, sell-sheets |
 | **DIFECA 2000 booth photos/coverage** (Aug 2000, SETEC Seoul) — *show found 2026-08-04* | ❓ Wanted | Abalon booth confirmed by the devs themselves [DIFECA-2000] [HELLES-13QA]; the HelleS guild met at the booth (meetup + ticket posts archived) [DIFECA-2000] — no booth photo is documented anywhere; the guild's own galleries were never image-archived. Korean press coverage = Naver News Library task |
 | Launch-event materials (용산/여의도, Seoul) | ❓ Unknown | events confirmed [AB-NEWS-2001] |
@@ -38,6 +39,7 @@ Even low-value-looking items help: a 10-second TV advert, a booth photo showing 
 
 <!-- Citations — registry: ../research/sources.md -->
 [AD-VIDEO]: ../research/sources.md#ad-video
+[E2-OPENDIR]: ../research/sources.md#e2-opendir
 [E2-ENG]: ../research/sources.md#e2-eng
 [GMECA-ECTS]: ../research/sources.md#gmeca-ects
 [DIFECA-2000]: ../research/sources.md#difeca-2000

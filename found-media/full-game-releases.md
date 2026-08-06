@@ -36,9 +36,9 @@ The **full game** survives in several languages (unlike the English *demo*, whic
 
 | Patch | Lang | Status | Evidence / sources |
 |---|---|---|---|
-| *(pre-1.31 `patch.zip`)* | KR | ❓ mechanism attested, file never captured | old auto-download page `patch.bak` [E2-PATCHES] |
-| **1.22** | KR | ❌ **LOST as bytes — fully documented 2026-08-05**: `Patch122.zip`, **446 KB**, on Gamemeca's (E2Soft-run) 자료실 by **2000-05-24** (re-upload 06-10, id `gd502200000718`); also offered on the HelleS fansite (page captured, file not) | [GMECA-LIB] [HELLES-DL] |
-| **1.23** | KR | ❌ **LOST as bytes — fully documented 2026-08-05**: `Patch123.zip` / `디스펠 1.23패치.zip`, **447 KB**, on the 자료실 by **2000-05-27** (re-uploads 05-28/06-03/06-10/06-24); also on HelleS (idem). The guild's editor events reference "1.23 에디터" — 1.23 was the era's live version, mid-2000 | [GMECA-LIB] [HELLES-DL] |
+| *(pre-1.31 `patch.zip`)* | KR | ❌ **LOST — now dated**: the auto-download page `patch.bak` attested the mechanism [E2-PATCHES]; E2Soft's own directory index gives the file as **445k, server time 2000-05-23 19:07** — one day before 1.22, i.e. **the 1.2x that 1.22 superseded** | [E2-OPENDIR] [E2-PATCHES] |
+| **1.22** | KR | ❌ **LOST as bytes**: `Patch122.zip`, **446 KB**, on Gamemeca's (E2Soft-run) 자료실 by **2000-05-24** (re-upload 06-10, id `gd502200000718`); also offered on the HelleS fansite (page captured, file not). **2026-08-06:** the file is listed on **E2Soft's own server** too — `/dispel/dispatch/Patch122.zip`, 446k, **2000-05-24 12:39**, still present in the Jan-2002 index yet **never crawled** | [E2-OPENDIR] [GMECA-LIB] [HELLES-DL] |
+| **1.23** | KR | ❌ **LOST as bytes**: `Patch123.zip` / `디스펠 1.23패치.zip`, **447 KB**, on the 자료실 by **2000-05-27** (re-uploads 05-28/06-03/06-10/06-24); also on HelleS (idem). The guild's editor events reference "1.23 에디터" — 1.23 was the era's live version, mid-2000. **2026-08-06:** likewise on E2Soft's own server — `/dispel/dispatch/Patch123.zip`, 446k, **2000-05-27 20:29**, uncrawled | [E2-OPENDIR] [GMECA-LIB] [HELLES-DL] |
 | **1.31** | KR | ✅ **held** [OWNER] + Wayback 200 + **mirrored with checksums** ([mirror/](mirror/)): **614,912 B**, md5 `7c52f773…` — e2soft and HelleS copies **byte-identical**, and 614,912 B ≈ 601 KB matches Gamemeca's listing ⇒ **one 1.31 build; the earlier "574,761 B vs 601 KB" conflict was a CDX transfer-length artifact, resolved 2026-08-05**. Chronology: on the 자료실 **by 2000-07-04**; `patch131.zip` re-upload 2001-01-25 | notes record the **cut "Yam's Spooky Corn" event** [E2-PATCHES] [GMECA-LIB] [HELLES-DL] |
 | **1.40** | KR | ❌ **LOST** — sole Wayback capture is a **404** (`/patch/Patch140.exe`, 2001-04-17); superseded by 1.41 within ~9 days | [PATCH140] |
 | **1.41** | KR | ✅ **held** [OWNER] + Wayback 200 (e2soft + abalonet) | [E2-PATCHES] [AB-CDX] |
@@ -62,6 +62,7 @@ The **full game** survives in several languages (unlike the English *demo*, whic
 [HELLES-DL]: ../research/sources.md#helles-dl
 [E2-LIST-0202]: ../research/sources.md#e2-list-0202
 [E2-PATCHES]: ../research/sources.md#e2-patches
+[E2-OPENDIR]: ../research/sources.md#e2-opendir
 [E2-HIS]: ../research/sources.md#e2-his
 [AB-CDX]: ../research/sources.md#ab-cdx
 [GMECA-REV]: ../research/sources.md#gmeca-rev

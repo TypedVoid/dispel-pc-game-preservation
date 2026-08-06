@@ -44,7 +44,7 @@ Multiple independent sweeps (Korean web; file-search/FTP/Polish; China/Taiwan/Ru
 
 0. **The preservation community (highest probability).** The people who already saved the patches, ISOs and sites — see **[`../research/community.md`](../research/community.md)**: the Dispel **Discord** (the community's de-facto file stash [RDR-WIKI]), **butcherabsol** [GH-BUTCH], the Korean preservationist **mirubackup1** [IA-MIRU], **Doogi** [DOOGI], old-games.ru collectors [OG-RU]. Post a precise request citing `demo00013` / `Dispel_Eng_Demo.exe` / 349 MB / 2001-09-25.
 1. **Personal/collector storage** — ~484 downloads happened [E2-LIST-0202]; old HDDs, CD-Rs, backups. Korean retro communities are the door (DCInside lost-media gallery, cafes).
-2. **Magazine cover discs.** (a) **Korean**: the un-archived **PC파워진** 2001 cover-CDs — the one magazine that demonstrably covered Dispel [KGMA]; (b) **European, Acclaim-era angle** [E2-HIS]: UK/PL/ES/**GR** discs 2001–2002 — **the entire archived IA coverdisc corpus of the window (256 items) is now probed negative** (resumable ISO triage 2026-08-05; 14 packed items unprobeable — [tool](../tools/ia_coverdisc_triage.py)), so this sub-lane lives only in **discs IA doesn't hold** and physical collections. The archived PCGM/GamePia corpus was already negative earlier [LOG].
+2. **Magazine cover discs.** (a) **Korean**: the un-archived **PC파워진** 2001 cover-CDs — the one magazine that demonstrably covered Dispel [KGMA]; (b) **European, Acclaim-era angle** [E2-HIS]: UK/PL/ES/**GR** discs 2001–2004 — **the archived IA coverdisc corpus is now probed negative on both sides of the release window**: 256 items for 2001-09→2002-06 (2026-08-05) plus **170 items for 2002-07→2004-06, incl. 51 Spanish-language discs around the March-2003 ES release** (2026-08-06); 19 packed items unprobeable — [tool](../tools/ia_coverdisc_triage.py). This sub-lane therefore lives only in **discs IA doesn't hold** and physical collections. The archived PCGM/GamePia corpus was already negative earlier [LOG].
 3. **ECTS / E3 / TGS press kits & preview discs** — shows confirmed [AB-NEWS-2000] [E2-HIS]; Acclaim-era promo may carry the build or a trailer. Hunt auctions ([`../research/marketplaces.md`](../research/marketplaces.md)).
 4. **Split multi-part uploads** — 349 MB was huge for 2001; it may have been re-hosted split into RAR parts (`.rar/.r00…` or 50–100 MB `.001` chunks) on one-click hosts and linked from forums. No trace found yet [LOG].
 5. **Korean shareware/PDS mirrors & webhards** — 자료실 archives that mirrored E2Soft demos. Direct search is effectively impossible today (closed, login/본인인증-gated) — reachable only via Korean community members [LOG].
@@ -55,7 +55,13 @@ Multiple independent sweeps (Korean web; file-search/FTP/Polish; China/Taiwan/Ru
 
 Recovered 2026-08-05 from E2Soft's own English marketing site (built Aug 2000 for the export push): the **official English romanizations** any genuine English build would carry. Useful two ways — (a) grep a candidate file's strings, (b) search the web for pages that could only have come from someone who *played* it:
 
-> Kingdoms **DEAMONLON / DAEMONLON / DAEMONON** (all three spellings official), **AESH**, **YAMM/YAEM**, **SHEREG**, continent **DMAN**, capital **NAHASHI**; hero **ADON**, resistance leader **SHEM**, god **Haras**; characters **Shyas Hearon, Unkus Toom, Hera Toom, Haren Galluc, Jin Monan, Hak Millian, Bandal Pronto, Parchen Mute, Fredric Aesh, Kasra Aesh, Ronin Galluc, Yass Hen, Razkel**.
+> Kingdoms **DEAMONLON / DAEMONLON / DAEMONON** (all three spellings official), **AESH**, **YAMM/YAEM**, **SHEREG**, continent **DMAN**, capital **NAHASHI**; hero **ADON** *(pre-release name only — the shipped game lets the player name the hero)*, resistance leader **SHEM**, god **Haras**; characters **Shyas Hearon, Unkus Toom, Hera Toom, Haren Galluc, Jin Monan, Hak Millian, Bandal Pronto, Parchen Mute, Fredric Aesh, Kasra Aesh, Ronin Galluc, Yass Hen, Razkel**.
+
+**Second spelling family — the in-game one (added 2026-08-06)** [GAMEDATA]: the retail data files carry their own romanizations, which differ from the marketing site's. Grep candidates for **both**: *Casra Aesh · Palchen Mute · Gin Monen · Hak Milan · Hara Tume · Haren Galuc · Bandal Frondo* (plus, identical in both: *Fredric Aesh, Yass Hen, Nahashi, Aesh, Shereg, Dman, Shem, Haras*).
+
+**Two discriminators worth knowing when a candidate build appears** [GAMEDATA]:
+1. **`DAEMONLON` and `ADON` appear nowhere in retail data** — a build containing either is *pre-release by construction*, not a copy of the shipped game.
+2. **The UI is sprite-based** (`LOAD.spr`, `QUIT.spr`, `Menu\Loading.spr`, `inter\button\*`), so a genuine English build must carry **English UI sprites** — art that survives in no other release. Comparing those sprites against our KR/PL/RU/TW copies is the fastest authenticity test, and it is also why the English demo is not reconstructible from what we hold.
 
 **Web-footprint check (2026-08-05): every one of these unique strings returns *zero* results across indexed search** — no review, forum post, readme dump or listing describing the English build's contents has ever existed on the surviving web [LOG]. The demo's content vocabulary survives *only* on the developer's archived pages — which also means any future hit on these strings is a near-certain lead.
 
@@ -91,6 +97,7 @@ Daemonlon / Deamonlon / Nahashi
 
 <!-- Citations — registry: ../research/sources.md -->
 [E2-ENG]: ../research/sources.md#e2-eng
+[GAMEDATA]: ../research/sources.md#gamedata
 [AD-VIDEO]: ../research/sources.md#ad-video
 [E2-LIST-0202]: ../research/sources.md#e2-list-0202
 [E2-LIST-0310]: ../research/sources.md#e2-list-0310

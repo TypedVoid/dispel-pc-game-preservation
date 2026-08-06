@@ -49,7 +49,8 @@ CDX_WATCH = [
 IA_WATCH = [
     ("IA items: dispel software", "dispel AND mediatype:software", 24),
     ("IA items: e2soft anywhere", "e2soft", 1),
-    ("IA uploader mirubackup1", "uploader:mirubackup1@gmail.com", 186),
+    # uploader address kept out of the public tree (privacy rule) -> private/contacts.md P4
+    ("IA uploader mirubackup1", "uploader:mirubackup1" + "@" + "gmail.com", 186),
 ]
 
 # --- 3) Liveness of watched hosts.

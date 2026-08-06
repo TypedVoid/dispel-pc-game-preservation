@@ -1,7 +1,14 @@
+"""Repo consistency checker — run after every writing session (target: PROBLEMS: 0).
+
+Checks: source-tag <-> footer-def <-> sources.md anchor discipline, relative-link
+resolution, P-code cross-check against private/contacts.md, a privacy-token leak
+sweep over public files, and duplicate timeline dates.
+"""
 import os, re, sys, collections
 
 sys.stdout.reconfigure(encoding='utf-8', errors='replace')
-ROOT = r'D:\Projects\dispel-preservation-project'
+# repo root = parent of tools/ — derived, so renaming the workspace can't break it
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 problems = []
 warns = []
 
@@ -82,10 +89,27 @@ for path in sorted(md_files):
             problems.append('%s: P-code P%s referenced but not in private/contacts.md' % (rel, m.group(1)))
 
 # 3) privacy leak sweep (public files only)
-LEAK = re.compile(r'hanmail|@naver|ICQ|h9911266|lys7412|mrson@|fidealnie|jpdyson|youjongt|dydans2|이용성|catsp\.co\.kr', re.I)
-for path in sorted(md_files):
+# Generic patterns live here; the person-specific handles/names must NOT be written
+# into this public file (that would leak exactly what the rule protects) — they are
+# read from private/privacy-tokens.txt (git-ignored, one token per line, '#' = comment).
+LEAK_PATTERNS = [r'hanmail', r'@naver', r'@gmail', r'@e2soft\.com', r'\bICQ\b']
+tokens_file = os.path.join(ROOT, 'private', 'privacy-tokens.txt')
+if os.path.exists(tokens_file):
+    for line in open(tokens_file, encoding='utf-8'):
+        line = line.split('#')[0].strip()
+        if line:
+            LEAK_PATTERNS.append(re.escape(line))
+else:
+    warns.append('private/privacy-tokens.txt missing — only generic privacy patterns checked')
+LEAK = re.compile('|'.join(LEAK_PATTERNS), re.I)
+scan_files = md_files + [os.path.join(ROOT, 'tools', f)
+                         for f in os.listdir(os.path.join(ROOT, 'tools'))
+                         if f.endswith('.py')]
+for path in sorted(set(scan_files)):
+    if os.path.abspath(path) == os.path.abspath(__file__):
+        continue  # this file holds the generic patterns by design
     rel = os.path.relpath(path, ROOT)
-    text = open(path, encoding='utf-8').read()
+    text = open(path, encoding='utf-8', errors='replace').read()
     for m in LEAK.finditer(text):
         problems.append('%s: PRIVACY token "%s"' % (rel, m.group(0)))
 

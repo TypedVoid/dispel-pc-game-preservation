@@ -115,6 +115,10 @@ Every vector we have **checked and closed**, so nobody re-burns time on it. A do
 | Bot-walled engines/APIs (round 2, 2026-08-05): Bing HTML (empty results container to fetchers), Invidious public instances (all HTTPError), grep.app (still 403/429), Wayback `__wb/search/anchor`, KGMA `image-search` POST (CF 403) & `ai-stream` & comments API | ⚠ method-fails, not negatives — **real-Chrome retry (same day): upload + full page-category selection OK, backend still "이미지 검색 중 오류" ⇒ server-side outage; parked in [leads](leads.md)** | [LOG] |
 | "Dispel" hosts from the Wayback keyword sweep: `dispel-dispel.hp.infoseek.co.jp` (JP music group), `dispel.net` ("project dispel" — UK personal RPG/affiliate domain), `dispel.ru` "Rise of Darkness" + `dispel.clan.su` (Russian **Lineage 2 private server named "Dispel"**, 2005–08), rest = hair-care/security firms | ❌ all homonyms — no game content | [WB-KEYWORD] |
 | btdig.com & Naver search from the real-Chrome session | 🚫 policy-blocked on both our browser surfaces — stays a user-manual task (§3/3b) | [LOG] |
+| **Coverdisc window 2002-07 → 2004-06** (the gap our first sweep left), incl. **51 Spanish-language discs around the ES release of March 2003** + late generic coverdiscs + RU magazine discs | ❌ **170 IA items probed by ISO path-table triage, 0 batch signatures** (162 clean / 5 packed / 3 no-image). With the 256-item 2001-09→2002-06 corpus, the archived-coverdisc lane is now closed on **both** sides of the release window | [LOG] [IA-SIBLINGS] |
+| Korean university / ISP / portal file archives (ftp.kaist, ftp/mirror.postech, hanyang, kreonet, kornet, bora, dacom, nuri, empas, hanmir, netian, dreamwiz, sayclub, hitel, chollian, daum, freechal, korea.com, hanafos, nownuri PDS) | ❌ **every era host is dead today** (NXDOMAIN/timeout); only `ftp.kaist.ac.kr` still answers and now mirrors only Linux/MacPorts. Wayback shows no Dispel-family path on any of them *(a few CDX queries hit rate limits — worth one re-run)* | [LOG] |
+| Gamemeca live archive searched for an **autumn-2001 news item about the English demo** (`디스펠 데모`, `영문 데모`, `이투소프트 데모`…) | ❌ the site's index returns only the 5 known era articles; **no demo-release announcement exists there**. E2Soft's own notice/news listing pages have no captures in that window either | [GMECA-5646] [LOG] |
+| The demo's **detail page** `demo_read.html?…id=demo00013…` (reached via a `move.html` 302) | ❌ **never captured with parameters** (9 captures, none carrying `id=`) ⇒ the untruncated filename cannot be recovered from Wayback; it stays an inference | [E2-OPENDIR] |
 | **Western demo portals & news** (3DGamers, GamersHell, Avault, DemoNews, Blue's News full 1996→2026 archive, GameFAQs, "Game Patches D" archive) | ❌ zero game-Dispel anywhere (Blue's: 30 hits, all the verb; calibration: Droiyan also 0 there) → **demo never had Western distribution** | [LOG] [IA-SIBLINGS] 2026-08-05 |
 | ed2k-era link sites (jigle, ShareReactor, FileDonkey, FileMirrors) in Wayback | ❌ no dispel URLs (FileDonkey search path = 302-only) | [LOG] 2026-08-05 |
 | FilePlanet / MegaGames CDX regex scans | ⚠ domains too big — HTTPError (method limit); IA's FilePlanet mirror collection = 0 dispel items | [LOG] 2026-08-05 |
@@ -134,6 +138,8 @@ Every vector we have **checked and closed**, so nobody re-burns time on it. A do
 [E2-DL-LISTS]: sources.md#e2-dl-lists
 [IA-SIBLINGS]: sources.md#ia-siblings
 [WB-KEYWORD]: sources.md#wb-keyword
+[E2-OPENDIR]: sources.md#e2-opendir
+[GMECA-5646]: sources.md#gmeca-5646
 [WEBRATE]: sources.md#webrate
 [E2-GATE]: sources.md#e2-gate
 [E2-DEMO404]: sources.md#e2-demo404

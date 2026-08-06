@@ -43,7 +43,8 @@ People documented on the archived Abalon board and the HelleS guild fansite. **P
 
 E2Soft **merged into Zeus Media in Nov 2003** [INEWS-MERGER]; Zeus CEO **서인석 (Seo In-seok)** had been E2Soft's CEO in the Dispel era, and Zeus publishes **Gamemeca** — which we can now show was **E2Soft's own portal** (era 자료실 pages footer: *"Copyright ⓒ 2000 e2soft"* [GMECA-LIB]). A second infrastructure tie surfaced 2026-08-05: **by Feb-2005 the e2soft.com subdomain `pinkpanther.e2soft.com` was serving Gamemeca's own 자료실 pages** — the dead publisher's hostname resolving straight into Gamemeca/Zeus infrastructure [WB-KEYWORD]. **They demonstrably preserve their archives**: Gamemeca runs a public scan viewer of Zeus's own former magazines (`gamemeca.com/magazine/view.php` — full PC챔프/파워진, 게임챔프/파워, 넷파워 runs [KGMA]) — a company that digitized decades of print plausibly kept file-server backups too; open the ask by *complimenting the magazine viewer*. Ask: *"do pre-2011 Gamemeca 자료실 / E2Soft file-server backups survive?"* — and name the **exact files**:
 
-- 자료실 storage objects of the lost **KR patches 1.22/1.23**: `download/patch/patch/gd502200000718_Patch122.zip` (446 KB), `gd502200000629_Patch123.zip` (447 KB) [GMECA-LIB] *(their 1.31 siblings `gd502200000860_Patch131.exe` / `gd502200101051_patch131.zip` are already recovered [E2-PATCHES] — quote them only as a provenance cross-check)*;
+- the 자료실 **database rows themselves** — the read handler passed the direct file path in a **`file_url` parameter** (`demo_read.html?…&id=demo00013&…&file_url=`), so even without the binaries the table would give every original filename and path, including the demo's untruncated name [E2-OPENDIR];
+- 자료실 storage objects of the lost **KR patches 1.22/1.23**: `download/patch/patch/gd502200000718_Patch122.zip` (446 KB), `gd502200000629_Patch123.zip` (447 KB) [GMECA-LIB] — *and their twins on E2Soft's own server, `/dispel/dispatch/Patch122.zip`, `Patch123.zip`, plus the older `patch.zip` (445k, 2000-05-23), all three uncrawled* [E2-OPENDIR] *(their 1.31 siblings `gd502200000860_Patch131.exe` / `gd502200101051_patch131.zip` are already recovered [E2-PATCHES] — quote them only as a provenance cross-check)*;
 - the E2Soft demo-server files `demo00012–00017` incl. **`Dispel_Eng_Demo.exe`** *(name inferred; the listing shows it truncated)* **, 349 MB** [E2-LIST-0310];
 - ECTS 2000 media: booth photos `event/ects/image/page04/e2_*.jpg` (+ path variant `event/ects/image/05/e2.jpg`) and the pavilion video `mms://media.gamemeca.com/256/ects/korea.asf` [GMECA-ECTS];
 - the DIFECA/launch-event photo sets and the `dispel_ad4.zip` ad video [AD-VIDEO];
@@ -96,6 +97,7 @@ Doors: `mecadesk@gamemeca.com` (Gamemeca editorial) · `jeubooks@jeumedia.com` (
 [LOG]: sources.md#log
 [GMECA-LIB]: sources.md#gmeca-lib
 [WB-KEYWORD]: sources.md#wb-keyword
+[E2-OPENDIR]: sources.md#e2-opendir
 [E2-PATCHES]: sources.md#e2-patches
 [DISCS]: sources.md#discs
 [GMECA-ECTS]: sources.md#gmeca-ects

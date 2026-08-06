@@ -48,7 +48,7 @@ Details: [`found-media/`](found-media/README.md) · dashboard: [`research/README
 
 ## What is *Dispel*?
 
-An isometric Diablo-like ARPG (continent **DMAN**, hero **Adon** vs Pope **Piachi**; ~120-spell **morality system**) [E2-SITE]. Korea 2000 [GMECA-REV]; shown at **TGS, E3 1999/2000 and DIFECA 2000**, with an E2Soft company booth at **ECTS 2000** [AB-NEWS-2000] [E2-HIS] [DIFECA-2000]; exported to **PL/RU/ES/TW** (contracts also GR/CN) [E2-HIS]; multiplayer expansion **Colosseum** mailed free to registered owners (2001) [NAMU]. Full story: [`docs/`](docs/game.md).
+An isometric Diablo-like ARPG (continent **DMAN**, a player-named hero — "**Adon**" only in pre-release materials — vs Pope **Piachi**; ~120-spell **morality system**) [E2-SITE]. Korea 2000 [GMECA-REV]; shown at **TGS, E3 1999/2000 and DIFECA 2000**, with an E2Soft company booth at **ECTS 2000** [AB-NEWS-2000] [E2-HIS] [DIFECA-2000]; exported to **PL/RU/ES/TW** (contracts also GR/CN) [E2-HIS]; multiplayer expansion **Colosseum** mailed free to registered owners (2001) [NAMU]. Full story: [`docs/`](docs/game.md).
 
 ## Provenance policy
 

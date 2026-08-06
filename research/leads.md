@@ -12,6 +12,8 @@ Concrete, checkable threads. Move resolved ones to [`search-log.md`](search-log.
 - [ ] **Image the Taiwan 神鬼戰將 disc** — undigitized [BAHA]; live listings on Ruten [RUTEN] ([`marketplaces.md`](marketplaces.md)).
 - [ ] **The 1,000+ downloaders** (484 by 2002-02 [E2-LIST-0202] → **1,093 by 2003-10** [E2-LIST-0310]) — reach the Korean PC-gamer community of 2001–03 (DCInside 고전게임/lost-media galleries, retro cafes).
 - [ ] **Co-traveller demos** — Droiyan 2 (`demo00012`) / War of Mirror (`demo00015`) from the same batch [E2-LIST-0202]; a collection with one likely has Dispel.
+- [ ] **Was Dispel ever a Korean magazine covermount? (opened 2026-08-06)** [YT-MINE] — a Korean viewer recalls getting the game itself as a 부록 CD; our KGMA sweep documents only **patch**-carrier discs [KGMA]. If a full-game KR covermount existed, it is an undocumented edition *and* a plausible carrier for other E2Soft material. Settle it by asking the KR community ([manual-tasks](manual-tasks.md)) and by watching KGMA for cover-CD content pages.
+- [ ] **The 자료실 database, not just the files (sharpened 2026-08-06)** [E2-OPENDIR] — E2Soft's download system passed the real path in a **`file_url`** parameter, so a surviving DB dump/backup at Zeus Media would yield **every original filename** (incl. the demo's untruncated one) even if the binaries are gone. Fold into the Zeus ask ([community.md](community.md)).
 - [ ] **Zeus Media / Gamemeca estate ask (new, 2026-08-04).** E2Soft merged into Zeus Media 2003-11 [INEWS-MERGER]; CEO 서인석 = E2Soft's era CEO; Gamemeca 자료실 ran to ~2011. One e-mail could reach the actual E2Soft file estate — doors in [`community.md`](community.md).
 - [ ] **Era witnesses (new, 2026-08-04)** — the HelleS guild master (knew the devs [HELLES]; identity → private **P1**) and 달팽이/신경민 (beta-tester circle; era handle verified alive on a modern platform in 2018 [WEBRATE] [AB-BOARD]; address → private **P2**). Drafts pending owner approval. Could crack the **Colosseum beta CD** search too.
 - [ ] **Naver-side checks (user-only — extension blocks \*.naver.com):** Naver News Library for **DIFECA 2000** coverage (Abalon booth photos?) [DIFECA-2000]; Naver search for the era handles/names; **donga.com archive** (DIFECA organizer — fully bot-gated to us).
@@ -90,3 +92,5 @@ Concrete, checkable threads. Move resolved ones to [`search-log.md`](search-log.
 [MOBY]: sources.md#moby
 [ANAKIN]: sources.md#anakin
 [LOG]: sources.md#log
+[E2-OPENDIR]: sources.md#e2-opendir
+[YT-MINE]: sources.md#yt-mine
