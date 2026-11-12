@@ -24,7 +24,8 @@ DEF_RE = re.compile(r'^\[([A-Za-z0-9-]+)\]:\s*(\S+)\s*$', re.M)
 
 md_files = []
 for dirpath, dirnames, filenames in os.walk(ROOT):
-    dirnames[:] = [d for d in dirnames if d not in ('.git', 'private', 'node_modules', 'output')]
+    # TEMP/ is the git-ignored scratch folder (raw agent dumps etc.) — never part of the public repo
+    dirnames[:] = [d for d in dirnames if d not in ('.git', 'private', 'node_modules', 'output', 'TEMP')]
     for fn in filenames:
         if fn.endswith('.md'):
             md_files.append(os.path.join(dirpath, fn))
@@ -110,6 +111,9 @@ for path in sorted(set(scan_files)):
         continue  # this file holds the generic patterns by design
     rel = os.path.relpath(path, ROOT)
     text = open(path, encoding='utf-8', errors='replace').read()
+    # defeat literal-splitting: "a" + "b" and 'a' + 'b' are joined before matching,
+    # so a token cannot be hidden by concatenating it out of pieces
+    text = re.sub(r'''["']\s*\+\s*["']''', '', text)
     for m in LEAK.finditer(text):
         problems.append('%s: PRIVACY token "%s"' % (rel, m.group(0)))
 

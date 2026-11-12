@@ -20,7 +20,7 @@ Discovered 2026-07-21 by tracing who uploaded E2Soft software to the Internet Ar
 
 Verified 2026-07-21 by reading the **Net Power 2001-11** disc scan ([item](https://archive.org/details/netpower_cd_2001_11)): it is an **online-games-only** "Special CD-ROM Edition" — Lineage Episode IX, 바람의나라(Kingdom of the Winds), Metin(메틴), ApplePie, Elancia(일랜시아), Survival Bomb, Yahoo! Korea games, Heine. **Dispel is a packaged single-player ARPG, so it will never be on Net Power.** Do not spend download budget on Net Power.
 
-> ⚠ **2000-era nuance (found 2026-08-05, from the magazines' own covers [KGMA])**: *earlier* 부록 CDs were mixed-content — **BOTH July-2000 cover-CDs (넷파워 2000-07 AND PC파워진 2000-07) advertise "디스펠 최신 패치"** on the disc — in the **1.22/1.23 era**, making them the best-known candidate carriers of the **lost 1.2x patches**; the **2000-09 covers (넷파워 + 게임파워) carried Patch 1.31** ([press index](press-coverage.md), [press timeline](press-timeline.md)). The demo-era (2001-09+) verdict above stands, but those four **2000 discs are print-confirmed carriers of E2Soft binaries** — top grab-targets if dumps ever surface.
+> ⚠ **2000-era carriers — resolved 2026-09-14** [KGMA] [SWEEP-2608] [LOG]. Earlier 부록 CDs were mixed-content, and we had read four 2000 covers as print-confirmed patch carriers. A targeted re-read of the snippets shows only **two** are the magazines' own disc listings: **넷파워 2000-07** (its own cover: *"디스펠 최신 패치"* — the 1.22/1.23 era, so a candidate carrier of the **lost 1.2x patches**) and **PC파워진 2000-08**, the 창간 5주년 two-disc issue, whose disc guide (p.191) gives the exact path **`2번 CD\Patch\Patch131.exe`** (*"디스펠의 버그를 대부분 잡은 최신 패치"*). The other three lines — 게임파워 2000-09 p.104, 넷파워 2000-09 p.39 and PC파워진 2000-07 p.97 — are **cross-magazine ads** (they quote PC파워진's "창간 5주년 … 8,500원" and 넷파워's own masthead line). That is why our 2026-08-29 probe of **both 넷파워 2000-09 discs** on IA (`netpower_cd_2000_09`, `Net01.iso`/`Net2.iso`, Latin + Korean signatures) found only online games and utilities: **the disc never carried the patch, and the print never claimed it did** — the "contradiction" was our misreading. **All five pages read on the full-resolution scans 2026-10-07:** the p.191 path and the three ads are as described [KGMA]. Still true: print mentions of disc contents are claims to verify. The demo-era (2001-09+) verdict above stands. Grab-targets now: **PC파워진 2000년 8월호 (2 discs)** and **넷파워 2000년 7월호** — neither is on IA. *(Other Korean magazine discs on IA and probed clean 2026-08-29: 넷파워 2000-02, 2000-11, 2001-02, 2001-12 and `PCPOWERZINE` = PC파워진 2001-05; 넷파워 2001-08 / 2001-11 images would not parse remotely — retry. The 2026-08-29 sweep then read **61 further images** — all 13 Net Power discs 1999-12→2002-12, 21 PCGM 2000-01→2001-04, 27 GamePia No.52→72 — zero Dispel/E2Soft signatures [IA-SWEEP-2608].)*
 
 **Right vector = packaged-game magazines.** Prioritise:
 
@@ -71,13 +71,21 @@ Scanned the ISO9660 directory tree of **16 disc images** covering **every PCGM +
 - **PC파워진 (PC Power Zine) is the magazine that covered Dispel** — by far the most hits for `디스펠` (1999→2003), incl. the 1999-09 issue whose cover-CD page describes a Dispel **gameplay video/preview** (played via the disc's `EYE.exe`, path `CDROM\DEMO\DISPEL\DISPEL_…` [KGMA]). **PC파워진's discs are NOT in the archived corpus above** — *but per the owner's call (2026-08-05) the KR press/scanning scene has already been through this vector; treat it as deprioritized, not as an open lead.*
 - ⚠️ The `디스펠 시연판` ("Dispel playable demo") hits are a **false OCR co-occurrence**: on shared cover-CD index pages the "시연판" belongs to *other* games (삼국지7, MDK2), with 디스펠 elsewhere on the page; one hit is a 2004 nostalgia article. **No OCR evidence of the 2001 English demo being bundled on a specific disc** was found — text mentions ≠ disc bundling.
 - ~~Action: ask the archive's curator to surface PC파워진/게임챔프 2001 cover-CDs~~ *(deprioritized 2026-08-05 per the owner — scene already covered it).*
+- **Corpus census 2026-08-29** [KGMA] [SWEEP-2608]: 84 locally hosted issues, **no ingest since 2026-04-13**; the Gamemeca-side index is exactly pcchamp / gamechamp / netpower. Queries for a Dispel 체험판/데모/시연판 on any cover CD return **nothing** ⇒ for the indexed print record, the answer to "did a Korean cover CD ever carry the game or a demo" is **no** — only patches (넷파워 2000-07, PC파워진 2000-08) and the 1999-09 video. A full-game covermount, if one existed, was on a magazine KGMA does not index (PC플레이어, 게임피아 1999–2002, PC게임매거진 2000–02, 컴퓨터게임).
 
 ## Status
 
 - [x] Corpus identified; Net Power ruled out; PCGM/GamePia flagged as priority.
+- [x] **2000 patch carriers pinned to two discs** (넷파워 2000-07 · PC파워진 2000-08 CD2 `\Patch\Patch131.exe`) — 2026-09-14; the three "carrier" ads struck.
+- [x] 61 further KR magazine-disc images on IA read remotely — clean (2026-08-29) [IA-SWEEP-2608].
 - [ ] Triage PCGM/GamePia per-disc scans for a printed **디스펠** demo entry.
 - [ ] Email IA user mirubackup1 (P4).
 - ~~Locate PC파워진 / PC챔프 2001–2002 issues~~ *(deprioritized 2026-08-05 per the owner)*.
 
+> **PC파워진 cover discs after the demo upload — read 2026-10-08** [KGMA]: the disc guides of the 2001-10, 2001-11, 2001-12, 2002-01 and 2002-02 issues (full games Jagged Alliance 2 UB / Heroes III SoD / 임진록 2 / 신조협려 / Ys II; bonus discs with patches, utilities, online clients and a few demos) list **no Dispel item and no English demo**. The December 2001 disc does carry **E2Soft's Korean Excalibug trial** (`CD\DEMO\SETUP.EXE`) — the distributor did use this channel for its own demos. The 2001-09 issue went to press before the 2001-09-25 upload.
+
 <!-- Citations — registry: sources.md -->
 [KGMA]: sources.md#kgma
+[SWEEP-2608]: sources.md#sweep-2608
+[LOG]: sources.md#log
+[IA-SWEEP-2608]: sources.md#ia-sweep-2608

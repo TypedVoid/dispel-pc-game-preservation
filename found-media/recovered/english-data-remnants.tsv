@@ -1,0 +1,569 @@
+# English-layer leftovers in Dispel data files other than STORE.DB (see store-db-english-remnants.tsv for the shop/inn lines).
+# Three-layer byte comparison: Korean original (owner's April-2000 KR retail install) vs Taiwanese retail vs Spanish retail.
+# Rows = printable runs that differ from the Korean file and sit behind the localised string; start of each word/name is usually lost.
+# TW-attested runs only (Spanish-only runs are ambiguous with Spanish text and were dropped). See research/sources.md#storedb-en.
+file	offset	survives_in	english_fragment
+CharacterInGame/EditItem.db	9	TW	Moss
+CharacterInGame/EditItem.db	545	TW + ES	of Leadmo
+CharacterInGame/EditItem.db	815	TW	Troll
+CharacterInGame/EditItem.db	1089	TW + ES	Dog
+CharacterInGame/EditItem.db	1349	TW	f Hawk
+CharacterInGame/EditItem.db	1375	TW	`Hp
+CharacterInGame/EditItem.db	1621	TW	b Worm
+CharacterInGame/EditItem.db	2157	TW	f Roc
+CharacterInGame/EditItem.db	2421	TW	of Serpent
+CharacterInGame/EditItem.db	2959	TW	f Bats
+CharacterInGame/EditItem.db	3231	TW	reworm
+CharacterInGame/EditItem.db	3495	TW	Potion
+CharacterInGame/EditItem.db	3797	TW	diting
+CharacterInGame/EventItem.db	13	TW	book
+CharacterInGame/EventItem.db	255	TW	rich
+CharacterInGame/EventItem.db	493	TW	uncle
+CharacterInGame/EventItem.db	735	TW	the richr
+CharacterInGame/EventItem.db	1217	TW	ammer
+CharacterInGame/EventItem.db	1453	TW	hid
+CharacterInGame/EventItem.db	1924	TW	Shereg
+CharacterInGame/EventItem.db	1941	TW	ark
+CharacterInGame/EventItem.db	2177	TW	ant
+CharacterInGame/EventItem.db	2419	TW	stone
+CharacterInGame/EventItem.db	2659	TW	stone
+CharacterInGame/EventItem.db	2901	TW	one
+CharacterInGame/EventItem.db	3371	TW	gem
+CharacterInGame/EventItem.db	3613	TW	dream
+CharacterInGame/EventItem.db	3853	TW	messenger
+CharacterInGame/EventItem.db	4095	TW	bracelet
+CharacterInGame/EventItem.db	4335	TW	rseshoe
+CharacterInGame/EventItem.db	5057	TW	key
+CharacterInGame/EventItem.db	5533	TW	dal
+CharacterInGame/EventItem.db	5777	TW	y book
+CharacterInGame/EventItem.db	6017	TW	pack
+CharacterInGame/EventItem.db	6251	TW	chid
+CharacterInGame/EventItem.db	6492	TW	gem
+CharacterInGame/EventItem.db	6732	TW	gem
+CharacterInGame/EventItem.db	6972	TW	gem
+CharacterInGame/EventItem.db	7212	TW	gem
+CharacterInGame/EventItem.db	7452	TW	gem
+CharacterInGame/EventItem.db	7691	TW	lantern
+CharacterInGame/EventItem.db	7933	TW	etter
+CharacterInGame/EventItem.db	8413	TW	letter
+CharacterInGame/EventItem.db	8655	TW	ooth
+CharacterInGame/EventItem.db	8891	TW	al snow
+CharacterInGame/EventItem.db	9381	TW + ES	l's Ryutt
+CharacterInGame/EventItem.db	10095	TW	ter
+CharacterInGame/EventItem.db	10329	TW	n scale
+CharacterInGame/EventItem.db	10575	TW	rnal
+CharacterInGame/EventItem.db	10811	TW	art
+CharacterInGame/EventItem.db	11055	TW	ot card
+CharacterInGame/EventItem.db	11295	TW	ot card
+CharacterInGame/EventItem.db	11533	TW	n scale
+CharacterInGame/EventItem.db	11771	TW	pill
+CharacterInGame/EventItem.db	12015	TW	of magic
+CharacterInGame/EventItem.db	12493	TW	quid medicine
+CharacterInGame/EventItem.db	12735	TW	cklace
+CharacterInGame/EventItem.db	13213	TW	spirits
+CharacterInGame/EventItem.db	13453	TW	dant
+CharacterInGame/EventItem.db	13693	TW	ube
+CharacterInGame/EventItem.db	13931	TW	eather
+CharacterInGame/EventItem.db	14179	TW	tag
+CharacterInGame/EventItem.db	14651	TW	Basilisk
+CharacterInGame/EventItem.db	14899	TW	tament
+CharacterInGame/EventItem.db	15141	TW	document
+CharacterInGame/EventItem.db	15379	TW	ring
+CharacterInGame/EventItem.db	15613	TW + ES	r's sole of foot
+CharacterInGame/EventItem.db	15857	TW	weathervane
+CharacterInGame/EventItem.db	16331	TW	of snow
+CharacterInGame/EventItem.db	16569	TW + ES	inal stuff
+CharacterInGame/EventItem.db	16813	TW	eativeness
+CharacterInGame/EventItem.db	17053	TW	lunteer
+CharacterInGame/EventItem.db	17293	TW	stroy
+CharacterInGame/EventItem.db	17531	TW	mer
+CharacterInGame/EventItem.db	17771	TW	ammer
+CharacterInGame/EventItem.db	18020	TW	hes
+CharacterInGame/EventItem.db	18260	TW	hes
+CharacterInGame/EventItem.db	18500	TW	hes
+CharacterInGame/EventItem.db	18740	TW	hes
+CharacterInGame/EventItem.db	18986	TW + ES	l gem
+CharacterInGame/EventItem.db	19226	TW + ES	l gem
+CharacterInGame/EventItem.db	19466	TW + ES	l gem
+CharacterInGame/EventItem.db	20173	TW	kle
+CharacterInGame/HealItem.db	1047	TW	of toxication
+CharacterInGame/HealItem.db	1271	TW	f Basilisk
+CharacterInGame/HealItem.db	1303	TW	aralysis
+CharacterInGame/HealItem.db	1525	TW	Truth
+CharacterInGame/MiscItem.db	269	TW	ful key
+CharacterInGame/MiscItem.db	522	TW	tone
+CharacterInGame/MiscItem.db	778	TW	tone
+CharacterInGame/MiscItem.db	1034	TW	tone
+CharacterInGame/MiscItem.db	1293	TW	f space
+CharacterInGame/MiscItem.db	3861	TW	(Fire Bolt)
+CharacterInGame/weaponItem.db	9	TW	er Armor
+CharacterInGame/weaponItem.db	863	TW	rmor
+CharacterInGame/weaponItem.db	1147	TW	ail
+CharacterInGame/weaponItem.db	1713	TW	er Pants
+CharacterInGame/weaponItem.db	2283	TW	ail Pants
+CharacterInGame/weaponItem.db	3133	TW	er Boots
+CharacterInGame/weaponItem.db	3417	TW	e Boots
+CharacterInGame/weaponItem.db	3701	TW	Boots
+CharacterInGame/weaponItem.db	3989	TW + ES	andal
+CharacterInGame/weaponItem.db	4553	TW	e Robe
+CharacterInGame/weaponItem.db	4578	TW	HP+30
+CharacterInGame/weaponItem.db	5146	TW	MP+50
+CharacterInGame/weaponItem.db	5407	TW	Archangel
+CharacterInGame/weaponItem.db	5430	TW	MP+40
+CharacterInGame/weaponItem.db	5977	TW	rmor
+CharacterInGame/weaponItem.db	6543	TW	mor
+CharacterInGame/weaponItem.db	6825	TW	er Cap
+CharacterInGame/weaponItem.db	7963	TW	Helm
+CharacterInGame/weaponItem.db	8245	TW	Helm
+CharacterInGame/weaponItem.db	8529	TW	black
+CharacterInGame/weaponItem.db	8813	TW	black
+CharacterInGame/weaponItem.db	9099	TW	lack
+CharacterInGame/weaponItem.db	9381	TW	red
+CharacterInGame/weaponItem.db	9665	TW	red
+CharacterInGame/weaponItem.db	10233	TW	blue
+CharacterInGame/weaponItem.db	10517	TW	blue
+CharacterInGame/weaponItem.db	10803	TW	lue
+CharacterInGame/weaponItem.db	11369	TW	Sword
+CharacterInGame/weaponItem.db	11653	TW	Sword
+CharacterInGame/weaponItem.db	11937	TW	Sword
+CharacterInGame/weaponItem.db	12223	TW	word
+CharacterInGame/weaponItem.db	13073	TW	Shield
+CharacterInGame/weaponItem.db	13357	TW	Shield
+CharacterInGame/weaponItem.db	13643	TW	Shield
+CharacterInGame/weaponItem.db	13925	TW	Shield
+CharacterInGame/weaponItem.db	14209	TW	Shield
+CharacterInGame/weaponItem.db	14493	TW	Shield
+CharacterInGame/weaponItem.db	15061	TW	Axe
+CharacterInGame/weaponItem.db	15347	TW	Bladed Axe
+CharacterInGame/weaponItem.db	15631	TW	ttle Axe
+CharacterInGame/weaponItem.db	17049	TW	n Spear
+CharacterInGame/weaponItem.db	17617	TW	ork
+CharacterInGame/weaponItem.db	18467	TW	lbard
+CharacterInGame/weaponItem.db	18753	TW	Bow
+CharacterInGame/weaponItem.db	19037	TW	Bow
+CharacterInGame/weaponItem.db	19609	TW	ining
+CharacterInGame/weaponItem.db	19891	TW	Shadow
+CharacterInGame/weaponItem.db	20175	TW	te Bow
+CharacterInGame/weaponItem.db	20459	TW	s Bow
+CharacterInGame/weaponItem.db	21025	TW	taff
+CharacterInGame/weaponItem.db	21313	TW	aff
+CharacterInGame/weaponItem.db	21334	TW	MP+4
+CharacterInGame/weaponItem.db	21618	TW	MP+20
+CharacterInGame/weaponItem.db	21902	TW	MP+35
+CharacterInGame/weaponItem.db	22186	TW	MP+30
+CharacterInGame/weaponItem.db	22470	TW	MP+40
+CharacterInGame/weaponItem.db	23015	TW	Armor
+CharacterInGame/weaponItem.db	23301	TW	n Armor
+CharacterInGame/weaponItem.db	23589	TW	Bow
+CharacterInGame/weaponItem.db	23869	TW	Possibility
+CharacterInGame/weaponItem.db	23890	TW	MP+20
+CharacterInGame/weaponItem.db	24174	TW	MP+50
+CharacterInGame/weaponItem.db	24458	TW	MP+60
+ExtraInGame/Extdun01.ref	12	TW	g-ladder
+ExtraInGame/Extdun01.ref	196	TW	g-ladder
+ExtraInGame/Extdun04.ref	12	TW	net
+ExtraInGame/Extdun04.ref	196	TW	net
+ExtraInGame/Extdun04.ref	380	TW	net
+ExtraInGame/Extdun04.ref	564	TW	net
+ExtraInGame/Extdun04.ref	748	TW	net
+ExtraInGame/Extdun04.ref	932	TW	net
+ExtraInGame/Extdun04.ref	1116	TW	net
+ExtraInGame/Extdun04.ref	1300	TW	net
+ExtraInGame/Extdun04.ref	1484	TW	net
+ExtraInGame/Extdun04.ref	1668	TW	net
+ExtraInGame/Extdun04.ref	1858	TW	ativeness
+ExtraInGame/Extdun04.ref	2042	TW	unteer
+ExtraInGame/Extdun04.ref	2224	TW	estroy
+ExtraInGame/Extdun06.ref	12	TW	ort
+ExtraInGame/Extdun06.ref	196	TW	ort
+ExtraInGame/Extdun06.ref	380	TW	ort
+ExtraInGame/Extdun06.ref	564	TW	ort
+ExtraInGame/Extdun06.ref	748	TW	ort
+ExtraInGame/Extdun06.ref	932	TW	ort
+ExtraInGame/Extdun06.ref	1116	TW	ort
+ExtraInGame/Extdun06.ref	1300	TW	ort
+ExtraInGame/Extdun06.ref	1484	TW	ort
+ExtraInGame/Extdun06.ref	1668	TW	ort
+ExtraInGame/Extdun06.ref	1852	TW	ort
+ExtraInGame/Extdun06.ref	2036	TW	ort
+ExtraInGame/Extdun07.ref	14	TW	t tile
+ExtraInGame/Extdun07.ref	198	TW	t tile
+ExtraInGame/Extdun07.ref	382	TW	t tile
+ExtraInGame/Extdun07.ref	566	TW	t tile
+ExtraInGame/Extdun07.ref	750	TW	t tile
+ExtraInGame/Extdun07.ref	934	TW	t tile
+ExtraInGame/Extdun07.ref	1118	TW	t tile
+ExtraInGame/Extdun07.ref	1302	TW	t tile
+ExtraInGame/Extdun07.ref	1486	TW	t tile
+ExtraInGame/Extdun07.ref	1670	TW	t tile
+ExtraInGame/Extdun07.ref	1854	TW	t tile
+ExtraInGame/Extdun07.ref	2038	TW	t tile
+ExtraInGame/Extdun08.ref	12	TW	statue
+ExtraInGame/Extdun08.ref	196	TW	statue
+ExtraInGame/Extdun08.ref	380	TW	statue
+ExtraInGame/Extdun08.ref	564	TW	statue
+ExtraInGame/Extdun08.ref	750	TW	Dragon
+ExtraInGame/Extdun08.ref	4060	TW	statue
+ExtraInGame/Extdun09.ref	18	TW	avan
+ExtraInGame/Extdun09.ref	196	TW	all
+ExtraInGame/Extdun09.ref	380	TW	all
+ExtraInGame/Extdun09.ref	564	TW	all
+ExtraInGame/Extdun09.ref	748	TW	all
+ExtraInGame/Extdun11.ref	18	TW	rice
+ExtraInGame/Extdun12.ref	12	TW	ort
+ExtraInGame/Extdun12.ref	196	TW	ort
+ExtraInGame/Extdun15.ref	16	TW	hrone
+ExtraInGame/Extdun15.ref	4433	TW	nguish
+ExtraInGame/Extdun15.ref	4617	TW	nguish
+ExtraInGame/Extdun15.ref	4801	TW	nguish
+ExtraInGame/Extdun15.ref	4985	TW	nguish
+ExtraInGame/Extdun17.ref	200	TW	blood
+ExtraInGame/Extdun17.ref	384	TW	flesh
+ExtraInGame/Extdun17.ref	936	TW	east
+ExtraInGame/Extdun17.ref	1120	TW	east
+ExtraInGame/Extdun17.ref	1304	TW	east
+ExtraInGame/Extdun17.ref	4612	TW	ort
+ExtraInGame/Extdun18.ref	16	TW	east
+ExtraInGame/Extdun18.ref	3692	TW	ort
+ExtraInGame/Extdun20.ref	12	TW	statue
+ExtraInGame/Extdun20.ref	196	TW	statue
+ExtraInGame/Extdun20.ref	7372	TW	ort
+ExtraInGame/Extdun20.ref	7556	TW	ort
+ExtraInGame/Extdun20.ref	7740	TW	ort
+ExtraInGame/Extdun20.ref	7924	TW	ort
+ExtraInGame/Extdun20.ref	8108	TW	ort
+ExtraInGame/Extdun20.ref	8292	TW	ort
+ExtraInGame/Extdun21.ref	748	TW	ort
+ExtraInGame/Extdun21.ref	932	TW	ort
+ExtraInGame/Extdun21.ref	1116	TW	ort
+ExtraInGame/Extdun21.ref	1300	TW	ort
+ExtraInGame/Extdun21.ref	1484	TW	ort
+ExtraInGame/Extdun21.ref	1668	TW	ort
+ExtraInGame/Extdun21.ref	1852	TW	gate
+ExtraInGame/Extdun21.ref	2036	TW	gate
+ExtraInGame/Extdun22.ref	16	TW	sky
+ExtraInGame/Extdun22.ref	200	TW	land
+ExtraInGame/Extdun22.ref	1852	TW	ort
+ExtraInGame/Extdun22.ref	2036	TW	ort
+ExtraInGame/Extdun22.ref	2220	TW	ort
+ExtraInGame/Extdun25.ref	16	TW	essenger
+ExtraInGame/Extfinal.ref	14	TW	one
+ExtraInGame/Extfinal.ref	198	TW	one
+ExtraInGame/Extfinal.ref	382	TW	one
+ExtraInGame/Extfinal.ref	566	TW	one
+ExtraInGame/Extfinal.ref	750	TW	one
+ExtraInGame/Extfinal.ref	934	TW	one
+ExtraInGame/Extfinal.ref	1118	TW	one
+ExtraInGame/Extmap1.ref	202	TW	board
+ExtraInGame/Extmap1.ref	386	TW	oard
+ExtraInGame/Extmap1.ref	938	TW	oard
+ExtraInGame/Extmap1.ref	1122	TW	board
+ExtraInGame/Extmap1.ref	1306	TW	board
+ExtraInGame/Extmap1.ref	2042	TW	board
+ExtraInGame/Extmap1.ref	2410	TW	board
+ExtraInGame/Extmap1.ref	2594	TW	oard
+ExtraInGame/Extmap1.ref	2778	TW	board
+ExtraInGame/Extmap1.ref	2962	TW	oard
+ExtraInGame/Extmap1.ref	3330	TW	board
+ExtraInGame/Extmap1.ref	3514	TW	oard
+ExtraInGame/Extmap1.ref	3876	TW	locked
+ExtraInGame/Extmap1.ref	4060	TW	locked
+ExtraInGame/Extmap1.ref	6638	TW	illar
+ExtraInGame/Extmap1.ref	6822	TW	illar
+ExtraInGame/Extmap1.ref	7006	TW	illar
+ExtraInGame/Extmap1.ref	7190	TW	illar
+ExtraInGame/Extmap1.ref	7376	TW	Vara
+ExtraInGame/Extmap1.ref	7930	TW	oard
+ExtraInGame/Extmap1.ref	15656	TW	resurrection
+ExtraInGame/Extmap2.ref	18	TW	board
+ExtraInGame/Extmap2.ref	202	TW	board
+ExtraInGame/Extmap2.ref	570	TW	oard
+ExtraInGame/Extmap2.ref	754	TW	oard
+ExtraInGame/Extmap2.ref	1122	TW	board
+ExtraInGame/Extmap2.ref	1306	TW	oard
+ExtraInGame/Extmap2.ref	1674	TW	board
+ExtraInGame/Extmap2.ref	2226	TW	board
+ExtraInGame/Extmap2.ref	2410	TW	board
+ExtraInGame/Extmap2.ref	2594	TW	oard
+ExtraInGame/Extmap2.ref	2778	TW	oard
+ExtraInGame/Extmap2.ref	3146	TW	board
+ExtraInGame/Extmap2.ref	4984	TW	Nooma
+ExtraInGame/Extmap2.ref	12710	TW	tree
+ExtraInGame/Extmap2.ref	13448	TW	resurrection
+ExtraInGame/Extmap3.ref	18	TW	rass
+ExtraInGame/Extmap3.ref	2410	TW	board
+ExtraInGame/Extmap3.ref	2594	TW	oard
+ExtraInGame/Extmap3.ref	2778	TW	board
+ExtraInGame/Extmap3.ref	2962	TW	board
+ExtraInGame/Extmap3.ref	3146	TW	board
+ExtraInGame/Extmap3.ref	3514	TW	board
+ExtraInGame/Extmap3.ref	4066	TW	board
+ExtraInGame/Extmap3.ref	4250	TW	oard
+ExtraInGame/Extmap3.ref	4618	TW	oard
+ExtraInGame/Extmap3.ref	4802	TW	oard
+ExtraInGame/Extmap3.ref	4986	TW	board
+ExtraInGame/Extmap3.ref	5170	TW	board
+ExtraInGame/Extmap3.ref	5906	TW	board
+ExtraInGame/Extmap3.ref	6090	TW	oard
+ExtraInGame/Extmap3.ref	15838	TW	Basilrisk
+ExtraInGame/Extmap3.ref	16760	TW	earth
+ExtraInGame/Extmap3.ref	16944	TW	resurrection
+ExtraInGame/Extmap3.ref	17128	TW	wind spirit
+NpcInGame/Npccat1.ref	272	TW	Aesh
+NpcInGame/Npccat1.ref	949	TW	ter
+NpcInGame/Npccat1.ref	11701	TW	ter
+NpcInGame/Npccat1.ref	13045	TW	ter
+NpcInGame/Npccat1.ref	13717	TW	ead priest
+NpcInGame/Npccat1.ref	15061	TW	ter
+NpcInGame/Npccat2.ref	23	TW + ES	Shereg King
+NpcInGame/Npccat2.ref	272	TW	Shereg
+NpcInGame/Npccat2.ref	949	TW	ter
+NpcInGame/Npccat2.ref	6325	TW	ter
+NpcInGame/Npccat2.ref	8341	TW	ter
+NpcInGame/Npccat2.ref	9685	TW	ter
+NpcInGame/Npccat2.ref	12373	TW	ter
+NpcInGame/Npccat3.ref	272	TW	Yam
+NpcInGame/Npccat3.ref	949	TW	ter
+NpcInGame/Npccat3.ref	6327	TW	Prince
+NpcInGame/Npccat3.ref	9013	TW	ter
+NpcInGame/Npccat3.ref	12373	TW	ter
+NpcInGame/Npccat3.ref	13040	TW	Yam
+NpcInGame/Npccatp.ref	949	TW	ead priest
+NpcInGame/Npccatp.ref	2293	TW	ead priest
+NpcInGame/Npccatp.ref	2967	TW	er of guard
+NpcInGame/Npcmap1.ref	692	TW	woodcutter
+NpcInGame/Npcmap1.ref	951	TW	ter
+NpcInGame/Npcmap1.ref	1366	TW	rse
+NpcInGame/Npcmap1.ref	2038	TW + ES	woodcutter
+NpcInGame/Npcmap1.ref	2295	TW	ter
+NpcInGame/Npcmap1.ref	2705	TW + ES	wner of weapon shop
+NpcInGame/Npcmap1.ref	2971	TW	apon shop
+NpcInGame/Npcmap1.ref	3643	TW	em shop
+NpcInGame/Npcmap1.ref	5657	TW	Inn
+NpcInGame/Npcmap1.ref	6066	TW + ES	elder
+NpcInGame/Npcmap1.ref	8343	TW	rer
+NpcInGame/Npcmap1.ref	14393	TW	Inn
+NpcInGame/Npcmap1.ref	15067	TW	gic shop
+NpcInGame/Npcmap1.ref	15739	TW	apon shop
+NpcInGame/Npcmap1.ref	16411	TW	em shop
+NpcInGame/Npcmap1.ref	19095	TW	rer
+NpcInGame/Npcmap1.ref	19767	TW	herd collector
+NpcInGame/Npcmap1.ref	20439	TW	rer
+NpcInGame/Npcmap1.ref	21785	TW	ldier
+NpcInGame/Npcmap1.ref	22457	TW	ldier
+NpcInGame/Npcmap1.ref	23129	TW	ldier
+NpcInGame/Npcmap1.ref	23801	TW	ldier
+NpcInGame/Npcmap1.ref	25815	TW	rer
+NpcInGame/Npcmap1.ref	28501	TW	ant
+NpcInGame/Npcmap1.ref	29173	TW	ant
+NpcInGame/Npcmap1.ref	29845	TW	ich
+NpcInGame/Npcmap1.ref	30517	TW	ant
+NpcInGame/Npcmap1.ref	31189	TW	ant
+NpcInGame/Npcmap1.ref	32533	TW	ant
+NpcInGame/Npcmap1.ref	33211	TW	ngman
+NpcInGame/Npcmap1.ref	34549	TW	ant
+NpcInGame/Npcmap1.ref	35223	TW	rer
+NpcInGame/Npcmap1.ref	39259	TW	em shop
+NpcInGame/Npcmap1.ref	39929	TW	Inn
+NpcInGame/Npcmap1.ref	40603	TW	apon shop
+NpcInGame/Npcmap1.ref	41275	TW	apon shop
+NpcInGame/Npcmap1.ref	41941	TW	ant
+NpcInGame/Npcmap1.ref	42613	TW	ant
+NpcInGame/Npcmap1.ref	43285	TW	ant
+NpcInGame/Npcmap1.ref	43957	TW	runk
+NpcInGame/Npcmap1.ref	44629	TW	ant
+NpcInGame/Npcmap1.ref	45301	TW	ant
+NpcInGame/Npcmap1.ref	45979	TW	ior
+NpcInGame/Npcmap1.ref	46645	TW	ant
+NpcInGame/Npcmap1.ref	47317	TW	ant
+NpcInGame/Npcmap1.ref	48665	TW	chanic
+NpcInGame/Npcmap1.ref	49339	TW	rse ranch
+NpcInGame/Npcmap1.ref	50677	TW	ant
+NpcInGame/Npcmap1.ref	51351	TW	rer
+NpcInGame/Npcmap1.ref	52023	TW	rer
+NpcInGame/Npcmap1.ref	52695	TW	rer
+NpcInGame/Npcmap1.ref	53369	TW	Inn
+NpcInGame/Npcmap1.ref	54043	TW	apon shop
+NpcInGame/Npcmap1.ref	54715	TW	em shop
+NpcInGame/Npcmap1.ref	56053	TW	man
+NpcInGame/Npcmap1.ref	56731	TW	on shop owner
+NpcInGame/Npcmap1.ref	57397	TW	ent
+NpcInGame/Npcmap1.ref	57811	TW	luc
+NpcInGame/Npcmap1.ref	58071	TW	rer
+NpcInGame/Npcmap1.ref	59415	TW	rer
+NpcInGame/Npcmap1.ref	60759	TW	rer
+NpcInGame/Npcmap1.ref	62775	TW	rer
+NpcInGame/Npcmap1.ref	64791	TW	ter
+NpcInGame/Npcmap1.ref	65467	TW	em shop
+NpcInGame/Npcmap1.ref	66139	TW	gic shop
+NpcInGame/Npcmap1.ref	66807	TW	rer
+NpcInGame/Npcmap1.ref	67479	TW	rer
+NpcInGame/Npcmap1.ref	68151	TW	rer
+NpcInGame/Npcmap1.ref	68823	TW	rer
+NpcInGame/Npcmap1.ref	74199	TW	rer
+NpcInGame/Npcmap1.ref	76215	TW	rer
+NpcInGame/Npcmap1.ref	76891	TW	em shop
+NpcInGame/Npcmap1.ref	77559	TW	herb maker
+NpcInGame/Npcmap1.ref	78233	TW	Inn
+NpcInGame/Npcmap1.ref	78903	TW	rer
+NpcInGame/Npcmap1.ref	79575	TW	rer
+NpcInGame/Npcmap1.ref	80247	TW	rer
+NpcInGame/Npcmap1.ref	80919	TW	rer
+NpcInGame/Npcmap1.ref	83605	TW	ant
+NpcInGame/Npcmap1.ref	84279	TW	rer
+NpcInGame/Npcmap1.ref	86295	TW	soldier
+NpcInGame/Npcmap1.ref	86967	TW	soldier
+NpcInGame/Npcmap1.ref	88049	TW	dragon
+NpcInGame/Npcmap1.ref	88307	TW	gon
+NpcInGame/Npcmap1.ref	88983	TW	iant
+NpcInGame/Npcmap1.ref	95031	TW	rer
+NpcInGame/Npcmap1.ref	95703	TW	rer
+NpcInGame/Npcmap1.ref	96377	TW	Inn
+NpcInGame/Npcmap1.ref	97721	TW	Inn
+NpcInGame/Npcmap2.ref	951	TW	rer
+NpcInGame/Npcmap2.ref	6332	TW	crificial rites
+NpcInGame/Npcmap2.ref	7003	TW	em shop
+NpcInGame/Npcmap2.ref	7675	TW	apon shop
+NpcInGame/Npcmap2.ref	8345	TW	inn
+NpcInGame/Npcmap2.ref	9019	TW	gic shop
+NpcInGame/Npcmap2.ref	9687	TW	rer
+NpcInGame/Npcmap2.ref	10359	TW	rer
+NpcInGame/Npcmap2.ref	12373	TW	ant
+NpcInGame/Npcmap2.ref	13045	TW	ant
+NpcInGame/Npcmap2.ref	15063	TW	rer
+NpcInGame/Npcmap2.ref	17077	TW	ant
+NpcInGame/Npcmap2.ref	17749	TW	ant
+NpcInGame/Npcmap2.ref	18421	TW	ant
+NpcInGame/Npcmap2.ref	19093	TW	ant
+NpcInGame/Npcmap2.ref	19765	TW	ant
+NpcInGame/Npcmap2.ref	20437	TW	ant
+NpcInGame/Npcmap2.ref	21113	TW	inn
+NpcInGame/Npcmap2.ref	21787	TW	gic shop
+NpcInGame/Npcmap2.ref	22453	TW	ant
+NpcInGame/Npcmap2.ref	23125	TW	ant
+NpcInGame/Npcmap2.ref	23797	TW	ant
+NpcInGame/Npcmap2.ref	24469	TW	ant
+NpcInGame/Npcmap2.ref	28503	TW	rer
+NpcInGame/Npcmap2.ref	29849	TW	inn
+NpcInGame/Npcmap2.ref	30523	TW	gic shop
+NpcInGame/Npcmap2.ref	31195	TW	apon shop
+NpcInGame/Npcmap2.ref	31867	TW	em shop
+NpcInGame/Npcmap2.ref	32535	TW	rer
+NpcInGame/Npcmap2.ref	36565	TW	utter
+NpcInGame/Npcmap2.ref	39259	TW	apon shop
+NpcInGame/Npcmap2.ref	39929	TW	inn
+NpcInGame/Npcmap2.ref	40603	TW	em shop
+NpcInGame/Npcmap2.ref	43285	TW	ant
+NpcInGame/Npcmap2.ref	45303	TW	rer
+NpcInGame/Npcmap2.ref	47323	TW	em shop
+NpcInGame/Npcmap2.ref	47993	TW	inn
+NpcInGame/Npcmap2.ref	48661	TW	ant
+NpcInGame/Npcmap2.ref	54039	TW	rer
+NpcInGame/Npcmap2.ref	57401	TW	inn
+NpcInGame/Npcmap2.ref	58075	TW	em shop
+NpcInGame/Npcmap2.ref	58747	TW	apon shop
+NpcInGame/Npcmap2.ref	64791	TW	rer
+NpcInGame/Npcmap2.ref	66137	TW + ES	minstrel
+NpcInGame/Npcmap2.ref	68151	TW + ES	erson
+NpcInGame/Npcmap2.ref	69493	TW + ES	person
+NpcInGame/Npcmap2.ref	71509	TW	man
+NpcInGame/Npcmap2.ref	72855	TW	rer
+NpcInGame/Npcmap2.ref	74199	TW	rer
+NpcInGame/Npcmap2.ref	74871	TW	rer
+NpcInGame/Npcmap2.ref	76213	TW	ant
+NpcInGame/Npcmap2.ref	76885	TW	ant
+NpcInGame/Npcmap2.ref	77557	TW	ant
+NpcInGame/Npcmap2.ref	78229	TW	ant
+NpcInGame/Npcmap2.ref	78903	TW	rer
+NpcInGame/Npcmap2.ref	79573	TW	ant
+NpcInGame/Npcmap2.ref	80245	TW	utter
+NpcInGame/Npcmap2.ref	87639	TW	rer
+NpcInGame/Npcmap3.ref	279	TW	gist
+NpcInGame/Npcmap3.ref	3643	TW	gic shop
+NpcInGame/Npcmap3.ref	4313	TW	inn
+NpcInGame/Npcmap3.ref	4987	TW	em shop
+NpcInGame/Npcmap3.ref	5659	TW	apon shop
+NpcInGame/Npcmap3.ref	6325	TW	ant
+NpcInGame/Npcmap3.ref	6997	TW	ant
+NpcInGame/Npcmap3.ref	7669	TW	ant
+NpcInGame/Npcmap3.ref	8341	TW	ant
+NpcInGame/Npcmap3.ref	9013	TW	ant
+NpcInGame/Npcmap3.ref	9685	TW	ant
+NpcInGame/Npcmap3.ref	10357	TW	ant
+NpcInGame/Npcmap3.ref	11029	TW	ant
+NpcInGame/Npcmap3.ref	12375	TW	rer
+NpcInGame/Npcmap3.ref	14391	TW	rer
+NpcInGame/Npcmap3.ref	25147	TW	gic shop
+NpcInGame/Npcmap3.ref	25819	TW	apon shop
+NpcInGame/Npcmap3.ref	27161	TW	inn
+NpcInGame/Npcmap3.ref	27829	TW	r of knight
+NpcInGame/Npcmap3.ref	29173	TW	ant
+NpcInGame/Npcmap3.ref	29845	TW	ant
+NpcInGame/Npcmap3.ref	30517	TW	ant
+NpcInGame/Npcmap3.ref	31189	TW	ant
+NpcInGame/Npcmap3.ref	31861	TW	ant
+NpcInGame/Npcmap3.ref	32533	TW	ant
+NpcInGame/Npcmap3.ref	33205	TW	ant
+NpcInGame/Npcmap3.ref	33877	TW	ant
+NpcInGame/Npcmap3.ref	34551	TW	rer
+NpcInGame/Npcmap3.ref	35221	TW	man
+NpcInGame/Npcmap3.ref	35895	TW	rer
+NpcInGame/Npcmap3.ref	38587	TW	apon shop
+NpcInGame/Npcmap3.ref	39259	TW	em shop
+NpcInGame/Npcmap3.ref	39929	TW	inn
+NpcInGame/Npcmap3.ref	40597	TW	ant
+NpcInGame/Npcmap3.ref	41269	TW	ant
+NpcInGame/Npcmap3.ref	41941	TW	ant
+NpcInGame/Npcmap3.ref	42613	TW	ant
+NpcInGame/Npcmap3.ref	43287	TW	rer
+NpcInGame/Npcmap3.ref	47989	TW	rman
+NpcInGame/Npcmap3.ref	48661	TW	rman
+NpcInGame/Npcmap3.ref	50005	TW	rman
+NpcInGame/Npcmap3.ref	50677	TW	rman
+NpcInGame/Npcmap3.ref	51349	TW	rman
+NpcInGame/Npcmap3.ref	52025	TW	inn
+NpcInGame/Npcmap3.ref	52699	TW	em shop
+NpcInGame/Npcmap3.ref	53371	TW	apon shop
+NpcInGame/Npcmap3.ref	56053	TW	ant
+NpcInGame/Npcmap3.ref	56725	TW	ant
+NpcInGame/Npcmap3.ref	57397	TW	ant
+NpcInGame/Npcmap3.ref	58069	TW	ant
+NpcInGame/Npcmap3.ref	58741	TW	ant
+NpcInGame/Npcmap3.ref	59413	TW	ant
+NpcInGame/Npcmap3.ref	60759	TW	rer
+NpcInGame/Npcmap3.ref	61429	TW	ant
+NpcInGame/Npcmap3.ref	62773	TW	rman
+NpcInGame/Npcmap3.ref	67479	TW	rer
+NpcInGame/Npcmap3.ref	68153	TW	inn
+NpcInGame/Npcmap3.ref	70165	TW	utter
+NpcInGame/Npcmap3.ref	71921	TW	ain
+NpcInGame/Npcmap3.ref	73531	TW	em shop
+NpcInGame/Npcmap3.ref	74203	TW	apon shop
+NpcInGame/Npcmap3.ref	74873	TW	inn
+NpcInGame/Npcmap3.ref	75541	TW	utter
+NpcInGame/Npcmap3.ref	78903	TW	rer
+NpcInGame/Npcmap3.ref	79575	TW	rer
+NpcInGame/Npcmap3.ref	88311	TW	rer
+NpcInGame/Npcmap3.ref	88983	TW	rer
+NpcInGame/Npcmap3.ref	90327	TW	rer
+NpcInGame/Npcmap3.ref	90997	TW	rman
+NpcInGame/Npcmap3.ref	91675	TW + ES	fishery
+NpcInGame/Npcmap3.ref	92343	TW	rer
+NpcInGame/Npcmap3.ref	93015	TW	rer
+NpcInGame/Npcmap3.ref	93689	TW	nior
+NpcInGame/Npcmap3.ref	101751	TW	rer
+NpcInGame/Npcmap3.ref	107125	TW	ant
+NpcInGame/Npcmap3.ref	107797	TW	ant
+NpcInGame/Npcmap3.ref	108469	TW	ant
+NpcInGame/Npcmap3.ref	109143	TW	rer
+NpcInGame/Npcmap3.ref	111157	TW	ant
+NpcInGame/Npcmap3.ref	111829	TW	ant
+NpcInGame/Npcmap3.ref	115191	TW	rer
+NpcInGame/Npcmap3.ref	116535	TW	rer
+NpcInGame/Npcmap3.ref	119223	TW	rer
+NpcInGame/Npcmap3.ref	121911	TW	rer
+NpcInGame/Npcmap3.ref	124597	TW	ant
+NpcInGame/Npcmap3.ref	129303	TW	rer
+NpcInGame/Npcmap3.ref	129973	TW	ant
+NpcInGame/npcdun08.ref	17	TW	dragon
+NpcInGame/npcdun08.ref	275	TW	gon

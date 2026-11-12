@@ -19,6 +19,23 @@ These *Dispel* materials are **live on the Wayback Machine** and can be pulled d
 
 > **Also archived:** Abalon's own site `abalonet.com/dispel/` (Korean redesign — `di_story1-3`, `di_features`, `di_faq`, `di_screenshot`, `di_character`, plus multiplayer pages `dispel_multi/`, `animation_multi`, `screenshot_multi`) [AB-SITE]. `wayback_grab.py` pulls these too.
 
+## Russian publisher assets (found 2026-08-29, secured 2026-09-14) — [RU-PATCH101] [RUSSOBIT-NEWS]
+
+| Item | Size / hash | Browse URL |
+|---|---|---|
+| **RU patch 1.01 — publisher's original** `patch101.exe` | **10,578,625** · md5 `b22cefd7bb32347f7ad9ab1f964eea3b` · sha1 `be619df15ec1395b355864b366819d023f423609` (two captures byte-identical; mirrored in [`mirror/`](mirror/)) | <https://web.archive.org/web/20020110042327/http://www.russobit-m.ru/rus/downloads/patch/patch101.exe> · <https://web.archive.org/web/20021031120439/http://www.russobit-m.ru/rus/downloads/patch/patch101.exe> |
+| Patch page (changelog + the patch's CD-KEY) | HTML | <https://web.archive.org/web/20020815103828/http://www.russobit-m.ru/rus/games/chern/download.shtml> |
+| Official box shot `box.jpg` | 19,578 B JPEG | <https://web.archive.org/web/20020107011900/http://russobit-m.ru/rus/games/chern/shoots/box.jpg> |
+| Localised screenshots `shoots/1.gif` … `10.gif` | GIF | `https://web.archive.org/web/2002/http://russobit-m.ru/rus/games/chern/shoots/1.gif` (… `10.gif`) |
+| Product page (RU marketing text) | HTML | <https://web.archive.org/web/20010718002325/http://www.russobit-m.ru/rus/games/chern/index.shtml> |
+
+## English minisite — Photoshop sources (found & mirrored 2026-10-07) — [E2-ENG]
+
+| File | Bytes · md5 | Browse URL |
+|---|---|---|
+| `dispel.psd` — layered mockup of the Dispel page (key art, logo, five-item menu, **no download item**) | 1,740,621 · `06d4d6adae415e7c32bff9a5bee3361d` | <https://web.archive.org/web/20011120205548/http://www.e2soft.com/e2/english/dispel.psd> |
+| `gamesite.psd` · `mirror.psd` · `wwar.psd` · `image/main/title.psd` | 2,127,880 · 2,181,518 · 1,617,279 · 30,211 | same host, captured 2001-11-20 → 2002-02-03 — hashes in [`mirror/manifest.tsv`](mirror/manifest.tsv) |
+
 ## Official product mini-site (`/dispel/html/`) — [E2-SITE]
 
 | Page | Browse URL |
@@ -52,6 +69,10 @@ Then download each as `https://web.archive.org/web/<timestamp>id_/<original>`.
 - **"13 questions to Abalon" developer Q&A** (2000-08-08) — multiplayer design, cut content, Dispel-2 stance, DIFECA 2000 [HELLES-13QA].
 - **Abalon's own Q&A board**: 817 readable post pages incl. webmaster answers (CD-key policy, Colosseum mail-out procedure, patch plans) [AB-BOARD].
 
+## Taiwanese publisher's minisite (T-Time, 2001) — recovered 2026-10-08 — [TTIME-WEB]
+
+`www.ttime.com.tw/dis/` — the 神鬼戰將 page of 2001-08-25 plus 36 files (screenshots, box, logo, layout graphics, two wallpapers at 800×600 and 1024×768) and product/news images 2001–2003. All images are in [`../assets/ttime-tw/`](../assets/ttime-tw/) except the four wallpaper BMPs, which are hashed in its `manifest.tsv` and recoverable from the listed Wayback URLs. One screenshot carries an English E2Soft marketing caption.
+
 ## Bonus: other E2Soft game patches archived (context) — [E2-CDX]
 
 Not Dispel, but preserved in the same domain and useful for dating/company history: War of Mirror (`/patch/mirror/mwef*.exe`, `MWM101p.exe`), Samguk/삼국 (`/patch/samkook/patch10x.exe`), Taejo Wanggun (`patch00028_wanggun1001.exe`, 12.6 MB), plus `chung2`, `trigger`, `nok2`, `kct` codenames. See [`docs/e2soft-catalog.md`](../docs/e2soft-catalog.md).
@@ -74,3 +95,7 @@ Record `filename, bytes, md5, sha1, source_url, retrieved_date` in a `manifest.c
 [IMG-CDX]: ../research/sources.md#img-cdx
 [CHOM]: ../research/sources.md#chom
 [OG-RU]: ../research/sources.md#og-ru
+[RU-PATCH101]: ../research/sources.md#ru-patch101
+[RUSSOBIT-NEWS]: ../research/sources.md#russobit-news
+[E2-ENG]: ../research/sources.md#e2-eng
+[TTIME-WEB]: ../research/sources.md#ttime-web

@@ -29,7 +29,11 @@ Thumbs.db
 *.mpg
 *.mpeg
 *.wmv
+*.psd
 # ...but DO keep small recovered images/screenshots under assets/
 !assets/**/*.jpg
 !assets/**/*.gif
 !assets/**/*.png
+
+# Scratch space for research runs — lives on the data drive, never committed
+TEMP/

@@ -21,6 +21,7 @@ Every name, alias, filename and encoding used to hunt Dispel's lost media — in
 | **디스펠 콜로세움** / unspaced 디스펠콜로세움 | EUC-KR `%B5%F0%BD%BA%C6%E7%20%C4%DD%B7%CE%BC%BC%BF%F2` (콜로세움 alone: `%C4%DD%B7%CE%BC%BC%BF%F2`) | official KR name of the multiplayer expansion [NAMU] [AB-BOARD] |
 | **Dispel Colosseum** | — | EN form used by the community [RDR-COLO] |
 | **디스펠 멀티 베타시디** | 베타시디 = EUC-KR `%BA%A3%C5%B8%BD%C3%B5%F0` | Anakin's label for the **beta CD-R v1.0** [ANAKIN-BLOG] |
+| **DISPEL COLOSSEUM SINGLE EDITION** | — | printed on the PL CD1 installer background (a bitmap, 2001-03-09) — the Polish edition's own label [DISCS] |
 | 데모버젼 / 체험판 / 영문 데모 | `%B5%A5%B8%F0%B9%F6%C1%AF` / `%C3%BC%C7%E8%C6%C7` / `%BF%B5%B9%AE%20%B5%A5%B8%F0` | era demo terminology (데모버젼 = E2Soft's own listing wording [E2-LIST-0202]) |
 
 ## 3. Companies & infrastructure
@@ -31,7 +32,7 @@ Every name, alias, filename and encoding used to hunt Dispel's lost media — in
 | **Abalon** | **아발론**, 아발론 스튜디오, Abalon Entertainment → Abalon Studio; site `abalonet.com` | `%BE%C6%B9%DF%B7%D0` [MOBY] [AB-CDX] |
 | **E2 Net** | **E2넷** — E2Soft's network service (live Nov 1999; on the Colosseum beta title screen) | `E2%B3%DD` [KGMA] [ANAKIN-BLOG] |
 | Successor | **Zeus Media / 제우미디어** (merged 2003-11); Gamemeca 게임메카 | 제우미디어: `%C1%A6%BF%EC%B9%CC%B5%F0%BE%EE` [INEWS-MERGER] |
-| Partners | Acclaim 어클레임; Lyon Music 라이온뮤직?; Trigger Soft; TW 光譜資訊/Spectrum; RU Russobit-M/Руссобит-М + Akella; ES Zeta Multimedia | 어클레임: `%BE%EE%C5%AC%B7%B9%C0%D3` [E2-HIS] [ALI213] |
+| Partners | Acclaim 어클레임; Lyon Music **리옹 뮤직** (print: PC파워진 1999-08 p.167 [KGMA]); Trigger Soft; TW 光譜資訊/Spectrum; RU Russobit-M/Руссобит-М + Akella; ES Zeta Multimedia; TW **T-Time** (光譜資訊, `ttime.com.tw`) [TTIME-WEB]; PL IDG Poland; GR **벤더스인터액티브** [ETNEWS-2001]; Mirror War developer **L&K로직코리아**; its sequel's publisher **eSofnet 이소프넷** (`esofnet.co.kr`) [ESOFNET-WEB]; the KGPC **게임종합지원센터 / Game Infinity** (`gameinfinity.or.kr`) [ECTS-2001]; WWII developer **Dream Enterprise 드림엔터프라이즈** (`dream21c.co.kr`) [DREAM-WEB]; **search tip (2026-10-21):** IA's CJK OCR spaces characters — query 神 鬼 战 将, 封 魔 志, 디 스 펠 [CJK-OCR]; 2001 Korean demo mirrors: **DemoLand 데모랜드** (`demoland.co.kr`), **Game Best 게임베스트** (`gamebest.co.kr` / `gamebest.com`) [DEMOLAND] | 어클레임: `%BE%EE%C5%AC%B7%B9%C0%D3` [E2-HIS] [ALI213] |
 
 ## 4. Era people & handles (details in [community.md](community.md))
 
@@ -81,6 +82,8 @@ Bandal Frondo  Beron Sron  Bercuss Yam  Ivan Shen  Arob Sennu  Abel Yam
 
 > **Note on ADON**: the pre-release/marketing hero name only — the shipped game lets the player name the hero, and the string is absent from retail data [GAMEDATA]. So `ADON` inside a build = **pre-release material**.
 
+**English-data alert keys (2026-10-07)** [STOREDB-EN]: lines of the lost English shop and inn database, e.g. `"there is a room at 23GOLD"` · `"may the Goddess of Fortune be with you"` · `"haggling. OK. I'll deal at that price"` (all 105: [`../found-media/recovered/store-db-english-remnants.tsv`](../found-media/recovered/store-db-english-remnants.tsv)). A hit outside the TW/ES game files means the English data line. Extended 2026-10-08 with database fragments: `"owner of weapon shop"` · `"herb collector"` · `"Shereg King"` · `"minstrel"` ([`../found-media/recovered/english-data-remnants.tsv`](../found-media/recovered/english-data-remnants.tsv)).
+
 ## 7. Korean lore terms
 
 `에쉬` (Aesh) · `쉐레그` (Shereg) · `얌` (Yam) · `드만` (DMAN continent) · `아돈` (Adon — pre-release hero name) · `교황 피아치` (Pope Piachi) · `야스헨` (Yass Hen) · `르와츠켈` (Razkel) · `실프의 날개` (cut item) · `부활의 제단` (Resurrection Altar) · `소울젬` (Soul Gem) · `갈가돌` (Galgadol) · `하라스` (Haras) · `엘로힘` (Elohim). *(Daemonlon's Korean form is unattested in our recovered-era texts — the cut land appears mainly in EN materials [E2-ENG].)*
@@ -123,3 +126,12 @@ Bandal Frondo  Beron Sron  Bercuss Yam  Ivan Shen  Arob Sennu  Abel Yam
 [GMECA-ECTS]: sources.md#gmeca-ects
 [AB-NEWS-2000]: sources.md#ab-news-2000
 [AB-NEWS-2001]: sources.md#ab-news-2001
+[STOREDB-EN]: sources.md#storedb-en
+[ETNEWS-2001]: sources.md#etnews-2001
+[DISCS]: sources.md#discs
+[TTIME-WEB]: sources.md#ttime-web
+[ESOFNET-WEB]: sources.md#esofnet-web
+[ECTS-2001]: sources.md#ects-2001
+[DREAM-WEB]: sources.md#dream-web
+[CJK-OCR]: sources.md#cjk-ocr
+[DEMOLAND]: sources.md#demoland

@@ -16,7 +16,7 @@
 | Korean release | **2000** (~Q2; review 24 Jun 2000) | C [GMECA-REV] |
 | In development since | at least early **1999** (PC Champ preview, Feb 1999) | C [NAMU] |
 | Trade shows | **TGS (March)** · **E3 (May, LA — twice)** · **DIFECA 2000 (Seoul)**; **ECTS 2000** = E2Soft company booth (Dispel's presence unconfirmed) | C [AB-NEWS-2000] [E2-HIS] [DIFECA-2000] — details in [`exhibitions.md`](exhibitions.md) |
-| Multiplayer expansion | **Dispel Colosseum** (디스펠 콜로세움), free patch + mail-out CDs ~2001 | C [NAMU] [ANAKIN] |
+| Multiplayer expansion | **Dispel Colosseum** (디스펠 콜로세움), free patch + mail-out CDs ~2001; era news lists **a multiplayer-only dungeon** among its additions ⭑ [KGMA] | C [NAMU] [ANAKIN] |
 | Recognition | **대상 (grand prize)**, Ministry of Culture & Tourism game pre-production support program (게임사전지원제) [AB-NEWS-2000] [KGMA]; separately, a **정통부 (MIC)** pre-production-support selected title [E2-HIS] | C |
 | System requirements | Win 95/98, Pentium MMX 233+, 64 MB RAM+, SVGA, 4× CD-ROM, **DirectX 7.0** per the KR site [E2-SITE] *(the English mini-site, Mar 2001, lists DirectX 6.0 [E2-ENG-KR] — discrepancy noted)* | C |
 | English subtitle **"Lord of Darkness"** | **primary source found 2026-08-05**: printed under the logo in PC게임매거진 1999-05 p.152 [KGMA] ([press timeline](../research/press-timeline.md)) — an **era pre-release subtitle**, absent from the shipped game/packaging. *OCR reads "LORD OF DARKNES[S]" (final letter clipped in OCR — visual confirmation of the scan pending)* | C (existence) / spelling per OCR [KGMA] |
@@ -27,7 +27,7 @@ The official product pages survive on the Internet Archive under both `e2soft.co
 
 **World:** the continent **DMAN**, divided into four kingdoms — **DAEMONLON, AESH, YAEM, SHEREG** *(official English spellings vary across E2Soft's own pages: DEAMONLON/DAEMONON, YAEM/YAMM [E2-ENG])*.
 
-**Mythology (from the official prologue; © E2Soft/Abalon, paraphrased):** the gods created DMAN and its people, who turned to war. The destruction-god **Harass** (하라스) descended to slaughter humanity; the creation-god **Bara** (바라) opposed him and the gods split into warring camps. The power-god **Gid** (기드) forged colossal stone giants, the **Galgadol** (갈가돌); in answer **Hallom** (할롬), Bara's son and god of dreams, created **dragons**. Riding a white dragon, Hallom felled Harass, who was **sealed** on DMAN. Mourning the dead, Bara raised the paradise **Elohim** (엘로힘) and departed — but Harass foretold his return when mankind again filled the world.
+**Mythology (from the official prologue; © E2Soft/Abalon, paraphrased):** the gods created DMAN and its people, who turned to war. The destruction-god **Haras** (하라스) descended to slaughter humanity; the creation-god **Bara** (바라) opposed him and the gods split into warring camps. The power-god **Gid** (기드) forged colossal stone giants, the **Galgadol** (갈가돌); in answer **Hallom** (할롬), Bara's son and god of dreams, created **dragons**. Riding a white dragon, Hallom felled Haras, who was **sealed** on DMAN. Mourning the dead, Bara raised the paradise **Elohim** (엘로힘) and departed — but Haras foretold his return when mankind again filled the world.
 
 **Main plot:** the hero — **named "Adon" (아돈) in the pre-release materials, but in the shipped game the player names the character at creation** [OWNER]; the name occurs nowhere in the retail data files [GAMEDATA] — of Daemonlon rises against a tyrannical **Pope** who declares mass heresy, allying with the resistance leader and dragon-summoner **Shem** (쉠). The **final boss is Pope Piachi** (교황 피아치). *(Foreign localizations garble these names — the Russian description renders them "Piatstsi", "DVAN(E)", "DIMONLON" [OG-RU]; the Spanish thread spells the continent "Dman" [ABSOC]; the Korean spellings above are canonical.)*
 
@@ -35,7 +35,7 @@ Story chapters on the site are titled e.g. **여명** ("Dawn") and a chapter set
 
 ## Gameplay systems (confirmed) — sources: [E2-SITE] [NAMU]
 
-- **Morality ("Moral") system** — quest choices shift the hero good↔evil; good unlocks stronger **light magic**, evil stronger **dark magic**. Roughly **120 spells** total (~80 light, ~40 dark). (Story impact is modest.)
+- **Morality ("Moral") system** — quest choices shift the hero good↔evil; good unlocks stronger **light magic**, evil stronger **dark magic**. **Spell count is disputed**: the design/marketing total printed from 1999 on is **120 (~80 light / ~40 dark)**, while E2Soft's own English feature page says *"over 40"* and post-release sources count **~41 implemented** [E2-ENG] [SWM] ⇒ read 120 as the plan, the 40-odd figure as what shipped. (Story impact is modest.)
 - **Character creation** — **name** (the hero is player-named; "Adon" was only the pre-release/marketing name [E2-ENG] [GAMEDATA]), gender / hair / class.
 - **Weapon & armor "editor"** — an enhancement system: insert catalysts to upgrade gear; attempts can **fail and destroy the item**.
 - **Party / companions** — a fallen companion drops a **Soul Gem** (소울젬), revived at a **Resurrection Altar** (부활의 제단), one per nation.
@@ -45,9 +45,15 @@ Story chapters on the site are titled e.g. **여명** ("Dawn") and a chapter set
 
 *(Unused spells, a debug console, and a hidden developer message in retail are documented on TCRF [TCRF] — see [`../lost-media/03-beta.md`](../lost-media/03-beta.md).)*
 
+**Cheat/debug strings inside the retail `Dispel.exe`** (read first-hand 2026-08-19 [GAMEDATA]): `Cheat Enabled`, `Show me the monkey`, `Too cruel`, `Not enough blood`, `Pupil of archmage`, `Avatar comes`, `Turn off the light`. The binary also carries the internal skill/stat vocabulary (`PICKPOCKET`, `LOCKPICK`, `HAGGLE`, `DISARMTRAP`, `DETECTTRAP`, `WIZARDRY`, `HOLYMAGIC`, `DARKMAGIC`, `POLEARM`, `ARCHERY`, `EDGEDWEAPON`, `BLUNTEDWEAPON`, `MORAL`) and English spell symbols beside the localized names — useful both for documentation and for identifying any build.
+
+**Localization is baked into the executable**: display strings are hard-coded, so **each language version is a separate build** (PL binary = Polish labels, RU = Russian) [GAMEDATA]. The four classes appear in the PL build as *Rycerz / Wojownik / Łucznik / Mag*. Data files carry text too, localised by overwriting strings in place — which is why the Taiwanese and Spanish copies of the shop and inn database `STORE.DB` still hold leftovers of an **English** version [STOREDB-EN].
+
+**Cross-build evidence (2026-09-14):** the Polish 1.4x executable runs the Spanish data files with only GUI strings changing language [ABSOC-2] — the builds are one engine line differing in string tables; the ES copy-protection check sits at 0x1E18–0x1E21. The KR and TW retail **title / character-creation screens render in English** [OPCSTORY] [RUTEN], so an English title screen is not proof of the English build — look for English in-game dialogue and the vocabulary in [`../lost-media/01-english-demo.md`](../lost-media/01-english-demo.md).
+
 ## Cut content (developer-confirmed)
 
-- **The kingdom of DAEMONLON as a playable area.** *(Confirmed from the files themselves 2026-08-06: the string `DAEMONLON` occurs nowhere in the shipped game data — only `Aesh`, `Shereg`, `Yam` and their towns do [GAMEDATA].)* The official **English feature page** describes it as the *first* area: *"first area called 'Daemonlon' Section contains dark and poisonous swamps take about 20 hours playtime"*, and the story page names **NAHASHI, "capital of DAEMONON"**, as hero Adon's destination [E2-ENG]. Era Korean press (May 1999) had described the same region as the humid poison-rainforest of the **final battle**, one of 4 planned "Sections" [KGMA] ([press timeline](../research/press-timeline.md)) — so the region migrated from *last* to *first* in the plans before being cut entirely. The shipped game's playable lands are **Aesh, Shereg and Yam** [OWNER] [E2-SITE]. *(Any build containing a Daemonlon/Nahashi area would be a pre-release find of the first order.)*
+- **The kingdom of DAEMONLON as a playable area.** *(Confirmed from the files themselves 2026-08-06: the string `DAEMONLON` occurs nowhere in the shipped game data; the playable lands are **Aesh, Shereg and Yam**. Note that **NAHASHI — Daemonlon's capital in the pre-release lore — DOES appear in the retail data** as a town name, so Nahashi alone is not a pre-release discriminator [GAMEDATA].)* The official **English feature page** describes it as the *first* area: *"first area called 'Daemonlon' Section contains dark and poisonous swamps take about 20 hours playtime"*, and the story page names **NAHASHI, "capital of DAEMONON"**, as hero Adon's destination [E2-ENG]. Era Korean press (May 1999) had described the same region as the humid poison-rainforest of the **final battle**, one of 4 planned "Sections" [KGMA] ([press timeline](../research/press-timeline.md)) — so the region migrated from *last* to *first* in the plans before being cut entirely. The shipped game's playable lands are **Aesh, Shereg and Yam** [OWNER] [E2-SITE]. *(A build containing a playable **Daemonlon area**, or the strings `DAEMONLON`/`ADON`, would be a pre-release find of the first order.)*
 - **The 1998–99 proto-lore.** The first previews describe a different world: **"Satanas" (사타나스), five continents**, villain **Cloud Moss of the kingdom Bama**, 120 planned spells — all replaced by the shipped Dman/Harass cosmology by Feb 2000 [KGMA] ([press timeline](../research/press-timeline.md)).
 - **Sylph's Wing (실프의 날개)** — an item the developers *"wanted to put in, but couldn't due to circumstances"* — confirmed by Abalon staff themselves in a fan-recorded Q&A, Aug 2000 [HELLES-13QA].
 - **"Yam's Spooky Corn" event** — deleted per the official Patch 1.31 release notes [E2-PATCHES].
@@ -57,6 +63,8 @@ Story chapters on the site are titled e.g. **여명** ("Dawn") and a chapter set
 ## Reception (period)
 
 Gamemeca's 24 Jun 2000 review [GMECA-REV] praised the magic and morality systems but criticized frequent **crashes**, dark visuals, awkward animation, and the odd mix of "Korean text with English voice effects."
+
+**Market and sales traces (added 2026-09-14):** on Gamemeca's own auction board two retail copies hammered at **26,000원 and 20,000원** in mid-October 2000 (Diablo II 36–39k the same week) — normal mid-tier value four months after release [GMECA-ADMIN]. A 2011 Korean game-history post attributes **"1만장 이상"** (10,000+ copies) to a period article it does not name — unlocated, treat as a claim [DC-CHRONO]. A viewer recalls the game being *"advertised enormously as the Korean Ultima"* [YT-MINE]. The Russian retail build shipped **without multiplayer** although the publisher advertised 8-player IPX/TCP play [RUSSOBIT-NEWS] [KG-REVIEW]; a Taiwanese player reported a progression-blocking bug at the hut NW of Fetae after delivering the king's letter [PTT-MEGA].
 
 ## Related / sibling games (disambiguation) — source: [E2-CDX]
 
@@ -69,6 +77,7 @@ E2Soft/Abalon siblings include **Droiyan / Droiyan 2** (드로이얀), **Samguk 
 [KGMA]: ../research/sources.md#kgma
 [OWNER]: ../research/sources.md#owner
 [GAMEDATA]: ../research/sources.md#gamedata
+[SWM]: ../research/sources.md#swm
 [DIFECA-2000]: ../research/sources.md#difeca-2000
 [E2-SITE]: ../research/sources.md#e2-site
 [AB-SITE]: ../research/sources.md#ab-site
@@ -87,3 +96,13 @@ E2Soft/Abalon siblings include **Droiyan / Droiyan 2** (드로이얀), **Samguk 
 [E2-ENG-KR]: ../research/sources.md#e2-eng-kr
 [OG-RU]: ../research/sources.md#og-ru
 [LOG]: ../research/sources.md#log
+[ABSOC-2]: ../research/sources.md#absoc-2
+[OPCSTORY]: ../research/sources.md#opcstory
+[RUTEN]: ../research/sources.md#ruten
+[GMECA-ADMIN]: ../research/sources.md#gmeca-admin
+[DC-CHRONO]: ../research/sources.md#dc-chrono
+[YT-MINE]: ../research/sources.md#yt-mine
+[RUSSOBIT-NEWS]: ../research/sources.md#russobit-news
+[KG-REVIEW]: ../research/sources.md#kg-review
+[PTT-MEGA]: ../research/sources.md#ptt-mega
+[STOREDB-EN]: ../research/sources.md#storedb-en

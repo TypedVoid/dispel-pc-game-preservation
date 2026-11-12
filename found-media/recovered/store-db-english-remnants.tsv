@@ -1,0 +1,110 @@
+# English text recovered from STORE.DB (shop and inn dialogue database, 54 records x 948 bytes)
+# Sources: the Taiwanese retail build (光譜資訊, 2001) and the Spanish retail build (Zeta Multimedia, 2003) both wrote their
+# translations over an ENGLISH copy of this file. Each localised line overwrote the start of the English line; the rest survives
+# behind the string terminator. Where both builds kept the same bytes they agree exactly (0 conflicts). See research/sources.md#storedb-en.
+record	field_offset	survives_in	english_text_(start_lost)
+0	343	TW	or my guest. If you want to check in, there is a room at 23GOLD.How's that?
+0	738	TW + ES	I have nothing left to say, go and have a rest, please.
+1	330	TW + ES	you'll feel lucky to be here. Well, look around the store pleasantly. But the prices are little high.
+1	762	TW	's a shame but, anyway that price would be fine.
+1	887	TW	tore. Don't bother me, and get out.
+2	320	TW + ES	sale much. I'm just satisfied to get you the information of the weapons and a little bit of comfort during your visit.
+3	303	TW	re. Then, look around whether there is any magic you want.
+3	740	TW + ES	but haggling. OK. I'll deal at that price.
+3	850	TW + ES	. Otherwise I won't sell it.
+4	334	TW	After all, being comfortable is the best thing. Oh, the price is 20GOLD. How's that?
+4	852	TW	r you need a good rest.
+5	272	TW	e quality isn't poor, so look around carefully if you need something.
+6	293	TW	's good to see you in my store.
+6	742	TW + ES	ice with pleasure. Anyway, may the Goddess of Fortune be with you.
+6	882	TW	so please understand me.
+7	302	TW	ch are scarce in other stores. Well, look around for goods.
+8	359	TW + ES	weapons in this store. You will be satisfied because these are all good and various. Well, what do you want?
+8	734	TW + ES	e to agree with that price.
+9	361	TW	ortant factor for an inn. There will be many other guests, so do what you want.
+9	726	TW	ere. Have a good rest.
+9	862	TW	This inn is good enough.
+10	302	TW	a ha. Anyway look around if you need any magic, young man.
+10	875	TW + ES	y greedy. Go to the other store and find out.
+11	321	TW	something. Well, have a look.
+11	751	TW	for you, young man.
+12	349	TW	tore to find out useful goods for your adventure. You'll be satisfied with the quality and price.
+12	750	TW	t price you wanted.
+12	876	TW	that price.
+13	411	TW + ES	er than those of other places, so if you decide to stay here, I'll give you a good room.
+13	853	TW	ke this inn. Good-bye.
+14	409	TW + ES	o be here than to be in the cheap weapon store. Well, what do you want?
+14	741	TW	down for you.
+14	871	TW	at price. Get out.
+15	283	TW + ES	ny things here because there aren't many customers. Look around if you need one.
+15	794	TW	r, and I'll deal with you
+15	885	TW	stomer a while ago. Anyway I can't live until this evening with16-
+16	318	TW	ion of the village and then just go away. Aren't you one of them? Otherwise give me 22GOLD.
+17	360	TW + ES	s. In other words, we are the cheapest store in Aesh. Ha ha, you are a very lucky person. How's that? Why don't you look around?
+17	741	TW	l concede for you.
+17	873	TW	don't want to deal with you, so get out. Gosh...
+18	326	TW + ES	ride ourselves on its cleanness. You can be recovered from your fatigue in this inn. Do you want a room?
+18	742	TW	ue during your stay.
+19	337	TW + ES	ter looking around? It will be easy to look around because we have not much goods here.
+19	879	TW + ES	price too much. I can't deal with you.
+20	312	TW	ike you, Ha ha. I'm worried I made you annoyed. Anyway, look around deliberately.
+20	873	TW + ES	n't deal at such a price. Good-bye.
+21	369	TW + ES	mind? I had used magic before. Wait, did you say you can use which magic?
+21	759	TW	deal at that price you said.
+21	898	TW + ES	ing left to say, so get out.
+22	405	TW + ES	ou want to rest here, I'll give you a good room at 20GOLD. How's that?
+23	363	TW	around mighty magic which is rare in other places.
+23	741	TW	at that price you want.
+23	893	TW	t deal at that price, good-bye.
+24	355	TW + ES	ve got various things here. You'll be satisfied with those, Ha ha.
+24	422	TW + ES	ou're tougher than I thought. I don't make much money from it, but I'll deal at that price if you want to. You're tougher than I thought. I don't make much money from it, but I'll deal at that price if you want to.
+24	776	TW	t price if you want to.
+25	357	TW + ES	be enough. I can't do anything about it, but it's so embarrassing. Wait, what do you want?
+26	437	TW + ES	, young man, I'll be happy again remembering my past dream for several days. It's 18GOLD, and will you stay in?
+26	869	TW	f you visit again, young man.
+27	316	TW	ers... I don't know whether there's what you want, but just survey.
+28	374	TW + ES	After all, don't you feel at ease to have enough of great weapons to go on a perfect adventure? Seeing is believing.
+28	769	TW + ES	e price but it's a deal.
+29	275	TW	e there would be good items. It might be a little expensive...
+29	750	TW + ES	osh, it's not OK. Don't try to bother me, and get out.
+30	337	TW + ES	ers. Anyway, there's no cheaper place than here in Dman. It's just 15GOLD. Ah-! Gosh, darn yawn. Hey, will you stay in?
+30	733	TW	d with the low price.
+31	341	TW	t for a long time... Then stay here. Probably it's enough to relieve your fatigue. It's 18GOLD.
+32	322	TW + ES	e th-is... Whew! Anyway lo. lo. look a. around w. what y. you w-ant.
+33	330	TW	s not too expensive to rest your body, so stay here. How's that?
+34	365	TW	but we have something necessary. Tell me after you look around, hee-hee...
+34	749	TW	Good luck to your adventure, Hee-hee...
+35	306	TW	thing to fill up while you're here. Don't hesitate and listen to my word. What do you think?
+35	882	ES	t that price, gosh!
+36	438	TW + ES	ferent. They have good manners and stand no comparison with the common people. It's 24GOLD, will you stay here?
+36	879	TW	for here.
+37	381	TW + ES	place, so I'm happy, too... Oh, I forgot to ask you to look around. Ha ha.
+37	885	TW	l at that price. Sorry.
+38	343	TW	yself to just earn money. I don't know whether there's what you want, but don't worry about the quality.
+38	747	TW	about the price. OK, let's deal with pleasure.
+39	372	TW + ES	o flatter those who can't think of anything but a power struggle. Oh, forget what I said. What do you want?
+39	731	ES	I'll take your request, OK?
+39	820	ES	Caramba, me has defraudado. Me has quitado toda la ilusi
+39	893	TW	l at that price. Gosh!
+40	381	TW + ES	y, but I was good to see you, young man... Well, look around.
+41	345	TW	. Many handsome men like you come here. Do you want a room? It's 24GOLD.
+41	859	TW	nn. Well, good-bye.
+42	430	TW + ES	t more here, it would be no use, so I'm sad. Look around. Maybe there are some you're looking for.
+42	749	TW	eal at the price you wanted.
+42	893	TW + ES	eal at that price.
+43	411	TW + ES	l dish sometimes. How's that? Would you stay in? It's 20GOLD.
+44	363	TW	at we don't have various goods. Well, look around what you want.
+45	254	TW + ES	k around the goods than listen to me. OK?
+45	725	TW	have your own way.
+45	881	TW	lk anymore, get out.
+46	403	TW + ES	use it makes me feel bad. Anyway I hate to see a person talking too much. It's 22GOLD, what are you gonna do?
+46	749	TW + ES	tay here. Have a rest.
+47	332	TW	job. Ha ha! Anyway we don't sell at high price, so look around comfortably.
+48	328	TW + ES	don't care about your feeling... It's not too expensive, so look around.
+48	764	TW	than I thought. OK, it's a deal.
+49	355	TW	ces, so you'll be satisfied with that. Do you want a room?
+50	412	TW + ES	venturers because of my old habit. Ha ha! How's that? Will you stay here? It's just 16GOLD.
+51	286	TW	f you need to buy a weapon, look around and have a talk again, well...
+51	759	TW	as you wanted with pleasure.
+52	360	TW	heir fingerprints on my precious goods. Well, what do you want?
+53	301	TW	e. Anyway stay here comfortably. Oh! It's 20GOLD.

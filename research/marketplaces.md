@@ -9,8 +9,8 @@ Where a **Dispel big box, press kit, or preview/demo disc** could surface. Most 
 
 | Target | Result |
 |---|---|
-| **KOBAY live auctions** — 디스펠 | **0 results** (both 데일리경매 and 삶의흔적 categories; live listings only — sold-history needs an account) |
-| **중고나라** | `web.joonggonara.co.kr` is dead; the service lives in the Naver cafe — **needs a Naver account** (Naver is blocked for the browser extension by policy; search `cafe.naver.com/joonggonara` for 디스펠 manually) |
+| **KOBAY live auctions** — 디스펠 | ⚠ **not established** — re-checked 2026-08-29: the search box returns the site's index page to every scripted and browser-driven query, so no result set was ever actually seen. Human task with a logged-in session. *(Earlier note said 0 results (both 데일리경매 and 삶의흔적 categories; live listings only — sold-history needs an account)* **Update 2026-08 (sweep): the POST search does answer — control query `게임` = 203 items; 디스펠 / 이투소프트 / 아발론 = none across live, shop and ended lists** [SWEEP-2608] |
+| **중고나라** | *(2026-10-07: the `web.joongna.com` site now renders in a real browser — see the re-check table below)* `web.joonggonara.co.kr` is dead; the service lives in the Naver cafe — **needs a Naver account** (Naver is blocked for the browser extension by policy; search `cafe.naver.com/joonggonara` for 디스펠 manually). **2026-08: `web.joongna.com` blocks every route (CloudFront 403 / JS shell / API 404) — still unchecked** [SWEEP-2608] |
 | **Google sweeps** — "디스펠" 아발론 패키지 / "디스펠 콜로세움" | **no sale/auction traces** of the Korean big box or any Colosseum(-beta) CD — only wikis, period articles, blogs |
 | **Bunjang API** (earlier) | 0 game items |
 | **Colosseum beta CD** | **no second copy ever documented or sold anywhere** — the only known specimen is Anakin's [ANAKIN-BLOG]; the r/DispelRPG community actively hunts it [RDR-COLO] |
@@ -20,6 +20,55 @@ Where a **Dispel big box, press kit, or preview/demo disc** could surface. Most 
 [ANAKIN-BLOG]: sources.md#anakin-blog
 [RDR-COLO]: sources.md#rdr-colo
 [NAMU]: sources.md#namu
+
+## Re-check 2026-10-07 — Korean markets first [MARKETS-2610]
+
+| Venue | How it was searched | Result |
+|---|---|---|
+| **KOBAY** | session POST search (control `게임` = 350 live lots) + **visual review of 88 PC-game / magazine lots (256 photos)** | ❌ no Dispel / Colosseum / E2Soft; magazine-only PC파워진 2000–2001 lots (no 부록 CD mentioned), ending ≈ 2026-10-11 |
+| **중고나라** | web search — **now reachable in a real browser** | ❌ `디스펠` = a necklace; siblings only (Mirror War ×3 incl. *Evil Force* 200,000원; Droiyan ×2); a seller of disc-less classic magazines incl. **PC플레이어 2000–2001** |
+| 번개장터 · 당근 · 옥션 · 알라딘 중고 · 헬로마켓 | site search | ❌ homonyms only (a 2025 novel *디스펠*, watches, cosmetics) |
+| G마켓 · 11번가 · 네이버쇼핑 | — | ⚠ did not render / policy-blocked |
+| Ruten (TW) | API | unchanged: the genuine NT$1,899 bare 2-disc set is live; one more dropship "big box" fake (2026-09-30) |
+| eBay | site search | ES *Titanium* only ($9.57–28); `디스펠` = 0 |
+| Meshok (RU) | browser | the Moscow auction closed; two lots remain |
+
+## Re-check 2026-10-23 — bulk lots by photo [MARKETS-2623]
+
+Goal: a Dispel or Colosseum disc hiding in an unlabelled "box of old CDs". Such lots are titled only *고전 PC게임 CD 일괄* / *추억의 게임CD 모음*, so the photos are the search.
+
+| Venue | How it was searched | Result |
+|---|---|---|
+| **번개장터** | newest-first search in Chrome (`m.bunjang.co.kr/search/products?q=…&redirect_global=false`) → 178 listings via the product-detail API; photos of 7 bulk lots (≈70 discs) | ❌ no Dispel / Colosseum; E2Soft only as a sealed 태조왕건 |
+| **당근** | 23 queries (1,556 listings); **39 unlabelled PC-CD lots, 162 photos** + full-size crops of 7 shelf/heap shots | ❌ none; siblings: an unopened 거울전쟁 은의 여인 inside a Warcraft III lot, a Droiyan CD |
+| **중고나라** | search pages by script (17 queries, 253 listings); 8 lots, 53 photos (one spread of ≈200 jewel cases, 1997–2002) | ❌ none; siblings: 거울전쟁 ×3 (incl. the 게임피아 cover CD of 어드밴스드 은의 여인), 드로이얀 ×2, 태조왕건 ×2 |
+| **KOBAY** | session POST with the full search form (control `게임` = 381); 12 unlabelled PC-CD lots, 17 photos (≈150 discs) | ❌ none; every E2Soft name = 0 |
+| 알라딘 · 옥션 | script | the 2025 novel only · 403 to scripts |
+
+**For the next sweep:** a 당근 listing page carries its own `"images":[…]` array (the other images on the page belong to recommendations); 중고나라 keeps older photos under `cafe-article-data/live/` (≈768×1024 at most); KOBAY needs every field of its search form.
+
+## Re-check 2026-11-06 [MARKETS-2611]
+
+| Venue | New listings since 10-23 | Result |
+|---|---|---|
+| **KOBAY** | 985 (control `게임` = 482); 58 unlabelled lots, 176 photos | ❌ no Dispel / Colosseum; sibling: a sealed **거울전쟁 Advanced: 은의 여인** (eSofnet *Game and Dream*), ending 2026-11-12 |
+| **번개장터** | 97; 7 lots incl. a heap of 50+ loose discs | ❌ none |
+| **당근** | 660; 3 lots | ❌ none (아발론 = the board game) |
+| **중고나라** | 80; 1 lot (the 68-disc wallet already seen on 당근) | ❌ none |
+
+Also seen: 하우PC 2001-08 and PC사랑 2002-03 cover CDs — the general-PC-magazine lane [NLK-HOWPC].
+
+## Sweep snapshot, August 2026 (browser observations — re-check before quoting) [SWEEP-2608]
+
+| Venue | Item | Price | Notes | Source |
+|---|---|---|---|---|
+| **Meshok** (RU) | *Чернокнижник* jewel case ×2 — Krasnodar buy-now (to 2026-09-10); Moscow auction ended 2026-09-17 (closed by 2026-10-07) | ₽110 / from ₽500 | cheapest verified Dispel anywhere; the insert advertises a 2001 magazine promotion; a completed lot #74810416 shows the licensed release circulates | [MESHOK] |
+| **eBay ES** ×5 | Dispel Titanium (Zeta Games, Grupo Zeta) | €7.73–18.90 | the 2003 edition in its DVD-style case; E2 Soft + Abalon logos on the inlay; siblings Droiyan II / Mirror War Titanium also live (eBay, todocoleccion) | [EBAY-ES] |
+| **Ruten** (TW) | 神鬼戰將 bare 2-disc set, dealer 隨緣電玩 (listed 2017, stock 1) | NT$1,899 | the only genuine TW listing; **"big box" listings at NT$17–23k are dropship fakes** (seven shops, stock in the dozens) — their photos prove a complete big box exists somewhere, probably on 闲鱼 | [RUTEN] |
+| KOBAY / Bunjang / Danggeun | 디스펠 · 이투소프트 · 아발론 | — | method-verified zero | [SWEEP-2608] |
+| 중고나라 Joongna | — | — | **unreachable in Aug 2026** — checked in a browser 2026-10-07 (no Dispel) | [SWEEP-2608] [MARKETS-2610] |
+| Yahoo Auctions TW / Mercari JP / Suruga-ya | 神鬼戰將 / Dispel | — | film homonyms only / no items | [SWEEP-2608] |
+| eBay, South-Korea-based sellers of 1998–2003 big-box titles | — | — | a want-to-buy channel, not a find | [SWEEP-2608] |
 
 ## What was checked programmatically (2026‑07‑21)
 
@@ -54,6 +103,7 @@ Where a **Dispel big box, press kit, or preview/demo disc** could surface. Most 
 | **蝦皮 Shopee TW** | `https://shopee.tw/search?keyword=神鬼戰將` |
 | **Yahoo奇摩拍賣** | `https://tw.bid.yahoo.com/search/auction/product?p=神鬼戰將` |
 | **PChome 商店街 / 二手** | search `神鬼戰將` |
+| **闲鱼 Xianyu** (CN) | probable origin of the TW big-box photo set reused by Ruten dropshippers — unexplored, needs a CN account [RUTEN] |
 
 ## 🇯🇵 Japan — best for press kits / promo (TGS/E3/Acclaim era)
 
@@ -76,3 +126,10 @@ Where a **Dispel big box, press kit, or preview/demo disc** could surface. Most 
 - **Save searches / set alerts** on eBay, Yahoo Auctions JP, Ruten, KOBAY — a one‑off obscure listing is easy to miss.
 - A **press kit / preview CD** from **ECTS 2000** (London) or **E3 1999** is the item most likely to hold the demo or a trailer — chase the **Acclaim** angle (Acclaim signed Dispel for the West; see [`../docs/exhibitions.md`](../docs/exhibitions.md)).
 - When anything appears: record **exact title, photos, seller, price**, and if it's a disc, get a **byte‑exact image + MD5/SHA‑1** before anything else ([`../lost-media/01-english-demo.md`](../lost-media/01-english-demo.md) checklist).
+[SWEEP-2608]: sources.md#sweep-2608
+[MESHOK]: sources.md#meshok
+[EBAY-ES]: sources.md#ebay-es
+[MARKETS-2610]: sources.md#markets-2610
+[MARKETS-2623]: sources.md#markets-2623
+[MARKETS-2611]: sources.md#markets-2611
+[NLK-HOWPC]: sources.md#nlk-howpc

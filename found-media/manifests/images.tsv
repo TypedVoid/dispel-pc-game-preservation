@@ -1,0 +1,14 @@
+# Disc images: whole-image hashes, ISO9660 volume data and data-sector EDC check (computed 2026-10-08 by our own reader).
+# "owner" = the project owner's images (originals not in the repo). ES rows = the community CloneCD images inside the IA item Videogame_gghfgfrrr.
+# edc_* counts cover the data-track sectors of raw (2352-byte) images; 2048-byte images carry no EDC. See research/sources.md#discs.
+image	source	file	bytes	md5	sha1	crc32	sector_bytes	volume_label	pvd_created	volume_sectors	files	edc_ok	edc_bad	manifest
+KR CD1	owner	Dispel_1.mdf	649791744	38b3b73ea8244bbf00524be86d4e6e36	a8bb94c822661ea6521fdfe94b3e040b3aa9783b	13d5b49f	2352	DISPEL_1	20000427022603	276120	34	276120	0	dispel-kr-cd1.tsv
+KR CD2	owner	Dispel_2.bin	657299328	caeaf7410bb30669efe0e5116faa967f	2754ea167935eac9ef3df7d0faa5d9febca97341	f3ace46c	2352	DISPEL_2	20000426104036	146039	30	146038	1	dispel-kr-cd2.tsv
+TW CD1	owner	神鬼戰將_中文版_CD1.iso	288552960	8eeec125379b59997c87542ed7f9ea8f	507ae53e27ac3137d4cfb08c5ed717fd39cf5050	3da52237	2048	NEW	20010904152400	140893	10	n/a	n/a	dispel-tw-cd1.tsv
+TW CD2	owner	神鬼戰將_中文版_CD2.iso	299411456	e33821e1f5bbd1bc1b8631e3b7e50269	cc6bb0a236c0126ddf1614a218295043fbc89c63	a9bd59c3	2048	NEW	20010904170200	146195	30	n/a	n/a	dispel-tw-cd2.tsv
+RU CD	owner	Чернокнижник.mdf	660192288	ff4f45a094cd469d515344797bed1aee	ecdb1c755cb6a193fb22581ed50877144f763d86	bba01d94	2352	DISPEL	20010707125637	280542	48	280542	0	dispel-ru-cd.tsv
+PL CD1	owner	Dispel_1.mdx	567376560	c40e03a15e7fba9500688f2b340fd77b	7a63ffa843fab963e40d8ef3a30c989d648d2cf4	08b57a7e	2048	Dispel_1	20010405204423	276889	34	n/a	n/a	dispel-pl-cd1.tsv
+PL CD2	owner	dispel_2.mdx	639219440	5fdfa4a8f16d8fdcc33da9c35a81ce78	074e758f5fb1669d31d394281f8abc16f8d6ba63	e7e878db	2048	DISPEL_2	20010405184138	160705	27	n/a	n/a	dispel-pl-cd2.tsv
+Colosseum	owner	Colosseum.bin	691132848	4f16aa1083facae0b786f8c3e4ad7b00	00e7a42cbcbc9231f3aa73e4ad93acc37d1ef874	37ed3cb8	2352	COLOSSEUM	20010310211044	293697	901	293697	0	colosseum-cd.tsv
+ES CD1	community (IA Videogame_gghfgfrrr)	DISPEL_CD1.IMG	602925792	6cd73e21fa6fce9cf71beceb2b39afa5	f8cb1d0d2ad1439e59c69c609840d63960463636	5b3076b4	2352	Dispel_1	20020816161356	256146	22	256146	0	dispel-es-cd1.tsv
+ES CD2	community (IA Videogame_gghfgfrrr)	DISPEL_CD2.IMG	627090240	4c4c005df7c9c9be5852d4ae770a0eed	12e31b1a98ffa72acb6b3333b192e396649e8453	a49374e6	2352	Dispel_2	20020724150400	143045	30	143045	0	dispel-es-cd2.tsv

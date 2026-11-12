@@ -12,7 +12,9 @@ Run any script with `-h` for full options.
 | [`opendir_ftp_search.py`](opendir_ftp_search.py) | Generate ready-to-open **search / open-directory / FTP-indexer / community** URLs for every Dispel alias, and optionally **live-query the archive.org API**. |
 | [`iso_dir_probe.py`](iso_dir_probe.py) | List a **CD/DVD image's directory tree without downloading it** — fetches only the first ~12 MB via HTTP Range, auto-detects sector geometry (2048/2352/2448), parses the ISO9660 path table. This is how the PCGM/GamePia cover-disc corpus was triaged for a `DISPEL` folder. |
 | [`ia_coverdisc_triage.py`](ia_coverdisc_triage.py) | **Resumable long-run ISO triage** of the Internet Archive coverdisc corpus (2001-09→2002-06, 256 items): per-item checkpoint to `output/coverdisc_state.json` (atomic writes; Ctrl-C-safe; transient failures retried on rerun). `--report` summarizes without network; `--include-pl` widens past the owner's PL exclusion. |
-| [`watchlist.py`](watchlist.py) | **Periodic alert sweep** (run quarterly): checks Wayback for NEW captures of the key lost files (demo, 1.2x/1.40 patches, ad video, ECTS media), watches archive.org item counts (incl. the coverdisc uploader), and pings watched hosts. Prints `NEW` alerts vs the 2026-08-05 baselines. First run 2026-08-05: **0 alerts**. |
+| [`ia_listing_triage.py`](ia_listing_triage.py) | **File-level IA disc triage** (supersedes the folder-only triage): builds a corpus (`coverdiscs` 2001-09→2004-06, undated items with a year, Korean software, demo/magazine discs), asks IA's server-side archive listing for **every path + size + date** inside each ISO/ZIP/RAR/7Z, greps names and flags ≈349 MB / 2001-09 files; resumable, two workers (`run` / `runrev`) that stop where they meet; then `rest k n` (every image of multi-disc items), `zero` (files whose IA listing came back empty — IA answers 200 with an empty table when its extractor fails) and `unread k n` (main images skipped behind a listable companion file) close the gaps; state in `output/ia_listing/`. Ran 2026-10-23 over 5,976 items [IA-FULLLIST]. |
+| [`iso_tree_walk.py`](iso_tree_walk.py) | **Whole ISO9660/Joliet tree over HTTP Range** for raw images IA cannot list (.bin/.mdf/.img/.nrg; 2048/2352/2448-byte sectors, Mode 1/2) and, with `gz`, for `.iso.gz`/`.iso.xz` by streaming only the start; `run` walks every item `ia_listing_triage.py` left as failed; DVDs are read through a **path-table prefetch** (all directory sectors in a few merged Range requests, ≤48 MB), and a 500 from `archive.org/download` falls back to the item's storage host. |
+| [`watchlist.py`](watchlist.py) | **Periodic alert sweep** (run quarterly): checks Wayback for NEW captures of the key lost files (demo, 1.2x/1.40 patches, ad video, ECTS media), watches archive.org item counts (incl. the coverdisc uploader), and pings watched hosts. Prints `NEW` alerts vs the 2026-08-05 baselines. First run 2026-08-05: **0 alerts**. **Extended 2026-10-07**: the English minisite's `.psd` files, the `/html2/` download staging of Sept 2001, Korean-title and magazine-disc IA queries, and a second uploader row; uploader queries embed addresses, so they are read from git-ignored `private/watch-queries.txt` (keys `uploader=`, `uploader2=`) or env vars. Run 2026-10-07: **0 alerts**. 2026-10-08: + two rows for the Spanish licensee's site (Zeta product sheets, files named after E2Soft games). |
 | [`integrity_check.py`](integrity_check.py) | **Repo consistency checker** (run after every writing session): source-tag ↔ footer-def ↔ `sources.md` anchor discipline, relative-link resolution, P-code cross-check against `private/contacts.md`, privacy-token leak sweep over public files, timeline duplicate-date scan. Target: `PROBLEMS: 0` (warnings = unused spare defs, harmless). |
 
 ## Quick start
@@ -35,7 +37,12 @@ python filename_probe.py --urls my_candidates.txt
 # 5) Triage a magazine cover-disc for a Dispel folder without downloading it whole:
 python iso_dir_probe.py --ia GAMEPIA_cd_dump "No.72/CD3/게임피아10월호.bin" --grep DISPEL
 
-# 6) Quarterly alert sweep (new captures / new IA items / host liveness):
+# 6) Read every file name on IA disc images (resumable; then walk the raw images it could not list):
+python ia_listing_triage.py build && python ia_listing_triage.py run
+python iso_tree_walk.py run && python ia_listing_triage.py zero && python ia_listing_triage.py unread 0 1
+python ia_listing_triage.py report
+
+# 7) Quarterly alert sweep (new captures / new IA items / host liveness):
 python watchlist.py
 ```
 
@@ -52,3 +59,4 @@ python watchlist.py
 - `ocr_pages.py` — OCR the image-based scenario/system pages into text.
 - `magazine_cd_index.py` — cross-reference Korean/PL/RU/ES magazine cover-disc databases for Dispel.
 - `beta_diff.py` — compare a recovered build's file manifest against the retail patches.
+[IA-FULLLIST]: ../research/sources.md#ia-fulllist

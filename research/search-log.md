@@ -66,7 +66,7 @@ Details folded into [`../docs/`](../docs), [`../found-media/full-game-releases.m
 ## 2026-07-27 — 6-agent workflow, part 2 (lore-EN + Korean finders returned) — ✅✅ major recoveries
 
 - **✅ RECOVERED: the PC파워진 1999-09 cover-CD trailer** — on YouTube as *"Dispel - First Trailer - PC POWER ZINE September 1999"* (Fureksu Clips) [YT-TRAILERS]. **✅ RECOVERED: the Polish "Prolog" cinematic trailer** (PC World Komputer jubilee 2001; 2 independent uploads; first-party trace = PC World's dead `ftp/pobierz/gry/928.html` page [PCW-FTP]).
-- **Beta identified**: Anakin's own 2008 blog documents his **Dispel multiplayer beta CD v1.0** with photos + provenance (E2Soft acquaintance; test CDs to selected owners; retail v1.3 "completely reprogrammed") [ANAKIN-BLOG]; he also holds a **Mirror War: Silver Woman beta CD**. Print corroboration of an *earlier single-player* closed beta: PC파워진 2000-03 "1차 베타 테스트 총정리" [KR-PRINT].
+- **Beta identified**: Anakin's own 2008 blog documents his **Dispel multiplayer beta CD v1.0** with photos + provenance (E2Soft acquaintance; test CDs to selected owners; public v1.3 "completely reprogrammed") [ANAKIN-BLOG]; he also holds a **Mirror War: Silver Woman beta CD**. Print corroboration of an *earlier single-player* closed beta: PC파워진 2000-03 "1차 베타 테스트 총정리" [KR-PRINT].
 - **Acclaim deal fully documented**: contract after **E3 May 2000**, **$1.2M / $6 per copy / 200k+ expected**, export planned July 2000, battle-server to be added first [INEWS-ACCLAIM] [KR-PRINT]; **Acclaim NY ran a 4-week test with a supplied build** → an English/test build existed at Acclaim in mid-2000 [KR-PRINT]. **ECTS pinned to 2000** (Abalon news 2000/10/02: Bruce Shelley met CEO Park during "the last ECTS period") [AB-NEWS-EN]. E2Soft ads billed Dispel "E3 출품작" (Jul 2000) [KR-PRINT].
 - **Polish date reconciliation needed**: PL covermount release **2001-05-04** per [PL-DUB] vs "1/2001" recorded on [IA-DPL]; jubilee set was **4 CDs** (archived Allegro auction).
 - **Meaningful negatives**: `Dispel_Eng_Demo`/`demo00013` = zero hits on every engine tried; lore terms (Daemonlon/Piachi/Galgadol) have ~no English-web footprint → era English press push never happened (consistent with Acclaim deal dying); KGMA supplements DB catalogs no Dispel demo on any Korean cover CD; GRYOnline (biggest PL demo host) never carried a Dispel demo; Korean wikis don't know the English demo exists.
@@ -93,7 +93,7 @@ Details folded into [`../docs/`](../docs), [`../found-media/full-game-releases.m
 
 - **Korean auctions for the KR big box: negative across the board** — KOBAY live search 0 (both categories), Bunjang 0, Google sweeps show no sale traces; 중고나라 web domain dead (cafe needs Naver account). Watch-list + big-box ID checklist added to [`marketplaces.md`](marketplaces.md). Wayback is a weak vector here (auction titles don't live in URLs; listings JS-rendered).
 - **Colosseum beta CD: no second copy ever documented/sold.** The r/DispelRPG wiki *already runs* "SEARCH FOR LOST MEDIA: Dispel Colosseum BETA" (beta 01/2001, public 04/2001) and asks for exactly the disc Anakin holds [RDR-COLO].
-- **Anakin's post re-read in full** [ANAKIN-BLOG]: the beta CD **still installed and ran in 2008** (v1.0 title screen) → current "damaged" = ongoing disc rot → **imaging is time-critical** *(⚠️ superseded 2026-08-05: recovery declined by the holder; disc no longer reads — see [ANAKIN-DISCORD])*. Photos document 4 discs (2 game + retail multi v1.3 + beta v1.0). He "spoke with the maker's side" back then → the acquaintance trace runs through Anakin himself. Comments incl. a 2023 Polish "Można odkupić?" comment *(commenter → private P7)*.
+- **Anakin's post re-read in full** [ANAKIN-BLOG]: the beta CD **still installed and ran in 2008** (v1.0 title screen) → current "damaged" = ongoing disc rot → **imaging is time-critical** *(⚠️ superseded 2026-08-05: recovery declined by the holder; disc no longer reads — see [ANAKIN-DISCORD])*. Photos document 4 discs (2 game + public mail-out multi v1.3 + beta v1.0). He "spoke with the maker's side" back then → the acquaintance trace runs through Anakin himself. Comments incl. a 2023 Polish "Można odkupić?" comment *(commenter → known to the owner)*.
 - **New ex-staff lead:** 박정수 (Park Jung-su) — Dispel character-design credit → Wemade '창천' lead, profiled by etnews 2005 [ETNEWS-PARK]. Timeline corroboration: Dispel KR release **May 2000** [KEVINO].
 - **3-agent workflow returned (institutions / Acclaim / Colosseum-market):**
   - **Institutions** [INST-ARCH]: ranked — VGHF (3 Acclaim press kits + Flitman papers; `info@gamehistory.org`), The Strong/ICHEG (curator contact → private P5), Centre for Computing History (holds an ECTS press-kit artifact; `collection@computinghistory.org.uk`), Nexon Computer Museum (archives unreleased KR games). None has Dispel *catalogued* (catalogs bot-blocked — verify by hand). archive.org hosts the **Sony** ECTS-2000 press kit (PS2/PSone discs — file lists inspected: no PC content, negative) [ECTS-IA].
@@ -176,7 +176,7 @@ Cross-file contradiction hunt returned 13 genuine issues, all applied: demo00016
 
 ## 2026-08-05 — owner input (three vector closures) + manual-task split — 🧹
 
-- **Fureksu Clips closed as a lead** — owner's call (context → private P8); nothing more to obtain beyond the already-recovered videos.
+- **Fureksu Clips closed as a lead** — owner's call (owner's call); nothing more to obtain beyond the already-recovered videos.
 - **Korean magazine scanning deprioritized** — per the owner, the KR press is already scanned by the scene (incl. Fureksu); the library/legal-deposit angle for magazine discs is not worth pursuing.
 - **Colosseum beta CD imaging BLOCKED — now fully documented** [ANAKIN-DISCORD]: a first-hand Feb-2026 exchange establishes the beta discs are **individually burned CD-Rs**, the disc **no longer reads**, and **recovery was declined by the holder** — respected. Full log & condition specifics → `../private/anakin-discord.md`. Implication: independently-aged copies at other recipients may survive ⇒ **second-copy hunt is the primary route** ([`../lost-media/03-beta.md`](../lost-media/03-beta.md)).
 - All human-only actions consolidated into the new **[`manual-tasks.md`](manual-tasks.md)** (outreach sends, logged-in checks, local disc checks, decisions).
@@ -207,7 +207,7 @@ The last unmined community venues of the E2Soft world are now done; **every know
 - **The base game's closed beta (1차 베타) fully dossiered** [AB-BETA] [KGMA]: recruitment **1999-12-27** (homepage), test window **2000-01-21→02-13**, "98% of system bugs fixed", bug pipeline = the **password-protected `/beta/` board** (sole Wayback trace = a 401 capture, 2000-05-06); the wrap-up article (PC파워진 2000-03 pp.166-167) prints **screens of the beta build** — its only known imagery. Both betas (SP + Colosseum CD-R) now share one dossier and one witness circle ([`../lost-media/03-beta.md`](../lost-media/03-beta.md)).
 - **달팽이 identified: 신경민 (Shin Kyung-min)** — PC파워진's Colosseum review byline (2001-04 p.260) matches his board e-mail; a multi-year 파워진 writer (5 issues 2001–2004) [KGMA] [AB-BOARD]. The review also records the multiplayer patch **exceeded 400 MB** (why it shipped as a CD).
 - **Colosseum/E2넷 print pack** [KGMA]: official ads branded **E2NET** (2001-01, phone 02-3142-6886) + the mail-out ad (*"따로 팔지 않습니다"*, distribution from Jan 2001); E2넷 service history from Oct-1999 announcements (own server, 100 concurrent, Dispel rooms 4→8). **E2소프트 spelling sweep** (200-hit cap): brand "E2 소프트" vs legal (주)이투소프트; earliest print mention pushed to **PC챔프 1998-12** ("신생업체 아발론… 디스펠").
-- **Photo forensics of the beta set** (all 8 images read visually; README rewritten): the patcher installs to `C:\Program Files\Dispel\Map\Multi\`; **v1.0 vs v1.3 title screens side by side**; the beta disc is **factory-printed-looking** while a separate hand-labelled green CD-R appears — media question 1.8c for Anakin; photos `_05`/`_08` = **our own retail edition running** (documentation win); `_07` unrelated. Fraps on the taskbar ⇒ a 2008 **video recording** of the beta may exist (ask).
+- **Photo forensics of the beta set** (all 8 images read visually; README rewritten): the patcher installs to `C:\Program Files\Dispel\Map\Multi\`; **v1.0 vs v1.3 title screens side by side**; the beta disc is **factory-printed-looking** while a separate hand-labelled green CD-R appears — media question 1.8c for Anakin; photos `_05`/`_08` = **our own mail-out edition running** (documentation win); `_07` unrelated. Fraps on the taskbar ⇒ a 2008 **video recording** of the beta may exist (ask).
 - **Paper-trail OSINT queued** (manual §3b/4b): KIPRIS trademarks, GRAC rating records (an export-version entry = paper proof of the English build), KOMCA (composer 안용진), **corporate registry extracts (등기부등본)** for both companies, KOCCA grant archives (Dispel's 1999 대상 submission!). Domain check: `dispelgame.com`/`abalonstudio.com` = NXDOMAIN (beacon-domain option).
 - Negatives: E2Net client binaries never archived (Samguk side clean); Common Crawl lacks the dead tistory blogs; 풍운 Online = announced (press 2000) then vanished — likely cancelled [KGMA].
 
@@ -250,7 +250,7 @@ The last unmined community venues of the E2Soft world are now done; **every know
 - **Watchlist quarterly run #2**: 1 alert — the ECTS booth-media CDX counter grew 3→8; investigation shows **no new bytes** (all 404), but a **second booth-photo path variant `event/ects/image/05/e2.jpg`** surfaced → added to the Zeus-ask path list; baseline updated.
 - **Full-corpus coverdisc triage COMPLETE** [LOG]: the new resumable tool ([`../tools/ia_coverdisc_triage.py`](../tools/ia_coverdisc_triage.py), per-item checkpointing — the 5 transient fails were cleaned by a one-command resume) probed **all 256 IA coverdisc items of 2001-09→2002-06: 0 batch signatures** (241 clean / 14 packed / 1 no-image). The archived-coverdisc lane is now **decisively closed**; residue = 14 packed items + discs IA lacks.
 - **Round 3 battery** [LOG] [GMECA-5646]: (a) **Gamemeca's LIVE era-article archive works** (`search.php?q=…&mode=all`; era gids resolve) — recovered the **Colosseum beta-start news (2001-01-22): beta CDs already mailed ≤01-22, E2Net beta service from 01-29** ⇒ precise dating written into [`../lost-media/03-beta.md`](../lost-media/03-beta.md) + master timeline; also live: the 2000-04-15 preview crediting 이상균 as production lead. (b) A **Gamemeca 숨은힌트 Dispel walkthrough section** (9 pages, `sumhint/…/dispel_*.htm`, 2003 captures) — same text family as the PC파워진 guide; recoverable, low priority. (c) **KGMA roster check**: `PC플레이어` and `게임정보` ARE in the corpus — their zero 디스펠 hits mean unscanned issues or no coverage (lead corrected). (d) **ftp.e2soft.com / ftp.abalonet.com / pds|file|download.e2soft.com: zero captures ever** (dead-ends). (e) **Redump PC dat grep** (no login needed, 13.8 MB): full verified **Droiyan (Germany) 12-track dump exists**; no Dispel entry. (f) Host-guess round 2: only modern homonyms.
-- **COLOR_555/565 — closed as disc-documented fact** [DISCS]: reading our Colosseum CD's configs directly (drive F:) — `Dispel.lst` sections are literally **`[COLOR_555]` / `[COLOR_565]`** (the twin trees are color-mode variants by the installer's own naming; the RGB reading is no longer an inference) and `Initial.ini` gives **`PATCH_NAME=DISPEL MULTI,1.30`** (retail Colosseum = Multi v1.30 ⇒ explains the title screen's "Version 1.3" vs the beta's 1.0). `DispelMulti.exe` strings: Winsock + "E2 Net" but **no hard-coded server host** — the E2NET endpoint stays unknown.
+- **COLOR_555/565 — closed as disc-documented fact** [DISCS]: reading our Colosseum CD's configs directly (drive F:) — `Dispel.lst` sections are literally **`[COLOR_555]` / `[COLOR_565]`** (the twin trees are color-mode variants by the installer's own naming; the RGB reading is no longer an inference) and `Initial.ini` gives **`PATCH_NAME=DISPEL MULTI,1.30`** (public Colosseum = Multi v1.30 ⇒ explains the title screen's "Version 1.3" vs the beta's 1.0). `DispelMulti.exe` strings: Winsock + "E2 Net" but **no hard-coded server host** — the E2NET endpoint stays unknown.
 - **Vastian fate completed** [NP-VASTIAN]: follow-up 바스티안 sweep (100+ pages, 2002-06→2004-07) — 3차 closed beta 2002-08-10, **open beta 2002-12-02**, guilds 2003-05-31, PK 2003-06-25, **commercial service by early 2004 under 제우미디어** (service box lists Zeus as dev/publisher; free-trial switch 2004-01-12) ⇒ the game **survived the merger and launched**; based on the novel 《그림자의 왕—바스티안》 (방지나). Bonus sibling datapoint: a year-index notes **드로이얀 온라인 정식 서비스 2003-04**.
 - **Bot-wall round 2 (method-fails, logged in [`dead-ends.md`](dead-ends.md))**: Bing HTML serves an empty results container to fetchers; Invidious public instances all error; grep.app still 403/429; Wayback `__wb/search/anchor` gated; **KGMA `image-search` POST = Cloudflare 403** and `image-text-search` JSON = 500 (format unknown) — the visual-similarity sweep needs a real-browser upload session (lead updated).
 
@@ -270,6 +270,164 @@ The last unmined community venues of the E2Soft world are now done; **every know
 - **`demo00013` was never file-swapped**: the row is byte-identical across all 7 listing snapshots (`Dispel_Eng_D…`, 349 MB, 2001/09/25) — unlike Excalibug's id, which changed build under the same number [E2-LIST-CURVE]. One build, one date.
 - **Lanes closed** ([dead-ends](dead-ends.md)): the **coverdisc gap 2002-07→2004-06** incl. **51 Spanish discs around the March-2003 ES release** — 170 IA items probed, **0 hits** (both sides of the release window are now swept); **all Korean university/ISP/portal file archives are dead hosts** today with no Dispel path in Wayback; **Gamemeca has no autumn-2001 demo-release news** and E2Soft's notice pages have no captures in that window.
 - **YouTube mining** [YT-MINE] (`yt-dlp`, metadata + comments): catalogued the KR/RU/PL video landscape and pulled two leads — a Korean viewer recalling **Dispel as a magazine 부록 CD** (unsupported by our KGMA sweep ⇒ new question for the KR community, [leads](leads.md)) and a Polish owner of a **working original + trailer disc** (PL lane → owner). Live owners and uploaders are now listed as contactable in [manual-tasks](manual-tasks.md), together with the KGMA-operator, National-Library-of-Korea, prototype-community, ES-localization-chain and "developers-as-holders" asks, plus the two **API keys** (Naver, Brave) that would unlock automated KR-web search for us.
+
+## 2026-08-19 — dig #24: two-week recheck + the executable question — ✅ one correction that changes the target's shape
+
+- **Watchlist run #3: 0 alerts.** No new Wayback captures of any watched artifact, IA item counts unchanged (dispel software 24, e2soft 1, uploader 186), hosts unchanged. Two weeks is short — the value is that the baselines still hold.
+- **Owner's correction, verified — every language version is a SEPARATE BUILD** [GAMEDATA]: display strings are **hard-coded in `Dispel.exe`**. Confirmed first-hand: the PL retail binary carries `Czary zwykłe`, `Piekielne zaklęcia`, `Święte zaklęcia`, `Magia duchów`, spell labels `OGNISTA KULA`/`BŁYSKAWICA`/`WYROK`/`KLĄTWA`… and classes `Rycerz/Wojownik/Łucznik/Mag`; the RU binary carries `Архимаг`, `Берсеркер`. ⇒ **the English demo contains a unique executable that exists in no other release** — it cannot be reconstructed from anything we hold, which raises the artifact's value; and its English labels are now the **strongest authenticity test** for any candidate. *(This corrects the 2026-08-06 wording that an English build "needed only the data swapped".)*
+- **What is language-neutral** (and therefore identifies a build as Dispel in any language) [GAMEDATA]: the sprite/path table (`inter\item_consumption_fireball.spr`, `4_healing.spr`, `6_cure.spr`, `9_judgement.spr`, `2_hellscream.spr`, `4_sylph.spr`…) and the internal symbols sitting beside the localized labels (`HEALING`, `CHAINLIGHTNING`, `FIREWALL`, `INVISIBILITY`, `JUDGMENT`, `TURNUNDEAD`, `RESURRECTION`, `DIVINEGRAB`, `GREATDARKORB`, `CIRCLEORB`, `ELECTRICFIELD`, `SALAMANDAR`, `EFREET`, `DIJINI`, `UNDINE`, `DRYAD`, `MELOW`, `GNOME`; skills `PICKPOCKET`/`LOCKPICK`/`HAGGLE`/`DISARMTRAP`/`DETECTTRAP`; stats `STRENGTH`/`CONSTITUTION`/`WISDOM`/`AGILITY`/`MORAL`). Verification recipe written into [01-english-demo](../lost-media/01-english-demo.md).
+- **Cheat/debug phrases recovered from retail** → [game.md](../docs/game.md): `Cheat Enabled`, `Show me the monkey`, `Too cruel`, `Not enough blood`, `Pupil of archmage`, `Avatar comes`, `Turn off the light`. Independent of TCRF's notes; also useful to the reimplementation effort.
+- **New vector tried and closed: live Gamemeca legacy storage** [dead-ends]. Since their live server still resolves 2001 *articles* (`view.php?gid=`), we probed whether the old 자료실 **files/handlers** survive too — `download/patch/patch/{gd-id}_…`, `download/demo/…`, `dn_patch_content.html?id=…` across `www/`, apex, `down.`, `pds.` hosts: **everything returns the modern site's HTML (catch-all 200)**. The legacy store is gone from the public web; Zeus-side backups stay a **human ask**, not a scrape.
+
+## 2026-08-27/29 — dig #25: the Korean collector scene, in the open — ✅ best new venue since the project began
+
+- **The collector's blog is live again** [ANAKIN-LIVE]: `anakin.tistory.com` answers directly today, and the whole January-2008 beta-CD series `/282`–`/293` is readable with images up to 1280 px. Titles enumerated; **`/287` (the post Wayback never captured) turns out to be 엠파이어 어스**, closing that gap harmlessly.
+- **His Ruliweb write-up read in full** [RULIWEB-BETACD] — three things we did not have: (a) his Dispel holdings are **two retail CDs + the retail multi patch CD + the multi beta CD**; (b) **거울전쟁: 은의 여인 shipped a "멀티 트라이얼" CD *through game magazines*** — a same-circle precedent for Korean magazine distribution; (c) **월드워2: 포화속의 유럽 distributed a single-player demo that is now lost** and he has never found it, though he owns its beta CD ⇒ new sibling target in [e2soft-catalog](../docs/e2soft-catalog.md). He also names his channels: contracted **Wizard Soft** beta tester and **Hanbit Soft** monitor — official tester programmes are themselves a lane.
+- **Two DCInside galleries surveyed — and both are wide open** [DC-GALLERIES]. 로스트 미디어 마이너 갤러리 runs on `수배`/`발굴` requests, has a live bounty culture, an **open 수배 for the 월드워2 demo (2026-08-04)** whose author says it came on a **magazine 부록CD**, and — decisively — **a PC파워진 2000-02 cover CD recovered and posted there in 2024**. 게임잡지 마이너 갤러리 is a community of people who photograph and catalogue their **magazine cover-disc collections**. **Neither contains a single Dispel thread.** Drafts written ([manual-tasks](manual-tasks.md), `private/outreach-drafts.md`).
+- **The covermount question upgraded to the strongest open lead** [leads.md]: three independent testimonies (a viewer's memory of Dispel itself; the 거울전쟁 magazine trial CD; the 월드워2 demo on a 부록CD), plus PC챔프's own published debates about giving away **full retail games** on magazine discs (1999-09 p.409, 2002-09 p.330) [BIHON-XML].
+- **An independent magazine index found and mined** [BIHON-XML]: machine-readable XML tables of contents for 게임챔프/게임파워, PC챔프/PC파워진 and 넷파워 (8,615 PC챔프 entries alone). **17 of the 18 direct Dispel entries it contains are already in our press index** ⇒ independent confirmation that [`press-coverage.md`](press-coverage.md) is essentially complete. It indexes articles only, so it cannot settle the covermount question — recorded as a method limit.
+- **Method status this round** ([dead-ends](dead-ends.md)): Google in the owner's own Chrome works and re-confirms **zero** for `Dispel_Eng_Demo`/`demo00013`; **Naver turns out to be scriptable** through its server-rendered mobile endpoint but returns only spell-name noise for 디스펠; Bunjang zero; KOBAY needs a real session; archive.today CAPTCHAs; Reddit is 403/policy-blocked outside the owner's browser; **KGMA's image-search endpoints now 404** (feature withdrawn, not merely broken). Chrome-bridge note for future sessions: when the extension reports "not connected", call `list_connected_browsers` and `select_browser` — the binding, not the extension, is usually what is missing.
+- **IA packed-coverdisc residue partially cleared**: Internet Archive's *View Archive* endpoint lists an archive's contents without downloading it — **6 of the 15 packed items now show full file trees (up to 2,715 entries) with 0 signature hits**; the remainder wrap a single disc image and still need a full download.
+
+## 2026-08-29 — dig #26: the adversarial repo audit — ⚠ two of our headline negatives were overstated
+
+An eight-slice audit of the whole repo, every finding then re-checked by a single verifier against the files and the live
+sources: **80 raw findings → 50 confirmed**. What it changed:
+
+- 🔴 **A privacy breach of our own making**, in a public git-tracked file. `tools/watchlist.py` held the preservationist's
+  personal address, and the "fix" applied on 2026-08-19 — splitting it into concatenated string literals — left it fully
+  readable *and* taught it to evade our own leak scanner, which is why the checker kept printing PROBLEMS: 0. Now: the query
+  is read at runtime from git-ignored `private/watch-queries.txt` (or `$IA_UPLOADER_QUERY`) and the row self-skips when
+  unset; `tools/integrity_check.py` joins `"a" + "b"` before matching so the trick cannot work again. ⚠ **The address is
+  still in git history** (commit 566452e) — purging it means rewriting history, which is the owner's call.
+- 🔴 **The coverdisc negative was a keyword sample, not the corpus.** Our triage query was
+  `(coverdisc OR covercd OR "bonus-cd" OR "cover cd") AND mediatype:software`, which covered **256 of the 899 items** in IA's
+  own `coverdiscs` collection for 2001-09→2002-06, and **170 of 2,128** for 2002-07→2004-06 — and Korean discs are not in
+  that collection at all. Proof it leaks: **`PCPOWERZINE` — the PC파워진 2001-05 부록CD — sits on IA as a plain 637 MB ISO in
+  `opensource_media`** and was never in either corpus. **The European/coverdisc lane is therefore reopened as *sampled*, not
+  exhausted**, and the next run must iterate `collection:coverdiscs` plus Korean-language items.
+  *(We probed `PCPOWERZINE` the same day by reading its directory tree over HTTP ranges: `AMATEUR / BANNER / DIRECTX /
+  ED5_WIN / PATCH / UTIL`; its `PATCH` folder carries Baldur's Gate II KR, Zeus, MechWarrior 4 and others — **no Dispel**.)*
+- 🔴 **A false discriminator in the identification criteria**: game.md implied that a build containing **NAHASHI** would be
+  pre-release. NAHASHI is in the retail data (it is a town); only `DAEMONLON` and `ADON` are absent. Corrected — this is the
+  kind of error that would make us reject a genuine find.
+- **`demo00016` was swapped too** — listed 2001-09-28 as `setup.exe`, **98 MB**, then replaced in place under the same id by
+  `wang_map edi...`, **153 MB**, by 2002-06. So id-reuse was routine at E2Soft, not an Excalibug one-off, and our earlier
+  "demo00013 was never swapped, unlike Excalibug's id" understated the pattern.
+- Other confirmed corrections applied: Redump **does** catalogue Dispel (the Spanish 2-CD set) — our dossier said it held
+  none; "~484 downloads" restored to **1,093**; ECTS 2000 no longer listed as confirmed Dispel show history; the login-gate
+  body is **182 bytes** (377 was the compressed CDX record); the 120-spell figure marked as the *design* total against the
+  ~41 implemented; Vastian open beta re-dated 2002-12-02 in developers.md; `netpower_cd_2000_09` noted as already on IA;
+  KOBAY's "0 results" downgraded to a method failure; TGS reference in CONTRIBUTING fixed to spring 1999.
+
+**Method note:** the audit is worth repeating. Two of the three critical findings were errors *this project introduced while
+tidying up* — an overstated negative and a privacy fix that made things worse — and neither was visible to the mechanical
+checker.
+
+## 2026-08-27 → 09-01 (deep dig #27) — multi-agent sweep, 11 lanes; integrated 2026-09-14 — ✅ major, ⚠ agent-sourced [SWEEP-2608]
+
+- **Scope & status:** lanes KR web · KGMA · KR boards · IA · video · Wayback · markets · CN/TW · P2P · RU · ES/EU finished; wikis / paper-trail / preservation-scene / siblings / out-of-the-box and the sweep's own verifier + synthesis never ran. On 2026-09-14 we re-checked **18 of the cited pages by hand** (all present with the quoted strings), **downloaded and hashed one binary**, and **re-read one ISO**; everything else is marked agent-sourced in the registry.
+- **Corrections to our own record:** (1) the "1.31 on 넷파워/게임파워 2000-09" carrier lines were cross-magazine ads for **PC파워진 2000-08**, whose disc guide gives `2번 CD\Patch\Patch131.exe` [KGMA] — this dissolves the 08-29 "print vs disc" contradiction; (2) RU release = **week of 9 July 2001**, licence direct from E2Soft, **no RU demo ever** [RUSSOBIT-NEWS]; (3) ES registry date **01-04-2003**, ISBN 978-84-9738-029-4 [ZETA-ISBN]; (4) Bahamut lists E2SOFT as 製作 and 光譜 as 代理 — our "conflation" note was a misread [BAHA]; (5) Excalibug was a Dinamic Multimedia (ES) game, so E2Soft's KR demo was an import *(inference)* [RUSSOBIT-NEWS].
+- **New primary material:** Gamemeca's admin backend on pcchamp.com — six FTP storage directories, Oracle 8.0.6, one box with www.pcchamp.com, E2Soft/Gamemeca on one phone line, Dispel auctioned at 20–26k원 in Oct 2000, twelve Webalizer months proving www never served binaries [GMECA-ADMIN]; the DIFECA prize page (privacy-flagged) [GMECA-DIFECA-PRIZE]; **Russobit's original `patch101.exe` (10,578,625 B) secured with hashes** [RU-PATCH101]; a period RU review [KG-REVIEW]; 13 new KGMA pages incl. the CEO's "Colosseum = separate RPG in alpha" (2001-01 p.195), the multiplayer-only dungeon (2001-04 p.164), LYON MUSIC's founding (1999-08 p.167), the DIFECA video (2000-09 p.231) and mail-order sales (2000-06/08) [KGMA].
+- **Artifacts & mirrors:** the 藏經閣 #247 ISO on IA with the TW build `2001C159.EXE` [IA-CANG-ISO]; `cnk-1999` RU WIM [IA-CNK]; Droiyan II ES Redump on IA (uploader discpreserver) [IA-SWEEP-2608]; Ruliweb board 4213 with 12 live screenshots + KR box-insert photos [RULIWEB-4213]; the `디스펠.zip` 1.06 GB DHT hash [P2P-2608].
+- **People & doors:** Zeta Multimedia = documented recipient of the three-title English portfolio [ZETA-ISBN]; the abandonsocios thread alive to Nov 2025 (new boxed owner), ES/PL exe interchangeability, ES no-CD offset 0x1E18 [ABSOC-2]; a Ruliweb user claiming closed-beta-tester credit [RULIWEB-4213]; PTT korry (damaged TW CD2) [PTT-MEGA].
+- **Negatives:** KGMA unchanged since 2026-04; 61 KR cover discs on IA clean; mirubackup1 dormant; IA `디스펠` = 0; Micromanía / Level / Score / PC Guru zero; no Colosseum footage anywhere; KOBAY/Bunjang/Danggeun zero, Joongna unreachable; dispelrpg.tistory 2025 captures still dead → [dead-ends](dead-ends.md).
+- **Method notes:** the KGMA viewer gates non-browser clients with a human check; DCInside minor galleries serve `/mgallery/board/view/`; kdisk's Sphinx endpoint is open without login; several IA/host pages need a browser UA; meshok / eBay / todocoleccion are browser-only; the `1999-2006` IA item's discs are 2352-byte-sector images (use `tools/iso_dir_probe.py`).
+
+## 2026-10-07 (dig #28) — delta check after three weeks; Korean markets; rating register — ❌ no demo/beta trace, ✅ new paper trail [DELTA-2610]
+
+- **Method:** solo session, no multi-agent workflow (owner's standing instruction); repo watchlist + scripted IA/Wayback/KGMA/Redump/Ruten checks + the owner's Chrome for DCInside, YouTube, bilibili, Korean markets, namu.wiki and the rating register.
+- **Demo / Colosseum beta:** no trace anywhere. `"Dispel_Eng_Demo"` on Google = one Tagalog WoW homonym. DCInside lost-media gallery: zero Dispel/E2Soft posts since September. No new IA item; no new Wayback capture on any watched host.
+- **New:** (1) **GRAC rating register** — Dispel has **two** records of 2000-02-11 (2000-CR0036 12+, 2000-CR0037 all ages); E2Soft's full applicant list adds Darkstone, 녹정기2, 무지개요정 통통, 키리쿠 to the catalogue and files Excalibug as foreign (`FCR`) [GRAC-RATING]; (2) the English minisite's **five Photoshop files** recovered from Wayback and mirrored — `dispel.psd` shows the menu had no download item [E2-ENG]; (3) KGMA ⭑ snippets: E2Soft–Activision talks on Mirror War (2000-12 p.208), the Excalibug demo write-up (2001-11 p.187) [KGMA].
+- **Markets** [MARKETS-2610]: KOBAY searched by session POST and **88 lots / 256 photos reviewed by eye** — no Dispel; 중고나라 reachable for the first time — siblings only; Ruten/eBay unchanged; Meshok auction closed.
+- **Corrections:** the Colosseum v1.3 CD is the **public mail-out** edition — sent free to registered owners, never sold — not a "retail" product (owner, 2026-10-07); wording fixed across the repo. The "zero Colosseum footage" negative now notes Fureksu's 2026-09-04 title-screen clip (owner: nothing new).
+- **Method failures:** Reddit refused by the Chrome extension; Naver mobile now 403 to scripts; Gamemeca's scan viewer froze the browser while RAM was at 0.7 GB, so the ⭑ KGMA pages are **still unverified by eye**; large portal domains timed out in CDX.
+
+## 2026-10-07 (dig #29) — eleven follow-up points; English text recovered from the TW and ES data — ✅ new evidence, ❌ still no demo bytes [STOREDB-EN]
+
+- **Method:** solo, no multi-agent workflow; downloads and extractions only in the git-ignored scratch folder; the owner's disc images read-only. Our own readers for ISO/MDF/MDX/CloneCD images and our own Wise/Inno unpackers (7-Zip opens neither).
+- **English text existed and went to licensees** [STOREDB-EN]: the Taiwanese and Spanish `STORE.DB` were translated over the **same English file** (0 conflicts where both survive); 105 English shop and inn lines merged into [`../found-media/recovered/store-db-english-remnants.tsv`](../found-media/recovered/store-db-english-remnants.tsv). Korean, Polish, Russian and Colosseum copies: no English (PL and RU were translated from Korean).
+- **Owner's discs** [DISCS]: "DISPEL COLOSSEUM SINGLE EDITION" found on the PL CD1 installer background (a bitmap — text search had missed it); `Credit.avi` (identical on the KR/TW/PL second discs) ends with a 36-name "Beta Testing" roll (names → private notes); the Colosseum disc holds the multiplayer-only maps; RU 1.01 and KR 1.31/1.41/1.42 byte-identical to the official copies.
+- **藏經閣 #247** [IA-CANG-ISO]: downloaded (808 MB) and unpacked — the retail TW install with an 8-byte no-CD patch; not a separate build.
+- **Spanish portable** [IA-ES]: CloneCD images of both CDs (CD1 = Redump size, different MD5) + an installed copy; installer built 2002-08-16.
+- **KGMA** [KGMA]: all ⭑ pages read on the IA `gamechamp` scans (16 issue zips) — all hold; 1999-05 p.139 and 2003-11 p.148 reworded; new detail on Colosseum (an online RPG; up to 8 players) and on Mirror War's export partners.
+- **Paper trail:** etnews 2001-03-23 names the Polish (IDG) and Greek (벤더스인터액티브) licences [ETNEWS-2001]; Acclaim's 27 SEC filings 2000–02 — nothing [SEC-ACCLAIM]; US trademarks — nothing, WIPO bot-gated [TM-2610].
+- **Servers:** E2Soft non-page files (16 FTP logs, `/html2/` staging of 2001-09-18/19, a leaked board table definition) — no demo filename [E2-NONPAGE]; the rest of Gamemeca's admin backend — no demo row [GMECA-ADMIN].
+- **GRAC, slow re-try** [GRAC-RATING]: 거울전쟁 (applicant L&K Logic Korea, 2000-06-16), 드로이얀2 (applicant KRG소프트 — **rated twice on 2000-01-21, 12+ and all ages, the same pattern as Dispel**), 삼국통일 (no record). The site stopped answering after four searches again, so the Latin title `Dispel` is still untested.
+- **Not done:** KIPRIS and WIPO trademark searches (manual-tasks §4b); `Dispel` in Latin script on GRAC.
+
+## 2026-10-08 (dig #30) — the English layer is the whole database; discs catalogued; registers and magazine discs closed — ✅ new evidence, ❌ still no demo bytes [STOREDB-EN]
+
+- **English data** [STOREDB-EN]: the Spanish install read in full from the portable's qcow2/FAT32 image; a three-layer byte comparison (owner's April-2000 KR retail install / TW / ES) finds English leftovers in **33 fixed-record data files** — 564 fragments beyond the 105 shop lines ([`../found-media/recovered/english-data-remnants.tsv`](../found-media/recovered/english-data-remnants.tsv)). Dialogue files are plain text rewritten whole (not testable). The TW and ES executables hold no English of their own.
+- **Localisers** [IA-ES]: the Spanish CD2 has Zeta's own `Credit.avi` (project supervisor, editorial team incl. the translator, Global's voice cast); the Spanish install ships the Colosseum-era `credits.lst`. Nothing names the TW localisers.
+- **Discs** [DISCS] [REDUMP]: whole-image hashes and per-file manifests for every image ([`../found-media/manifests/images.tsv`](../found-media/manifests/images.tsv)); one harmless bad EDC field on KR CD2. ES CD2 data track = Redump; ES audio and CD1 differ. Our RU disc is the July-2001 first pressing — not in Redump, nor are KR/TW/PL/Colosseum.
+- **Magazines** [KGMA]: PC파워진 cover discs 2001-10 → 2002-02 — no Dispel, no English demo; E2Soft's Korean Excalibug trial on the 2001-12 disc.
+- **Publishers' sites** [ZETA-WEB]: Zeta's archived games list carries Dispel (2004–05) but no product sheet or demo; 光譜資訊's domain not found.
+- **Registers**: KIPRIS — no Dispel/Colosseum/Abalon mark; E2Soft filed GameMeca, E2NET, Vastian [TM-2610]; GRAC — no Latin-titled record [GRAC-RATING]; Greek licensee still unidentified [ETNEWS-2001].
+
+## 2026-10-08 (dig #31) — the English layer dated; PL/RU, art and build paths checked — ✅ date window, ❌ no new demo trace [STOREDB-EN]
+
+- **Dating:** TW/ES data follow patch 1.31+ wherever 1.0 and 1.31 differ, and their zero-padded string fields (1.0 pads with `0xCC`) carry the English layer ⇒ English data made from 1.31-era data (June 2000+), the window of the English master reported delivered to Acclaim in July 2000 [KGMA]. TW sits on pre-Colosseum data, ES on Colosseum-era data; same English layer in both.
+- **PL / RU:** no English layer (45 Polish coincidences, 0 Russian). **Art:** nothing English shared by TW and ES. **Executables:** no build paths; link dates recorded.
+- **Concordance:** [`../found-media/recovered/english-data-concordance.tsv`](../found-media/recovered/english-data-concordance.tsv) — 769 fragments with the KR/PL/ES/TW strings of the same field.
+- **Watchlist:** two Zeta rows added (product sheets; files named after E2Soft games) [ZETA-WEB].
+
+## 2026-10-08 (dig #32) — the Western side and the Taiwanese publisher — ❌ no Acclaim trace, ✅ T-Time site found [TTIME-WEB]
+
+- **Acclaim** [ACCLAIM-REGIONAL]: eleven regional/community domains — no Dispel URL; 331 pages of 2000–02 read, nothing.
+- **Magazine OCR** [IA-FTS-2610]: archive.org full-text search finds E2Soft's Western PR for *World War II: Europe in Gunfire* (PC Player DE 2000-11, PC Powerplay AU 2001-03, 576 Kbyte HU), the RU and PL releases — never Dispel with Acclaim.
+- **Usenet** [USENET-PC]: six `comp.sys.ibm.pc.games.*` groups, ~987k messages — nothing.
+- **Taiwan** [TTIME-WEB]: the publisher is **T-Time** (`www.ttime.com.tw`, domain printed in Soft World #150); its 神鬼戰將 page of 2001-08-25 (planned 08-15, NT$780) and 36 images recovered to `assets/ttime-tw/`; one screenshot has an English E2Soft caption; no demo or patch.
+- **Corporate** [DAUM-2000]: Daum's 2000-03-17 alliance with E2Soft (₩800m stake; E2Soft held the magazines' online content).
+- **Open web** [WEB-2610]: recovered English lines, Japan, 유병현, résumés, the Spanish translator — nothing.
+- **Watchlist:** T-Time `/dis/` row added (36 files).
+
+## 2026-10-08 (dig #33) — official papers, scene DBs, Acclaim press media, RU/ES/TW/CN, courts — ❌ no demo trace
+
+- **Korea Game White Papers 2001–03** [KOCCA-WP]: Dispel only in the 1999 grant list; no export tables naming E2Soft or Acclaim.
+- **Scene DBs** [SCENE-DB]: only `Dispel.PL-PPTCLASSiCS` (2012).
+- **Acclaim press media** [ACCLAIM-DISCS]: the E3 2000 product disc (read over HTTP ranges), the Aug-2001 asset disc, the 2002 UK booklet and the E3 2002 kit — no Dispel.
+- **T-Time** [TTIME-WEB]: 86 news/support pages; Dispel listed for August 2001; no trial version.
+- **Russia** [IA-FTS-2610]: a Mega Game 2001-09 review; AG.ru has patch 1.01 and screenshots only.
+- **Elsewhere** [WEB-2610]: Korean press on the deal's fate, Spanish portals, TW/CN trial searches, CourtListener — nothing; DuckDuckGo (bot challenge) and Daum (dynamic results) are method limits.
+
+## 2026-10-08 (dig #34) — ECTS 2001, E2Soft's Western PR, co-traveller footprints, eSofnet, Dream Enterprise — ❌ no demo trace
+
+- **ECTS 2001** [ECTS-2001]: exhibitor directory (KGPC stand G505), the 27-firm Korean list (전자신문 2001-08-30), Micromanía #81 and PC Zone #108/#109 — **E2Soft did not exhibit**; Mirror War was shown by eSofnet and a Droiyan title by the KGPC, three weeks before the 2001-09-25 upload. The same clipping archive confirms E2Soft's own booth at ECTS 2000 and shows that the E3 2000 pre-show lists do not name E2Soft.
+- **Western PR** [IA-FTS-2610]: PC Fun (ES) 2000-11 adds a fourth country of E2Soft's WWII PR; no Dispel anywhere.
+- **Co-travellers** [IA-FTS-2610] [WEB-2610]: no English Mirror War or Droiyan 2 demo on any OCR'd Western cover disc; Mirror War reached Germany only as eSofnet's *Mirror War Advanced* (2002); GameSpot has no pages; MobyGames is behind Cloudflare (stopped).
+- **eSofnet's site** [ESOFNET-WEB]: about 85,000 URLs; Mirror War's sequel (*Advanced: Silver Woman*, 2001-12-14) was eSofnet's — Anakin's *은의 여인* beta CD is therefore an eSofnet disc; no English demos.
+- **Dream Enterprise's site** [DREAM-WEB]: company history, an E3 2001 beta for foreign companies, a July 2001 closed beta with mailed CDs, and a download folder (`ects.zip`, `WW2play.zip` …) that was never archived; no Dispel, no E2Soft.
+
+## 2026-10-21 (dig #35) — spaced CJK OCR, E3 2001, Daum via Chrome, L&K's 2001 boards — ❌ no demo trace
+
+- **Method gap closed** [CJK-OCR]: IA's Chinese and Korean OCR spaces out characters; spaced queries find Soft World 2001 (#148 preview p.166, T-Time ads, #150 blurb with `www.e2soft.com`), a CFAN 2000 preview of *Dispel 封魔志* and a CALTA catalogue line for a mainland repack — no trial on any disc.
+- **Shows** [ECTS-2001]: E2Soft absent from E3 2001 too — no show presence in 2001.
+- **Daum via Chrome** [DAUM-CHROME]: works (results render once the tab is painted); the PC파워진 readers' cafe 파사모 needs a login → manual task; no English-demo trace.
+- **Method limits** [WEB-2610]: filtered CDX scans of 24 large Korean portals and of Activision's site refused; the KGPC 2003 directory is image-only.
+- **L&K Logic Korea's 2001 boards** [LNK-MW]: about 730 of 1,670 posts read — players used the Korean demo, asked about English unit names in screenshots, met Taiwanese players; no Dispel.
+- **DemoLand** [DEMOLAND] (found via the Game Best directory the L&K players recommended): 215 game pages of Sep 2001 – Feb 2002 and the news of Jun–Dec 2001 — **no Dispel or E2Soft English demo**, though 150–235 MB Korean demos (Ragnarok, Magna Carta, the 은의 여인 open beta) were carried; the Spanish Excalibug demo was there in March 2001.
+- **Game Best** [GAMEBEST]: its 2001 demo database lists the batch's **Korean Mirror War demo on 2001-09-26, one day after the upload** — the first third-party mirror of the batch found; no Dispel among 55 captured entries of Sep–Dec 2001 (17 uncaptured). 게임세상 and three smaller sites: nothing. The later database (894 pages, incl. 144 entries of Sep 2001 – Mar 2002) adds E2Soft's Taejo Wanggun trial (mirrored the day it appeared, 2002-04-12) and the Vastian open beta — and still no Dispel: **Korean portals mirrored E2Soft's Korean demos, not the English batch.**
+- **Softpedia** [WEB-2610]: no Dispel; calibration — the English E3 2001 *Arcturus* demo survives there (Wizardsoft was at E3 2001, E2Soft was not).
+- **IA** [IA-COVERDISCS]: a new *Gamepia Demo CD Archive* item (2025) whose uploader seems to hold a near-complete Gamepia run (→ private P12).
+
+## 2026-10-23 (dig #36) — delta check; Korean bulk lots by photo; IA disc images file by file — ❌ no Dispel
+
+- **Delta since 2026-10-08** (IA new items, Wayback captures of nine domains, KGMA, Redump, Anakin's RSS, the Ruliweb board, old-games.ru, wikis): nothing new on the demo or the Colosseum beta. The "new" October dates on old-games.ru's Dispel page are the site's sidebar, not comments.
+- **Markets** [MARKETS-2623]: the owner's idea — Dispel hiding in a "box of old CDs" — checked by eye: **66 unlabelled lots, about 280 photos** on 번개장터, 당근, 중고나라 and KOBAY (≈200 discs in one 중고나라 spread alone). No Dispel, Colosseum or E2Soft disc. Listings name only siblings: Mirror War (incl. the 게임피아 cover CD of *어드밴스드 은의 여인*), Droiyan (incl. a sealed PC파워진 cover CD), Taejo Wanggun.
+- **Methods**: KOBAY needs its whole search form; 중고나라's search pages are readable by script; 당근 and 번개장터 by their JSON (see [`marketplaces.md`](marketplaces.md)).
+- **Internet Archive, file by file** [IA-FULLLIST]: the old cover-disc triage read only folder names, skipped packed items and never saw the 5,380 undated `coverdiscs` items. IA's server-side listing (`/download/<item>/<file>/`) gives every path, size and date inside an ISO / ZIP / RAR / 7Z; raw .bin / .mdf images were walked through their whole ISO9660 / Joliet tree over HTTP Range. **Final, after closing three gaps the same day (images beyond the first 3–4 per item; IA listings that failed silently; main .bin images hidden behind a listable companion zip): 6,280 items, 11,604 disc images / archives — no Dispel, Droiyan 2 or Mirror War file by name or by size.** Only ExcaliBug (Dinamic's own demo on *Mega Game* №10/2001) and Abalone homonyms. New tools: [`../tools/ia_listing_triage.py`](../tools/ia_listing_triage.py), [`../tools/iso_tree_walk.py`](../tools/iso_tree_walk.py).
+- **FTP mirrors and prototypes** [FTP-HP-2623]: SUNET (games, pc), FUNET, games.mirrors.tds.net, Blueyonder gamefiles and gamers.org on IA read through their content lists — no Dispel or E2Soft path (their 2012–14 snapshots no longer held 2001 demos); the Archive Team FilePlanet save is access-restricted (→ manual task); Hidden Palace wiki = 0 for every title.
+
+## 2026-11-06 (dig #37) — delta, markets, FTP search, NLK / 하우PC, VGHF E3 materials — ❌ no Dispel
+
+- **Delta** [DELTA-2611]: nothing new on the demo; PCFSite's Spanish uploads (Micromanía / PC Mania cover CDs) read file by file — clean.
+- **Markets** [MARKETS-2611]: ≈1,800 new listings; 69 unlabelled lots checked by photo — no Dispel; a sealed 거울전쟁 Advanced on KOBAY.
+- **FTP** [FTP-KR-2611]: 21 era Korean FTP / PDS hosts, Chollian's game PDS (a Droiyan 2 room existed; captures are error stubs), mmnt.ru, old FTP search engines, the game / download sub-domains of 35 portal and ISP hosts (CDX 2000–2004) — nothing. **All 2,388 FTP-server dumps on the Internet Archive** [FTP-IA-2611] read for file names (705 content lists, 3,666 archive listings) — no batch file, no 2001 file of the demo's size; homonyms only.
+- **New lane** [NLK-HOWPC]: the general PC monthly **하우PC** reviewed Dispel and followed E2Soft; its 2001 CDs carried demos; its Sept 2001 – Feb 2002 discs are archived nowhere.
+- **VGHF** [VGHF-E3]: E3 1999 and 2000 exhibitor directories and the E3 2000 media kit — no E2Soft / Abalon / Dispel entry; Dispel was shown inside the Korean government pavilion. GamePro's press-CD collection is catalogued only to 1999 (2000–04 discs pending). **Press kits / media discs on IA** [PRESS-IA-2611]: 647 items, 659 images read file by file — Acclaim's E3 1999 and E3 2000 discs now read in full — no batch file; the two `.7z` *Play* Europe discs of Sep 2001 – Feb 2002 were downloaded and read — Sony PS2 press discs, no PC content.
+- **KGPC site, 2000–2002 in full** [KGPC-2611]: 2,610 pages — Abalon began as **BYBIT Entertainment** (1998-02); E2Soft and Zeus Media shared CEO 서인석 from 1999; no demo or export page.
+- **Chinese-language discs on IA** [ZH-IA-2611]: 105 items, 860 images (all 699 藏經閣 images) read file by file, and every 藏經閣 disc index read for its code → title list (2,062 codes) — only the known Taiwanese repack; no demo.
 
 ## Not yet reachable (needs a human with a browser/account)
 
@@ -319,6 +477,10 @@ The last unmined community venues of the E2Soft world are now done; **every know
 [GH-RESZY]: sources.md#gh-reszy
 [LOG]: sources.md#log
 [WB-KEYWORD]: sources.md#wb-keyword
+[DC-GALLERIES]: sources.md#dc-galleries
+[RULIWEB-BETACD]: sources.md#ruliweb-betacd
+[ANAKIN-LIVE]: sources.md#anakin-live
+[BIHON-XML]: sources.md#bihon-xml
 [E2-OPENDIR]: sources.md#e2-opendir
 [GAMEDATA]: sources.md#gamedata
 [YT-MINE]: sources.md#yt-mine
@@ -341,20 +503,16 @@ The last unmined community venues of the E2Soft world are now done; **every know
 [DISPELRPG-TISTORY]: sources.md#dispelrpg-tistory
 [NP-VASTIAN]: sources.md#np-vastian
 [GMECA-5646]: sources.md#gmeca-5646
-[ANAKIN-BLOG]: sources.md#anakin-blog
 [IA-VAST]: sources.md#ia-vast
 [PL-DUB]: sources.md#pl-dub
 [YT-TRAILERS]: sources.md#yt-trailers
 [CDA-ARCH]: sources.md#cda-arch
 [SI-111]: sources.md#si-111
 [NAMU]: sources.md#namu
-[YT-TRAILERS]: sources.md#yt-trailers
 [PCW-FTP]: sources.md#pcw-ftp
-[ANAKIN-BLOG]: sources.md#anakin-blog
 [KR-PRINT]: sources.md#kr-print
 [INEWS-ACCLAIM]: sources.md#inews-acclaim
 [AB-NEWS-EN]: sources.md#ab-news-en
-[PL-DUB]: sources.md#pl-dub
 [IA-DPL]: sources.md#ia-dpl
 
 ## Template for new entries
@@ -366,3 +524,56 @@ The last unmined community venues of the E2Soft world are now done; **every know
 - Link(s): <exact URL(s)>
 - Next: <follow‑up>
 ```
+[SWEEP-2608]: sources.md#sweep-2608
+[RUSSOBIT-NEWS]: sources.md#russobit-news
+[ZETA-ISBN]: sources.md#zeta-isbn
+[GMECA-ADMIN]: sources.md#gmeca-admin
+[GMECA-DIFECA-PRIZE]: sources.md#gmeca-difeca-prize
+[RU-PATCH101]: sources.md#ru-patch101
+[KG-REVIEW]: sources.md#kg-review
+[IA-CANG-ISO]: sources.md#ia-cang-iso
+[IA-CNK]: sources.md#ia-cnk
+[IA-SWEEP-2608]: sources.md#ia-sweep-2608
+[RULIWEB-4213]: sources.md#ruliweb-4213
+[P2P-2608]: sources.md#p2p-2608
+[ABSOC-2]: sources.md#absoc-2
+[BAHA]: sources.md#baha
+[DELTA-2610]: sources.md#delta-2610
+[GRAC-RATING]: sources.md#grac-rating
+[MARKETS-2610]: sources.md#markets-2610
+[STOREDB-EN]: sources.md#storedb-en
+[IA-ES]: sources.md#ia-es
+[ETNEWS-2001]: sources.md#etnews-2001
+[SEC-ACCLAIM]: sources.md#sec-acclaim
+[TM-2610]: sources.md#tm-2610
+[E2-NONPAGE]: sources.md#e2-nonpage
+[ZETA-WEB]: sources.md#zeta-web
+[TTIME-WEB]: sources.md#ttime-web
+[ACCLAIM-REGIONAL]: sources.md#acclaim-regional
+[IA-FTS-2610]: sources.md#ia-fts-2610
+[USENET-PC]: sources.md#usenet-pc
+[DAUM-2000]: sources.md#daum-2000
+[WEB-2610]: sources.md#web-2610
+[KOCCA-WP]: sources.md#kocca-wp
+[SCENE-DB]: sources.md#scene-db
+[ACCLAIM-DISCS]: sources.md#acclaim-discs
+[ECTS-2001]: sources.md#ects-2001
+[ESOFNET-WEB]: sources.md#esofnet-web
+[DREAM-WEB]: sources.md#dream-web
+[CJK-OCR]: sources.md#cjk-ocr
+[DAUM-CHROME]: sources.md#daum-chrome
+[DEMOLAND]: sources.md#demoland
+[IA-COVERDISCS]: sources.md#ia-coverdiscs
+[GAMEBEST]: sources.md#gamebest
+[MARKETS-2623]: sources.md#markets-2623
+[IA-FULLLIST]: sources.md#ia-fulllist
+[FTP-HP-2623]: sources.md#ftp-hp-2623
+[DELTA-2611]: sources.md#delta-2611
+[MARKETS-2611]: sources.md#markets-2611
+[FTP-KR-2611]: sources.md#ftp-kr-2611
+[NLK-HOWPC]: sources.md#nlk-howpc
+[VGHF-E3]: sources.md#vghf-e3
+[PRESS-IA-2611]: sources.md#press-ia-2611
+[FTP-IA-2611]: sources.md#ftp-ia-2611
+[KGPC-2611]: sources.md#kgpc-2611
+[ZH-IA-2611]: sources.md#zh-ia-2611

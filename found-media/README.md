@@ -13,6 +13,7 @@ What the project already has, and what can be pulled back from the Internet Arch
 | **Patches — Polish** | **1.42, 1.43, 1.44** | [patch matrix](full-game-releases.md) |
 | **Patches — Korean** | **1.31, 1.41, 1.42** (❌ **1.40 missing** — Wayback holds only a 404; see [PATCH140](../research/sources.md#patch140)) | idem |
 | **Patches — Russian** | **1.01** | idem |
+| **English game text** (2026-10-07) | 105 shop and inn lines of the lost English data, recovered from leftovers in the Taiwanese and Spanish `STORE.DB` — both were translated over the same English file; **+564 fragments from 32 more data files** (NPCs, items, map objects; 2026-10-08) | [recovered/store-db-english-remnants.tsv](recovered/store-db-english-remnants.tsv) · [recovered/english-data-remnants.tsv](recovered/english-data-remnants.tsv) · concordance with the KR/PL/ES/TW strings: [recovered/english-data-concordance.tsv](recovered/english-data-concordance.tsv) [STOREDB-EN] |
 
 ## Recoverable from the Internet Archive (verified live)
 
@@ -25,8 +26,8 @@ What the project already has, and what can be pulled back from the Internet Arch
 ## To do
 
 - [ ] Pull all recoverable assets locally with [`tools/wayback_grab.py`](../tools/README.md) and record checksums.
-- [ ] Catalogue the base-game language versions we already hold (name, language, media, size, MD5) [OWNER].
-- [ ] Document *Dispel Colosseum* contents in detail (version, files, checksums) [ANAKIN].
+- [x] ~~Catalogue the base-game language versions we already hold~~ → **done 2026-10-08**: whole-image hashes and volume data for every image in [`manifests/images.tsv`](manifests/images.tsv), per-file MD5 manifests for KR, TW, RU, PL, Colosseum and the community ES discs in [`manifests/`](manifests/) [DISCS].
+- [x] ~~Document *Dispel Colosseum* contents in detail~~ → **done 2026-08-02**: [`dispel-colosseum.md`](dispel-colosseum.md) with a 901-file MD5 manifest [ANAKIN] [DISCS]. Still open: a **redump-grade raw image** of the disc.
 
 <!-- Citations — registry: ../research/sources.md -->
 [E2-PATCHES]: ../research/sources.md#e2-patches
@@ -35,3 +36,5 @@ What the project already has, and what can be pulled back from the Internet Arch
 [IMG-CDX]: ../research/sources.md#img-cdx
 [ANAKIN]: ../research/sources.md#anakin
 [OWNER]: ../research/sources.md#owner
+[DISCS]: ../research/sources.md#discs
+[STOREDB-EN]: ../research/sources.md#storedb-en

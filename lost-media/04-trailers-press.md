@@ -1,12 +1,12 @@
 # Trailers, videos, show materials & press
 
-Moving-image and promo material for *Dispel* is a valuable secondary target — trailers, show-floor footage, press kits and magazine coverage often survive outside the developer's own servers. The game's show history is now **confirmed from primary sources** (TGS · E3 · London ECTS [AB-NEWS-2000] [E2-HIS]), which makes these artifacts concrete, dateable targets. Source IDs resolve in the [source registry](../research/sources.md).
+Moving-image and promo material for *Dispel* is a valuable secondary target — trailers, show-floor footage, press kits and magazine coverage often survive outside the developer's own servers. Dispel's show history is confirmed at **TGS spring 1999, E3 1999 and 2000, and DIFECA 2000** [AB-NEWS-2000] [E2-HIS] [DIFECA-2000]; at London **ECTS 2000** an E2Soft standalone booth is confirmed but **Dispel's own presence is not** — the on-site report features World War 2 and never names Dispel [GMECA-ECTS]. That makes these artifacts concrete, dateable targets. Source IDs resolve in the [source registry](../research/sources.md).
 
 ## Known / suspected items
 
 | Item | Status | Evidence / notes |
 |---|---|---|
-| **PC파워진 1999-09 cover-CD Dispel video** | ✅ **RECOVERED** (2026-07-27) | *"Dispel - First Trailer - PC POWER ZINE September 1999"* on YouTube (Fureksu Clips, 3:06) [YT-TRAILERS] — matches the cover-CD video documented by [KGMA]. Disc-side provenance recovered 2026-08-05: the video lived under **`CDROM\DEMO\DISPEL\DISPEL_…`** and played via the disc's `EYE.exe` viewer (magazine's own instructions page, PC파워진 1999-09 p.121 [KGMA]). **Next:** archive the video bytes. *(Uploader closed as a lead 2026-08-05, owner's call — nothing more to obtain; context → private P8.)* |
+| **PC파워진 1999-09 cover-CD Dispel video** | ✅ **RECOVERED** (2026-07-27) | *"Dispel - First Trailer - PC POWER ZINE September 1999"* on YouTube (Fureksu Clips, 3:06) [YT-TRAILERS] — matches the cover-CD video documented by [KGMA]. Disc-side provenance recovered 2026-08-05: the video lived under **`CDROM\DEMO\DISPEL\DISPEL_…`** and played via the disc's `EYE.exe` viewer (magazine's own instructions page, PC파워진 1999-09 p.121 [KGMA]). **Next:** archive the video bytes. *(Uploader closed as a lead 2026-08-05, owner's call — nothing more to obtain.)* |
 | **Polish "Prolog" cinematic trailer** (PC World Komputer jubilee, 2001) | ✅ **RECOVERED** (2026-07-27) | two YouTube uploads [YT-TRAILERS]; first-party context: PC World Komputer's jubilee issue is the stated origin per r/DispelRPG [YT-TRAILERS]. **Next:** archive both uploads; hunt the jubilee set on Polish second-hand markets — an archived Allegro auction titled it a **"4-CD"** set *(count from the listing title only — unverified; the archiwum page itself now redirects to live search, checked 2026-08-02 — but live Allegro currently shows **4 offers of the PL edition, from ~99 zł**)*. |
 | **IDG CyberJoy promo videos** (PL, Mar–Apr 2001): `dispel.avi` (43,984,978 B) · `dispelsshow.zip` (10,336,735 B) · `dispel.zip` / `prolog.zip` | ✅ **content likely recovered** / ❓ original bytes wanted | archived 2001 listing gives exact filenames/sizes [IDG-CYBERJOY]. `prolog.avi` → the recovered "Prolog" trailer; **the `dispel` preview surfaced 2026-08-02 as ["Dispel - zapowiedź gry" (2:01) on YouTube](https://www.youtube.com/watch?v=NJmSAgeBEo0)** [YT-TRAILERS] — title matches PC World's download page verbatim. For hash-grade originals: origin server dormant (522, not NXDOMAIN; 2026-07-30) — poll + ask IDG Poland / the maintainer of the archived fansite [dispel.cba.pl](http://web.archive.org/web/20180307004425/http://dispel.cba.pl/) *(address → private P6)* |
 | In-game FMV / intro movies | ✅ **we hold them first-hand** | on our PL CD2 [DISCS]: `Opening.avi` 41,137,756 B · `Credit.avi` 19,931,136 B · `E2Logo.avi` 4,527,934 B + `Prologue\` slideshow (wav + 6 bmp). Note: IDG's promo files (`dispel.avi` 43,984,978 B / `prolog.avi` 57,230,432 B [IDG-CYBERJOY]) have **different sizes** → separate encodes, still unrecovered |
@@ -19,7 +19,8 @@ Moving-image and promo material for *Dispel* is a valuable secondary target — 
 | **ECTS 2000 Korea-pavilion video** `korea.asf` — *identified 2026-08-05* | ❌ **Lost** (mms:// — never crawlable) | `mms://media.gamemeca.com/256/ects/korea.asf`; ask Zeus Media/Gamemeca for server backups [GMECA-ECTS] |
 | **Abalon Studio Flash splash `abalon.swf`** — *identified 2026-08-06* | ❌ **Lost** (0 captures) | the sole asset of `abalon.e2soft.com`, the studio's own splash page on E2Soft's server (live 2001-08-10 → 2002-07-23); the wrapper HTML survives, the animation does not [E2-OPENDIR] |
 | **Acclaim promo material** | ❓ Wanted | contract confirmed [E2-HIS]; no Acclaim-side artifact located yet — press releases, catalogues, sell-sheets |
-| **DIFECA 2000 booth photos/coverage** (Aug 2000, SETEC Seoul) — *show found 2026-08-04* | ❓ Wanted | Abalon booth confirmed by the devs themselves [DIFECA-2000] [HELLES-13QA]; the HelleS guild met at the booth (meetup + ticket posts archived) [DIFECA-2000] — no booth photo is documented anywhere; the guild's own galleries were never image-archived. Korean press coverage = Naver News Library task |
+| **DIFECA 2000 booth photos/coverage** (Aug 2000, SETEC Seoul) — *show found 2026-08-04* | ❓ Wanted | Abalon booth confirmed by the devs themselves [DIFECA-2000] [HELLES-13QA]; the HelleS guild met at the booth (meetup + ticket posts archived) [DIFECA-2000] — no booth photo is documented anywhere; the guild's own galleries were never image-archived. Korean press coverage = Naver News Library task. **Press confirms a Dispel video ran throughout the festival** (PC파워진 2000-09 pp.231–232, 이광호 기자 ⭑) [KGMA] — the strongest tie yet between DIFECA and the lost ad video; the media partner's prize page survives (personal data — cite by URL only) [GMECA-DIFECA-PRIZE] |
+| **Russian publisher assets** — box shot `box.jpg`, 10 localised screenshots, product page | ✅ recoverable (Wayback 200) | Russobit-M's official *Чернокнижник* page, 2001–03 [RUSSOBIT-NEWS] — table in [wayback-recoverable](../found-media/wayback-recoverable.md) |
 | Launch-event materials (용산/여의도, Seoul) | ❓ Unknown | events confirmed [AB-NEWS-2001] |
 | Magazine previews/reviews | ✅ **fully indexed 2026-08-05** | **every known Korean print appearance (1998-12 → 2003) with viewer links: [`press-coverage.md`](../research/press-coverage.md)** [KGMA] — incl. all pre-release previews, the making-of series, beta reports, ads, and the Colosseum review |
 | **English character-art set** (bilingual-named `.bmp/.gif` portraits: Yass Hen, Razkel, Kasra Aesh, White Dragon…) — *identified 2026-08-05* | ❌ **Lost** | the EN minisite's `/character/` directory listing survives, **the art files have 0 captures** [E2-ENG]. Zeus-ask item |
@@ -44,24 +45,22 @@ Even low-value-looking items help: a 10-second TV advert, a booth photo showing 
 [GMECA-ECTS]: ../research/sources.md#gmeca-ects
 [DIFECA-2000]: ../research/sources.md#difeca-2000
 [HELLES-13QA]: ../research/sources.md#helles-13qa
-[AB-BOARD]: ../research/sources.md#ab-board
 [AB-CDX]: ../research/sources.md#ab-cdx
 [HELLES-DL]: ../research/sources.md#helles-dl
-[E2-LIST-0202]: ../research/sources.md#e2-list-0202
 [E2-SITE]: ../research/sources.md#e2-site
 [E2-HIS]: ../research/sources.md#e2-his
 [AB-NEWS-2000]: ../research/sources.md#ab-news-2000
 [AB-NEWS-2001]: ../research/sources.md#ab-news-2001
-[GMECA-REV]: ../research/sources.md#gmeca-rev
 [KGMA]: ../research/sources.md#kgma
-[MOBY]: ../research/sources.md#moby
-[NAMU]: ../research/sources.md#namu
-[IA-DPL]: ../research/sources.md#ia-dpl
 [IMG-CDX]: ../research/sources.md#img-cdx
 [YT-TRAILERS]: ../research/sources.md#yt-trailers
-[PCW-FTP]: ../research/sources.md#pcw-ftp
 [IDG-CYBERJOY]: ../research/sources.md#idg-cyberjoy
 [DISCS]: ../research/sources.md#discs
-[LOG]: ../research/sources.md#log
 [E2-DL-LISTS]: ../research/sources.md#e2-dl-lists
 [GMECA-LIB]: ../research/sources.md#gmeca-lib
+[GMECA-DIFECA-PRIZE]: ../research/sources.md#gmeca-difeca-prize
+[RUSSOBIT-NEWS]: ../research/sources.md#russobit-news
+
+> **Checked 2026-11-06:** 647 press kits and press / media discs of 1999–2003 on the Internet Archive (Acclaim's E3 1999 / 2000 product-information discs included) were read file by file — no Dispel material [PRESS-IA-2611]; the official E3 1999 / 2000 exhibitor directories name no E2Soft or Abalon stand [VGHF-E3].
+[PRESS-IA-2611]: ../research/sources.md#press-ia-2611
+[VGHF-E3]: ../research/sources.md#vghf-e3

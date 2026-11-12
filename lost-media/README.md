@@ -35,5 +35,4 @@ If yes to any → [open an issue](../../issues). See [CONTRIBUTING](../CONTRIBUT
 [E2-HIS]: ../research/sources.md#e2-his
 [AB-NEWS-2000]: ../research/sources.md#ab-news-2000
 [KGMA]: ../research/sources.md#kgma
-[BAHA]: ../research/sources.md#baha
 [ANAKIN]: ../research/sources.md#anakin

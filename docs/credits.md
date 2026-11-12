@@ -30,14 +30,14 @@ Credits for *Dispel* (디스펠), presented by **Abalon Studio**. The staff list
 | Game engine | Jong‑hun Park, Dae‑woo Kim | C |
 | Network programming | Jung‑Baeck Park | C |
 | Editor programming | Dae‑woo Kim | C |
-| Sound & Music | **Yong‑jin An (안용진)** / **LYON MUSIC** — studio also credited for K‑pop group **god** and film/TV scores [AB-NEWS-2000] | C |
-| Special Thanks | In‑seok Seo (E2Soft CEO), Chris Ryu, Robert Lee, Rachel Ko, … | C |
+| Sound & Music | **Yong‑jin An (안용진)** / **LYON MUSIC** — studio also credited for K‑pop group **god** and film/TV scores [AB-NEWS-2000]; era press (1999-08 ⭑): LYON MUSIC founded Dec 1998 with 안용진 as 대표, Dispel its first game score, choir in the opening [KGMA] | C |
+| Special Thanks | In‑seok Seo (E2Soft CEO), Chris Ryu, Kim Dae‑yeon, Rachel Ko, Lee Teack‑kyo, "Dark Son", Robert Lee — the full list as rolled in `Credit.avi` [DISCS] | C |
 
 > A "Movie Directing & Editing" credit strongly implies the game contained **FMV / intro movies** *(inference from the credit role; the retail ISOs confirm it in practice)* — a preservation target in its own right (see [`../lost-media/04-trailers-press.md`](../lost-media/04-trailers-press.md)).
 
 ## Colosseum-era credits — from our own disc (primary source!) — [DISCS]
 
-The retail **Colosseum CD** carries the **full official ABALON STUDIO credits** in `Patch555\credits.lst` (131 lines; also rendered as the `credits_01–03.img` screens). Highlights vs the MobyGames retail list:
+The public mail-out **Colosseum CD** carries the **full official ABALON STUDIO credits** in `Patch555\credits.lst` (131 lines; also rendered as the `credits_01–03.img` screens). Highlights vs the MobyGames retail list:
 
 - **Game Direction Dept: "Arthur Park", Shin Dong-woo** — "Arthur Park" is now **confirmed as an official credited name** (its identity with 박창식/Park Chang-sik remains unverified).
 - **Lead Programming: Jeong Euy-heon, Lee Woong-hee** — names **absent from the MobyGames retail credits**; likewise Kim Young-ho (network/interface/install), Kim Young-ryong, Park Jong-kwun (effects/sound/install), and design/graphics staff Kim Myeon-sik, Kwon Jae-wook, Jung Hae-young, Kang Eun-kyung, Kim Sun-kyu, Park Hong-joo, Choi Eun-jung, Park Hyun-sung, Kim Jung-im.
@@ -72,6 +72,8 @@ The PL release (2001-05-04) was a **covermount of PCWK's jubilee issue** [PL-DUB
 
 ## Wanted: fill the gaps
 
+**Beta testers — answered 2026-10-07:** the base game's own credits roll (`Movie\Credit.avi`, 82 s, byte-identical on the KR, TW and PL second discs) ends with a **"– Beta Testing –" section of 36 names** after the Special Thanks block [DISCS]. It is already in the April-2000 Korean retail, so it lists the testers of the **January–February 2000 single-player beta**, the people who received the SP-beta CD. The Colosseum disc's `credits.lst` has **no** tester section. A Ruliweb user who says he is credited as a closed-beta tester [RULIWEB-4213] fits this roll. The names are private individuals and stay in the private notes until the owner decides; ask the claimant which line is his rather than matching his handle ourselves.
+
 The list above is not exhaustive and some English↔Korean identities are unconfirmed. If you worked on *Dispel*, or can read the in‑game credits screen from a running copy, please help us complete and correct this page — [open an issue](../../issues). First‑hand credits from developers are one of the most valuable things this project can preserve.
 
 **Sources:** in-game credits via MobyGames [MOBY]; Acclaim contract [E2-HIS]; LYON MUSIC corroboration [AB-NEWS-2000]; merger/company details [PRESS-DAILY] — see [`developers.md`](developers.md) and the [source registry](../research/sources.md).
@@ -85,3 +87,5 @@ The list above is not exhaustive and some English↔Korean identities are unconf
 [DISPELRPG-TISTORY]: ../research/sources.md#dispelrpg-tistory
 [AB-NEWS-2000]: ../research/sources.md#ab-news-2000
 [PRESS-DAILY]: ../research/sources.md#press-daily
+[KGMA]: ../research/sources.md#kgma
+[RULIWEB-4213]: ../research/sources.md#ruliweb-4213

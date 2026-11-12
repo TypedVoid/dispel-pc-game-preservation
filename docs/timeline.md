@@ -1,18 +1,22 @@
 # Timeline — development, release & exhibition
 
-**C** = anchored to a primary/archived source; **U** = approximate / unverified. Source IDs resolve in the [source registry](../research/sources.md).
+**C** = anchored to a primary/archived source; **U** = approximate / unverified. ⭑ = page first found by the 2026-08-29 agent sweep from an API snippet [SWEEP-2608]; every such page was read on the scans on 2026-10-07 [KGMA]. Source IDs resolve in the [source registry](../research/sources.md).
 
 | Date | Event | Conf. / Source |
 |---|---|---|
 | **Feb 1999** | *Dispel* previewed in **PC챔프/PC파워진** (feature + dev interview, pp. 199–203 per the KGMA scan; NAMU's older "199–202" superseded) → already in development | C [KGMA] [NAMU] |
 | **Spring 1999** | Shown at **Tokyo Game Show**, booth in the **Korea pavilion** — dev page says "3월", the era press report says "지난 4월" (PC게임매거진 1999-05 p.152) ⇒ **TGS Spring 1999, press-dated** | C [AB-NEWS-2000] [KGMA] |
 | **~May 1999** | Shown at **E3, Los Angeles** ("5월 LA에서 열린 E3쇼") — praised by overseas majors | C (event) [AB-NEWS-2000]; year inferred |
+| **1999-05 (issue)** | PC파워진's own TGS report names the Korea-pavilion co-exhibitors (Hicom, KRG Soft, Grimsoft, Tarp System) ⭑; 이상균 (29) tells the grant story — the pitch stressed the **US/European market** ⭑ | C [KGMA] |
 | 1999 | **대상 (grand prize)**, Ministry of Culture & Tourism pre-production support program | C [AB-NEWS-2000] |
-| ~1999 | Music production by **LYON MUSIC** announced | C [AB-NEWS-2000] |
+| ~1999 / **1999-08** | Music production by **LYON MUSIC** announced; era press (1999-08 ⭑): the studio was founded Dec 1998 (대표 안용진), moved into games in May 1999, Dispel its first game score — **choir in the opening** | C [AB-NEWS-2000] [KGMA] |
 | **Sep 1999** | **PC파워진 1999-09 cover-CD** carries Dispel promo content incl. a **gameplay video** | C [KGMA] |
 | **Oct–Nov 1999** | **E2넷 (E2 Net) announced** — E2Soft's own Battle.net-style service (up to 100 concurrent; Samguk first, Dispel to follow; Dispel rooms planned 4→8 players) — the infrastructure Colosseum later ran on | C [KGMA] |
 | **1999-12-27** | **1차 (closed SP) beta recruitment opens** on Abalon's homepage | C [KGMA] |
+| **2000-02-11** | **Rated twice on the same day** by the then rating board, both applied for by (주)이투소프트: **2000-CR0036 (12+)** and **2000-CR0037 (all ages)** — the press reported only the all-ages rating; why two records exist is unknown | C [GRAC-RATING] [KGMA] |
+| **2000-03-17** | Daum Communications allies with E2Soft; the Hyundai-Daum fund takes a ~₩800m stake; E2Soft holds the online content of PC파워진 / 게임파워 / 넷파워 | C [DAUM-2000] |
 | **2000-01-21 → 02-13** | **The closed single-player beta runs**; bug reports via a password-protected tester board (its sole Wayback trace = a 401 capture); afterwards "98% of system bugs fixed", release then planned for April | C [KGMA] [AB-BETA] |
+| **2000-03** | E2Soft already gives away retail Dispel copies as map-contest prizes (PC파워진 2000-03 p.361 ⭑) | C [KGMA] |
 | **~2000-05-03/07** | **E2Soft acquires/merges Abalon** (~1.3 bn won) → "Abalon Studio"; Dispel "battle server" being finalized | C [PRESS-DAILY] [PRESS-INEWS] |
 | **2000-05** | **E3 2000** — second E3 appearance; the **Acclaim contract was finalized after this show** ($1.2M, $6/copy; Acclaim NY then ran a 4-week test of a supplied build — PC파워진 2000-07 calls it the *"수출용 영문판 디스펠 마스터"* [KGMA]) | C [INEWS-ACCLAIM] [KR-PRINT] |
 | **≤2000-05-24** | Patch **1.22** (`Patch122.zip`, 446 KB) live on Gamemeca's E2Soft-run 자료실 (found 2026-08-05; bytes lost) — **⇒ the Korean retail release was on shelves by mid-May 2000 at the latest** | C [GMECA-LIB] |
@@ -21,25 +25,41 @@
 | **2000-06-21** | Official `feature.htm` live on e2soft.com | C [E2-SITE] |
 | **2000-06-24** | Gamemeca review published | C [GMECA-REV] |
 | **2000-07-04** | Patch **1.31** uploaded to the 자료실 (chronology corrected 2026-08-05 — the old "2001-03-07" figure was just e2soft.com's Wayback capture date) | C [GMECA-LIB] [E2-PATCHES] |
-| **2000-08-09→15** | **DIFECA 2000** (동아·LG festival, SETEC Seoul) — **Abalon booth promotes Dispel**; fan-guild meetup at the booth (found 2026-08-04) | C [DIFECA-2000] [HELLES-13QA] |
+| **≥2000-06 (inferred)** | **English data set made** — the English layer in the TW/ES data sits on 1.31-era Korean data (zero-padded fields; content frozen late June 2000); the same window as the English master reported delivered to Acclaim (PC파워진 2000-07) | C (inference) [STOREDB-EN] [KGMA] |
+| **2000-08 (issue)** | **PC파워진's 5th-anniversary double-disc issue ships Patch 1.31 on disc 2** (`\Patch\Patch131.exe`, disc guide p.191 ⭑) — the print-confirmed carrier; the 게임파워/넷파워 September "1.31" lines are ads for it (corrected 2026-09-14). Same issue: mail-order ad, 29,700원 posted home ⭑ | C [KGMA] |
+| **2000-08-09→15** | **DIFECA 2000** (동아·LG festival, SETEC Seoul) — **Abalon booth promotes Dispel**; fan-guild meetup at the booth (found 2026-08-04). **Press-confirmed 2026-09-14**: PC파워진's show report says a Dispel **video** ran throughout the festival ⭑ [KGMA]; Gamemeca's visitor poll gave away ~24 retail copies in Sept 2000 [GMECA-DIFECA-PRIZE] | C [DIFECA-2000] [HELLES-13QA] [KGMA] |
 | **2000-08-30/31** | **English marketing site built & uploaded** (`/e2/english/dispel/` — WS_FTP logs; `main.htm` revised 09-18) — the export push ramping directly into ECTS 2000 | C [E2-ENG] |
 | 2000–2001 | **Launch events** at Yongsan & Yeouido game halls, Seoul | C [AB-NEWS-2001] |
 | **~Sep 2000** | **London ECTS — standalone booth** (연혁: "세계적인 런던 ECTS 단독부스 참여"). ⚠ Per Gamemeca's on-site pavilion report the booth's **featured title was World War 2**, with Dispel absent from the show coverage; Spanish/Polish producers and Ubi Soft engaged the booth [GMECA-ECTS] | C (event) [E2-HIS]; year per restored news item 2000/10/02 [AB-NEWS-EN] *(restoration — verify vs original capture)* |
+| **2000-08-18** | E2Soft files the **E2NET** trademark — the name of the battle-net service Dispel's multiplayer was to run on (registered 2002-04-02, later lapsed); Abalon never filed any mark | C [TM-2610] |
+| **2000-10-14 → 17** | Two retail copies auctioned on Gamemeca's own board, hammering at **26,000원** and **20,000원** (Diablo II: 36–39k the same week) | C [GMECA-ADMIN] |
 | ≤2001 | **Export contracts**: **Acclaim** (West) + Greece, Poland, Russia, Spain, China, Taiwan | C [E2-HIS] |
 | **2000-10 – 12** | Product site (prologue, scenario, characters, screenshots, system) archived | C [E2-SITE] |
+| **2001-01 (issue)** | CEO 박창식 in print: *"Colosseum" is the working title of a separate **online** RPG in alpha (bright, cute look), release H2 2001* (verified on scan 2026-10-07) — spoken as the Colosseum patch CDs go out; Abalon separately describes the multiplayer design to a reader (no events, fixed maps, a boss per map, up to 8 players) | C [KGMA] |
 | **2001-01-22 → 29** | Colosseum beta: **CDs already mailed to testers** (≤01-22); **beta service on E2Net starts 01-29**; 400+ MB CD free for owners | C [GMECA-5646] |
-| **2001-01 → 04** | **Colosseum**: closed beta (from 2001-01-29) → public patch/service (2001-03-12); free CDs mailed to all registered owners (+3 monsters, +3 spells, fast-walk) | C [RDR-COLO] [AB-NEWS-EN] [GMECA-5150] [NAMU] [DISCS] |
+| **2001-01 → 04** | **Colosseum**: closed beta (from 2001-01-29) → public patch/service (2001-03-12); free CDs mailed to all registered owners (+3 monsters, +3 spells, fast-walk; era news adds **a multiplayer-only dungeon** ⭑ [KGMA]); Ruliweb's game DB dates Colosseum 2001-02-01 [RULIWEB-4213] | C [RDR-COLO] [AB-NEWS-EN] [GMECA-5150] [NAMU] [DISCS] |
 | **2001-03-07** | e2soft.com's `Patch131.exe` captured by Wayback (614,912 B — content files inside are datestamped **2000-05-09→06-26**, so the 1.31 content froze in late June 2000, released ~Jul 4; forensics 2026-08-05); its notes record a **cut event** ("Yam's Spooky Corn event deleted") | C [E2-PATCHES] |
+| **2001-03-09** | **PL CD1 installer screen** made — it brands the Polish edition **"DISPEL COLOSSEUM SINGLE EDITION"** (© 2000, 2001 Abalon Studio), i.e. the Colosseum-era line without multiplayer | C [DISCS] |
+| **2001-03-22** | E2Soft announces Dispel licences with **IDG Poland** (supply from April) and the Greek distributor **벤더스인터액티브** (supply from July); about US$200k expected for 2001 | C [ETNEWS-2001] |
 | **2001-03-29** | **Patch 1.41 built** (`Patch141.exe` internal ZIP timestamp 17:47–18:00; adds `MonsterInGame/`) — published by late April (Wayback capture **04-26**; the 404-only 1.40 sits at 04-17) | C [E2-PATCHES] |
 | **2001-05-04** | **Poland**: *PC World Komputer* jubilee 2-CD covermount (discs marked "PCWK CD J/2001" — IA's "1/2001" is a misreading; CD1 readme dated 2001-04-05) | C [PL-DUB] [DISCS] [IA-DPL] |
 | **2001-05-17** | **Patch 1.42 built** (`Patch142.exe` internal timestamp 11:31–11:59) — seven months before its first site capture (**2001-12-18**); fixes the 야스헨-dialogue crash | C [E2-PATCHES] |
-| **2001** | **Russia**: *Чернокнижник* (Russobit-M) | C [OG-RU] |
-| **2001-09-20/24** | **Taiwan**: 神鬼戰將 (publisher 光譜資訊/Spectrum [ALI213]; Bahamut's field: E2SOFT — conflation) | C [BAHA] [ALI213] |
+| **2001-07-05** | Russian installer built (Inno Setup 1.3.25); its text was translated from the **Korean** data | C [DISCS] [STOREDB-EN] |
+| **2001-07 (week of 9 July)** | **Russia**: *Чернокнижник* goes on sale (Russobit-M; licence direct from E2Soft; still in localisation on 19 June; support forum opens 23 July) — the "4 May 2001" of RU databases is unsupported | C [RUSSOBIT-NEWS] [OG-RU] |
+| **2001-07-13** | Russobit-M signs E2Soft for **Droiyan II** (RU release Sept 2001) — and takes **ExcaliBug from Spain's Dinamic Multimedia**, i.e. E2Soft's Korean Excalibug demo was a licensed import *(inference)* | C [RUSSOBIT-NEWS] |
+| **2001-08-25** | T-Time (光譜資訊) puts up its 神鬼戰將 page — planned release 08-15, NT$780, 2 CDs; one screenshot carries an English E2Soft marketing caption | C [TTIME-WEB] |
+| **2001-08-23** | Taiwanese `Dispel.exe` linked; the Taiwanese data was translated over an **English** `STORE.DB` ⇒ English game text existed by this date and went to licensees | C [STOREDB-EN] [IA-CANG-ISO] |
+| **2001-09-12 → 20/24** | **Taiwan**: 神鬼戰將 — launch promotion in 12 named shops from ≤09-12 [BAHA]; databases date it 09-20 [BAHA] / 09-24 [ALI213]; Bahamut lists 製作 E2SOFT, 代理 光譜 (maker / agent — not a conflation) | C [BAHA] [ALI213] |
+| **2001-09-02 → 04** | **ECTS 2001** (London): 27 Korean exhibitors, **E2Soft not among them** (nor at E3 2001 in May); eSofnet shows **Mirror War** and the Korea Game Promotion Centre a **Droiyan** title — the two co-travellers of the English demo, three weeks before its upload | C [ECTS-2001] |
 | **2001-09-25** | **English demo uploaded** (`demo00013`, 349 MB) + same-day sibling demos (Droiyan 2, War of Mirror, others) — almost certainly the Acclaim-era international wave [E2-HIS] | C (upload) [E2-LIST-0202]; wave-link inferred |
+| **2001-09-26** | Game Best (`gamebest.com`) lists the batch's **Korean Mirror War demo** (197.8 MB) — third-party mirroring within a day; no Dispel entry among its captured pages | C [GAMEBEST] |
+| **2001-12 (issue)** | PC파워진's December cover disc carries E2Soft's **Korean Excalibug trial** — E2Soft placed its demos on magazine discs, but no Dispel item appears on the Oct 2001 – Feb 2002 discs | C [KGMA] |
 | later | Official patch **1.43** [CHOM] [OG-RU]; **1.44** described as fan-made by the community wiki *(reported)* [RDR-WIKI] | C / U |
+| **2002-08-16** | Spanish installer built (InstallShield); its text was translated over the **same English** `STORE.DB` as Taiwan's | C [IA-ES] [STOREDB-EN] |
 | **2002-12-02** | E2Soft's **Vastian Online** open beta begins (post-Dispel direction); commercial service by early 2004 under Zeus Media | C [NP-VASTIAN] [IA-VAST] |
-| **2003-03** | **Spain**: Dispel (Zeta Multimedia, budget label "Titanium"; Spanish dub by studio Global) | C [DOBLAJE-ES] [ABSOC] |
+| **2003-03/04** | **Spain**: Dispel Titanium (Zeta Multimedia; "Marzo 03" per the dubbing record, ISBN-registry publication date **01-04-2003**; the TITANIUM line = Dispel + Mirror War + Droiyan II, E2Soft's English-demo trio) | C [DOBLAJE-ES] [ZETA-ISBN] [ABSOC] |
 | ~2002–2003 | E2Soft's original site fades from the archive; the domain later carries unrelated content | C [E2-CDX] [LOG] |
+| **2003-11** | PC파워진's feature 「한국 RPG의 흥망성쇠」 gives Dispel a capsule (a Diablo-style action RPG of 2000; praises its trade and weapon-edit systems and its freedom) — the latest print mention known (read on scan 2026-10-07) | C [KGMA] |
 | 2019 | Polish ISO uploaded to the Internet Archive (from the 1/2001 covermount) | C [IA-DPL] |
 
 ## Trade shows — confirmed
@@ -51,6 +71,7 @@ Previously flagged "unverified" here — **that was wrong**. The developers' own
 - Exact **Korean retail launch date** (~Q2 2000 [GMECA-REV]; "May 2000" per [KEVINO] — pin with a primary source). **U**
 - ~~Pin the years of the 1999 shows~~ → **TGS 1999 pinned by era press 2026-08-05** (PC게임매거진 1999-05 show report [KGMA]); **E3 1999** stays inferred from the dev page (past tense, current Jan 2000) + the printed May-1999 attendance plan — a dated E3 catalogue/daily would fully close it.
 - Precise dates of the **1.43 / 1.44** patches. **U**
+- **Colosseum**: 2001-01-29 service start [GMECA-5646] vs Ruliweb's DB date 2001-02-01 [RULIWEB-4213]; the public patch went out 2001-03-12 — both earlier dates are beta-era. **U**
 
 <!-- Citations — registry: ../research/sources.md -->
 [DIFECA-2000]: ../research/sources.md#difeca-2000
@@ -73,7 +94,6 @@ Previously flagged "unverified" here — **that was wrong**. The developers' own
 [KGMA]: ../research/sources.md#kgma
 [GMECA-5646]: ../research/sources.md#gmeca-5646
 [IA-DPL]: ../research/sources.md#ia-dpl
-[JRK]: ../research/sources.md#jrk
 [OG-RU]: ../research/sources.md#og-ru
 [BAHA]: ../research/sources.md#baha
 [CHOM]: ../research/sources.md#chom
@@ -92,3 +112,19 @@ Previously flagged "unverified" here — **that was wrong**. The developers' own
 [GMECA-5150]: ../research/sources.md#gmeca-5150
 [DOBLAJE-ES]: ../research/sources.md#doblaje-es
 [ABSOC]: ../research/sources.md#absoc
+[SWEEP-2608]: ../research/sources.md#sweep-2608
+[GMECA-DIFECA-PRIZE]: ../research/sources.md#gmeca-difeca-prize
+[GMECA-ADMIN]: ../research/sources.md#gmeca-admin
+[RUSSOBIT-NEWS]: ../research/sources.md#russobit-news
+[RULIWEB-4213]: ../research/sources.md#ruliweb-4213
+[ZETA-ISBN]: ../research/sources.md#zeta-isbn
+[GRAC-RATING]: ../research/sources.md#grac-rating
+[STOREDB-EN]: ../research/sources.md#storedb-en
+[ETNEWS-2001]: ../research/sources.md#etnews-2001
+[IA-ES]: ../research/sources.md#ia-es
+[IA-CANG-ISO]: ../research/sources.md#ia-cang-iso
+[TM-2610]: ../research/sources.md#tm-2610
+[DAUM-2000]: ../research/sources.md#daum-2000
+[TTIME-WEB]: ../research/sources.md#ttime-web
+[ECTS-2001]: ../research/sources.md#ects-2001
+[GAMEBEST]: ../research/sources.md#gamebest

@@ -3,7 +3,7 @@
 
 Zero-dependency. Run quarterly (or whenever): prints a dated report of
 (1) NEW Wayback captures for key lost filenames/paths,
-(2) new Internet Archive items matching our queries (incl. the coverdisc uploader),
+(2) new Internet Archive items matching our queries (incl. two uploaders, queries kept in private/),
 (3) liveness of watched hosts.
 
 Usage:  python tools/watchlist.py            # full sweep
@@ -19,6 +19,24 @@ CTX = ssl.create_default_context(); CTX.check_hostname = False; CTX.verify_mode 
 
 def get(url, timeout=45):
     return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout, context=CTX).read()
+
+
+def _private_uploader_query(key="uploader", env="IA_UPLOADER_QUERY"):
+    """Read an uploader search query from private/ or the environment; '' disables the row."""
+    import os
+    q = os.environ.get(env, "").strip()
+    if q:
+        return q
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "private", "watch-queries.txt")
+    try:
+        with open(path, encoding="utf-8") as fh:
+            for line in fh:
+                line = line.split("#")[0].strip()
+                if line.startswith(key + "="):
+                    return line.split("=", 1)[1].strip()
+    except OSError:
+        pass
+    return ""
 
 # --- 1) Wayback: key artifacts. Baseline = captures known on 2026-08-05; alert on anything newer/extra.
 CDX_WATCH = [
@@ -36,21 +54,46 @@ CDX_WATCH = [
     ("dispel_ad4.zip",
      "url=abalonet.com&matchType=domain&filter=original:.*dispel_ad.*&limit=10", 2), # 2 known 404s
     ("EN character art dir",
-     "url=e2soft.com/e2/english/dispel/character&matchType=prefix&limit=30", 1),     # 1 known listing capture
+     "url=e2soft.com/e2/english/dispel/character&matchType=prefix&limit=30", 5),     # 5 known listing captures (sort-order variants, 2001-02), 0 art files — re-baselined 2026-10-07
     ("ECTS 2000 booth media (e2_*.jpg)",
      "url=gamemeca.com/event/ects/image&matchType=prefix&limit=30", 8),              # 8 known (all 404s; incl. image/05/e2.jpg variant, 2026-08-05)
     ("abalonet /beta/ board",
      "url=abalonet.com/beta&matchType=prefix&limit=20", 1),                          # 1 known 401 capture
     ("e2net.co.kr binaries",
      "url=e2net.co.kr&matchType=domain&filter=original:.*%5C.(exe|zip).*&limit=20", 0),
+    # added 2026-10-07 (second pass): baselines = unique URLs known that day
+    ("EN minisite Photoshop sources (*.psd)",
+     "url=e2soft.com/e2/english&matchType=prefix&collapse=urlkey&filter=original:.*%5C.psd.*&limit=50", 5),  # dispel/gamesite/mirror/wwar/title — mirrored
+    ("html2 download staging (2001-09 site generation)",
+     "url=e2soft.com/html2/kr/download&matchType=prefix&collapse=urlkey&limit=200", 30),  # templates only; a new row could name demo files
+    ("html2 admin pages",
+     "url=e2soft.com/html2/admin&matchType=prefix&collapse=urlkey&limit=200", 16),
+    # added 2026-10-08: the Spanish licensee's own site (product sheets were never archived)
+    ("Zeta Multimedia product sheets (ficha.asp)",
+     "url=zetamultimedia.com/zgasp/ficha.asp&matchType=prefix&collapse=urlkey&limit=50", 1),   # only the bare script URL (500/404)
+    ("Zeta Multimedia files named after E2Soft games",
+     "url=zetamultimedia.com&matchType=domain&collapse=urlkey&filter=original:.*(dispel|droiyan|mirrorwar).*&limit=50", 3),  # 3 pack shots, all 404
+    # added 2026-10-08: the Taiwanese publisher (T-Time) Dispel minisite
+    ("T-Time 神鬼戰將 minisite files (/dis/)",
+     "url=ttime.com.tw/dis/&matchType=prefix&collapse=urlkey&limit=200", 36),       # page + 35 images; recovered to assets/ttime-tw
 ]
 
 # --- 2) Internet Archive search: new items would mean new uploads to triage.
 IA_WATCH = [
     ("IA items: dispel software", "dispel AND mediatype:software", 24),
     ("IA items: e2soft anywhere", "e2soft", 1),
-    # uploader address kept out of the public tree (privacy rule) -> private/contacts.md P4
-    ("IA uploader mirubackup1", "uploader:mirubackup1" + "@" + "gmail.com", 186),
+    # The uploader query embeds a personal address -> it must never live in this public file.
+    # Supplied at runtime from the git-ignored private/ tree (or the IA_UPLOADER_QUERY env var);
+    # the row is skipped when unavailable, so the tool still runs for anyone cloning the repo.
+    ("IA uploader (preservationist, see private/contacts.md P4)", _private_uploader_query(), 186),
+    ("IA uploader #2 (Korean online-game clients + DCInside lost-media disc mirror)",
+     _private_uploader_query("uploader2", "IA_UPLOADER2_QUERY"), 93),                 # baseline 2026-10-07
+    # added 2026-10-07: Korean-script and magazine-disc queries
+    ("IA items: 디스펠 (Korean title)", "디스펠", 0),
+    ("IA items: Чернокнижник (RU title; noisy — homonyms)", "Чернокнижник", 26),
+    ("IA items: Net Power cover-disc dumps", "identifier:netpower_cd*", 31),
+    ("IA items: PC파워진 / PC Power Zine", 'pcpowerzine OR "PC파워진" OR 파워진', 1),
+    ("IA items: abalon software", "abalon AND mediatype:software", 2),
 ]
 
 # --- 3) Liveness of watched hosts.
@@ -85,6 +128,9 @@ def main():
         time.sleep(1.5)
     print("\n## Internet Archive item counts (alert = grew)")
     for label, q, baseline in IA_WATCH:
+        if not q:
+            print(f"- [skip] {label}: query not configured (see private/watch-queries.txt)")
+            continue
         try:
             n = ia_count(q)
             flag = "🔔 NEW" if n > baseline else "ok"

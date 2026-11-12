@@ -22,3 +22,11 @@ Files pulled from the Internet Archive on **2026-08-05** (raw `id_` fetches) so 
 [AB-CDX]: ../../research/sources.md#ab-cdx
 [LNK-MW]: ../../research/sources.md#lnk-mw
 [E2-DL-LISTS]: ../../research/sources.md#e2-dl-lists
+
+## Added 2026-09-14 — Russian publisher patch
+
+- **`patch101_russobit.exe`** — Russobit-M's original *Чернокнижник* patch 1.01 (**10,578,625 B**; md5 `b22cefd7bb32347f7ad9ab1f964eea3b`; sha1 `be619df15ec1395b355864b366819d023f423609`), pulled from the 2002-01-10 Wayback capture of `russobit-m.ru/rus/downloads/patch/patch101.exe` — the 2002-10-31 capture is byte-identical. The 4.74 MB "1.01" circulating on old-games.ru is a different file. Provenance and the publisher's changelog: [RU-PATCH101](../../research/sources.md#ru-patch101).
+
+## Added 2026-10-07 — English minisite Photoshop sources
+
+- **`en-site_dispel.psd`, `en-site_gamesite.psd`, `en-site_mirror.psd`, `en-site_wwar.psd`, `en-site_title.psd`** — the layered Photoshop files E2Soft left in the English site's web root (`/e2/english/…`), archived at 200 by Wayback in Nov 2001 – Feb 2002. Real PSDs (`8BPS`, 800×600 RGB+alpha; `title.psd` 340×50). `dispel.psd` is the **Dispel page mockup**: the hooded-mage key art, the logo and a five-item menu — *Basic infromation* [sic] / *Feature* / *Character* / *Screen shot* / *Story* — with **no download or demo entry**; its layer names (`MIRROR WAR`, `Mirror War copy`) show it was cloned from the Mirror War page. Hashes in [`manifest.tsv`](manifest.tsv); provenance [E2-ENG](../../research/sources.md#e2-eng).

@@ -8,11 +8,11 @@ The **full game** survives in several languages (unlike the English *demo*, whic
 
 | Region | Title | Publisher | Year | Preserved copy | Source |
 |---|---|---|---|---|---|
-| Korea | 디스펠 | E2Soft | 2000 | ✅ **we hold it** [OWNER]; original KR retail ISO **not** clearly mirrored on IA — community mirrors below | [OWNER] [GMECA-REV] [OG-RU] |
+| Korea | 디스펠 | E2Soft | 2000 | ✅ **we hold it** [OWNER]; original KR retail ISO **not** clearly mirrored on IA — community mirrors below; a Korean-titled 1.06 GB `디스펠.zip` torrent existed 2019–22 (dead; hash kept as a beacon) [P2P-2608]; 2023 KR blog mirror of the 2 CDs + `patch142.exe` [OPCSTORY] | [OWNER] [GMECA-REV] [OG-RU] |
 | Poland | Dispel | *PC World Komputer* magazine (2-CD covermount; 15th-anniversary jubilee) | **resolved 2026-08-02**: our own disc 2 is marked "**PCWK CD J/2001/B**" (J = jubilee) [DISCS] — IA's "issue 1/2001" is a misreading of **J/2001**; release **2001-05-04** [PL-DUB]; readme on CD1 dated 2001-04-05 [DISCS] | ✅ **we hold both CDs** (MD5 manifests in [`manifests/`](manifests/)) + Internet Archive [IA-DPL] | [DISCS] [IA-DPL] [JRK] [PL-DUB] |
-| Russia | **Чернокнижник** | **Russobit-M**; later **v1.43** reissue linked to **Akella** | 2001 | ✅ **we hold it** [OWNER]; also *reported* mirrors (old-games.ru, trackers); retail disc catalogued in Redump | [OWNER] [OG-RU] [REDUMP] |
-| Spain | Dispel (budget label "**Titanium**") | **Zeta Multimedia** (dubbing: studio Global; transl. Iolanda Rabascall) | **Mar 2003** | ✅ Redump byte-perfect 2-CD dump (see hashes in [`../research/search-log.md`](../research/search-log.md), 2026-07-30) + IA items + abandonsocios MEGA mirrors | [DOBLAJE-ES] [ABSOC] [REDUMP] [IA-ES] |
-| Taiwan | **神鬼戰將** (pre-release: 封魔志) | **光譜資訊 / Spectrum** [ALI213] *(Bahamut's publisher field instead shows E2SOFT [BAHA] — likely developer/publisher conflation; unresolved)* | 2001-09-20/24 | ✅ **We hold a TW ISO** (to be catalogued with checksums) [OWNER]. Independent mirror for cross-verification: live 2015 MEGA share = plain `神鬼戰將_中文版_CD1/CD2.iso`, 288,552,960 + 299,411,456 B (names decrypted via MEGA API 2026-07-30 — no extras inside) [PTT-MEGA]; 藏經閣 #247 compilation on live Baidu Pan [CANG-247]; original discs + 首發大盒版 big-box sets listed on Ruten [RUTEN] *(asking prices seen in a browser session: ~NT$1,899 / ~NT$18k — observation, re-check before quoting)* — big box would yield manual/box scans. ⚠ Note the strikingly small disc sizes vs KR (588+347 MB) and PL (541+656 MB) — compare our ISO to determine whether TW cut FMV/music (as the Russian release did per the old-games.ru thread [OG-RU]) or these are different dumps | [OWNER] [ALI213] [BAHA] [PTT-MEGA] |
+| Russia | **Чернокнижник** | **Russobit-M** (licence direct from E2Soft; catalogue RUSSOBIT-M 138/2001); later **v1.43** reissue linked to **Akella** | **2001-07** (on sale the week of 9 July 2001) [RUSSOBIT-NEWS] | ✅ **we hold it** [OWNER]; also *reported* mirrors (old-games.ru, trackers); retail disc catalogued in Redump; IA `cnk-1999` (438 MB zip → 579 MB `.wim` capture) [IA-CNK]; **publisher's original patch 1.01 secured** ([mirror/](mirror/)) [RU-PATCH101] | [OWNER] [OG-RU] [REDUMP] **Our disc = the first pressing (PVD 2001-07-07), absent from Redump** (Redump 4617 is the 2002 v1.43 reissue) [REDUMP]; hashes in [`manifests/images.tsv`](manifests/images.tsv). |
+| Spain | Dispel (budget label "**Titanium**" — Zeta's TITANIUM line = Dispel + Mirror War + Droiyan II) | **Zeta Multimedia** (dubbing: studio Global; transl. Iolanda Rabascall) | **Mar/Apr 2003** ("Marzo 03" [DOBLAJE-ES]; ISBN registry 01-04-2003, ISBN 978-84-9738-029-4 [ZETA-ISBN]) | ✅ Redump byte-perfect 2-CD dump (see hashes in [`../research/search-log.md`](../research/search-log.md), 2026-07-30) + IA items + abandonsocios MEGA mirrors; the community portable `Videogame_gghfgfrrr` bundles the discs per its author [ABSOC-2]; live eBay ES listings €8–19 [EBAY-ES] | [DOBLAJE-ES] [ZETA-ISBN] [ABSOC] [REDUMP] [IA-ES] The community CloneCD images: CD2 data track = Redump, audio and CD1 differ [IA-ES]. |
+| Taiwan | **神鬼戰將** (pre-release: 封魔志) | **光譜資訊 / Spectrum** [ALI213] *(Bahamut: 製作 E2SOFT / 代理 光譜 — maker vs agent [BAHA])* | 2001-09-20/24 | ✅ **We hold a TW ISO** [OWNER] — sizes identical to the MEGA mirror's (288,552,960 + 299,411,456 B; re-read 2026-10-07 [DISCS]); its text was translated over the English `STORE.DB` [STOREDB-EN]. Independent mirror for cross-verification: live 2015 MEGA share = plain `神鬼戰將_中文版_CD1/CD2.iso`, 288,552,960 + 299,411,456 B (names decrypted via MEGA API 2026-07-30 — no extras inside) [PTT-MEGA]; 藏經閣 #247 compilation on live Baidu Pan [CANG-247]; original discs on Ruten [RUTEN] *(2026-08: the NT$1,899 bare 2-disc dealer listing is genuine; the NT$17–23k "big box" listings are dropship fakes — do not buy)* — a real big box would yield manual/box scans; **the 藏經閣 #247 compilation is on IA** — `2001C159.EXE` 369,546,374 B, a no-CD repack of the TW build, next to a Simplified-Chinese Mirror War by 第三波 [IA-CANG-ISO]. ⚠ Note the strikingly small disc sizes vs KR (588+347 MB) and PL (541+656 MB) — compare our ISO to determine whether TW cut FMV/music (as the Russian release did per the old-games.ru thread [OG-RU]) or these are different dumps | [OWNER] [ALI213] [BAHA] [PTT-MEGA] |
 | Greece | — | contract confirmed [E2-HIS]; **release very likely never shipped** — PC Master #125–162 + Greek forums: zero | — | ❌ closed | [PCMASTER-GR] |
 | China (mainland) | 神鬼战将 | contract confirmed [E2-HIS]; no mainland retail located (only TW-derived shares) | — | ❓ open | [CANG-247] |
 
@@ -21,11 +21,14 @@ The **full game** survives in several languages (unlike the English *demo*, whic
 - **Internet Archive — "DispelPL"** (Polish, creator field: *Abalon Studio*) [IA-DPL]: <https://archive.org/details/DispelPL>
   - `Dispel_1.iso` — **567,375,872 bytes** (~541 MB)
   - `dispel_2.bin` — **688,493,904 bytes** + `dispel_2.cue` (Disc 2)
-  - *(Metadata confirmed directly.)* Sourced from the *PC World Komputer* 1/2001 covermount.
+  - *(Metadata confirmed directly.)* Sourced from the *PC World Komputer* **jubilee** covermount — our discs are marked **PCWK CD J/2001** [DISCS]; the IA item's "1/2001" is the misreading corrected 2026-08-02.
 
 ## Reported locations (verify before relying)
 
-- **Internet Archive** — `dispel-spain` (Spanish, 2002) and `Videogame_gghfgfrrr` ("Dispel PC Spanish Portable") [IA-ES].
+- **Internet Archive** — `dispel-spain` (Spanish, 2002) and `Videogame_gghfgfrrr` ("Dispel PC Spanish Portable" — its author says it includes the discs [ABSOC-2]) [IA-ES]. **Read 2026-10-07:** CloneCD images of both CDs (CD1 has the Redump size but a different MD5) plus an installed copy.
+- **Internet Archive — `1999-2006`** (藏經閣 compilation dump): disc 247-1 carries the TW Dispel repack (`2001C159.EXE`) and a Simplified-Chinese Mirror War (第三波) [IA-CANG-ISO]. **Taken apart 2026-10-07:** the retail TW install, Wise-repacked with an 8-byte no-CD patch — not a separate build.
+- **Internet Archive — `cnk-1999`**: the Russian retail disc as a WIM capture (catalogue RUSSOBIT-M 138/2001) [IA-CNK].
+- **Torrents (mostly dead)**: `디스펠.zip` 1.06 GB (KR, dead since 2022), the "nelex" v1.43 RU RePack (live), an RU ISO bundle with `patch101.exe` + a loose `dispel.exe`, RuTracker `[CD] … 1.43` (2023, 580,835,840 B) — infohashes in [P2P-2608].
 - **old-games.ru** [OG-RU] — game page <https://www.old-games.ru/game/8685.html> / downloads `download/8685.html`: Korean Disc 1 (~588 MB) & Disc 2 (~347 MB), Russian *Russobit* build (~453 MB), Russian **v1.43** reissue (~383 MB), Korean patch **v1.42**, Russian patches & No-CD. ⚠️ a user comment warns the **Russian ISO may contain a virus** — scan anything before running.
 - **MyAbandonware** [MYAB] — <https://www.myabandonware.com/game/dispel-gyl>: Korean ISO (612 MB + 468 MB), Polish CD1/CD2 (539/500 MB), Russian ISO (498 MB) + repack (219 MB), Spanish Disc 1/2 (567/446 MB).
 - **Doogi (두기) launcher / community** [DOOGI] — Korean preservation launcher; blog <https://nemo838.tistory.com/3220> (Korean build `Dispel_Win95_230308`, split `.7z`, ~603 MB; download gated) and cafe <https://cafe.daum.net/nemo838>.
@@ -41,15 +44,15 @@ The **full game** survives in several languages (unlike the English *demo*, whic
 | **1.23** | KR | ❌ **LOST as bytes**: `Patch123.zip` / `디스펠 1.23패치.zip`, **447 KB**, on the 자료실 by **2000-05-27** (re-uploads 05-28/06-03/06-10/06-24); also on HelleS (idem). The guild's editor events reference "1.23 에디터" — 1.23 was the era's live version, mid-2000. **2026-08-06:** likewise on E2Soft's own server — `/dispel/dispatch/Patch123.zip`, 446k, **2000-05-27 20:29**, uncrawled | [E2-OPENDIR] [GMECA-LIB] [HELLES-DL] |
 | **1.31** | KR | ✅ **held** [OWNER] + Wayback 200 + **mirrored with checksums** ([mirror/](mirror/)): **614,912 B**, md5 `7c52f773…` — e2soft and HelleS copies **byte-identical**, and 614,912 B ≈ 601 KB matches Gamemeca's listing ⇒ **one 1.31 build; the earlier "574,761 B vs 601 KB" conflict was a CDX transfer-length artifact, resolved 2026-08-05**. Chronology: on the 자료실 **by 2000-07-04**; `patch131.zip` re-upload 2001-01-25 | notes record the **cut "Yam's Spooky Corn" event** [E2-PATCHES] [GMECA-LIB] [HELLES-DL] |
 | **1.40** | KR | ❌ **LOST** — sole Wayback capture is a **404** (`/patch/Patch140.exe`, 2001-04-17); superseded by 1.41 within ~9 days | [PATCH140] |
-| **1.41** | KR | ✅ **held** [OWNER] + Wayback 200 (e2soft + abalonet) | [E2-PATCHES] [AB-CDX] |
-| **1.42** | KR | ✅ **held** [OWNER] + Wayback 200 ×9 + **official release notes recovered** (`Patch142.txt`: fixes the 야스헨-dialogue crash; otherwise = 1.41) | [E2-PATCHES]; also old-games.ru copy [OG-RU] |
+| **1.41** | KR | ✅ **held** [OWNER] + Wayback 200 (e2soft + abalonet); our copy byte-identical (md5 `9fe6607b…`, 2026-10-07) | [E2-PATCHES] [AB-CDX] |
+| **1.42** | KR | ✅ **held** [OWNER] + Wayback 200 ×9; our copy byte-identical (md5 `4405c5a9…`, 2026-10-07) + **official release notes recovered** (`Patch142.txt`: fixes the 야스헨-dialogue crash; otherwise = 1.41) | [E2-PATCHES]; also old-games.ru copy [OG-RU] |
 | **1.42** | PL | ✅ **held** [OWNER]; also fansite recreation [GH-BUTCH] | |
 | **1.43** | PL | ✅ **held** [OWNER]; also chomikuj `DispelPatch143.exe` [CHOM]; the RU **v1.43 reissue** ships this game version [OG-RU] | |
 | **1.44** | PL | ✅ **held** [OWNER]; r/DispelRPG wiki describes it as **fan-made** *(reported — the registry entry only lists that the wiki catalogues 1.42–1.44)* [RDR-WIKI] — reconcile with owner's copy | |
-| **1.01** | RU | ✅ **held** [OWNER]; also old-games.ru [OG-RU] | |
-| — | ES | **no patches known** — none mentioned in the abandonsocios thread [ABSOC] or the Zeta record [DOBLAJE-ES]; 2003 budget release likely shipped pre-patched *(negative not exhaustively verified)* | |
-| — | TW | **no patches known** — none surfaced in the TW/CN sweep [LOG 2026-07-30]; 光譜資訊's own site not yet checked in Wayback *(open)* | |
-| — | Colosseum | versions **1.0 beta** (Anakin's CD) / **1.3 retail** [ANAKIN-BLOG] | |
+| **1.01** | RU | ✅ **held** [OWNER] + **publisher's original secured 2026-09-14** from Wayback — `patch101_russobit.exe`, **10,578,625 B**, md5 `b22cefd7bb32347f7ad9ab1f964eea3b` ([mirror/](mirror/)); **our own copy is byte-identical** (2026-10-07 [DISCS]); old-games.ru's 4.74 MB "1.01" is a different file [OG-RU]. Russobit built it by back-porting most of the developers' 1.43 fixes onto the 1.0 RU build, and it required its own CD-KEY | [RU-PATCH101] |
+| — | ES | **no official patches known** — none mentioned in the abandonsocios thread [ABSOC] or the Zeta record [DOBLAJE-ES]; 2003 budget release likely shipped pre-patched. **Community**: a no-CD by "wave" (NOPs at 0x1E18–0x1E21), and the PL 1.4x exe runs on ES data with only GUI strings changing [ABSOC-2] | |
+| — | TW | **no patches known** — none surfaced in the TW/CN sweep [LOG 2026-07-30]; 光譜資訊's own site not yet checked in Wayback *(open)*; the 藏經閣 repack is a no-CD "hard-disk version" [IA-CANG-ISO] | |
+| — | Colosseum | versions **1.0 beta** (Anakin's CD) / **1.3 public mail-out CD** [ANAKIN-BLOG] | |
 
 ## Why this matters for the demo hunt
 
@@ -91,3 +94,13 @@ The **full game** survives in several languages (unlike the English *demo*, whic
 [LOG 2026-07-30]: ../research/search-log.md
 [RDR-WIKI]: ../research/sources.md#rdr-wiki
 [GH-RESZY]: ../research/sources.md#gh-reszy
+[P2P-2608]: ../research/sources.md#p2p-2608
+[OPCSTORY]: ../research/sources.md#opcstory
+[RUSSOBIT-NEWS]: ../research/sources.md#russobit-news
+[IA-CNK]: ../research/sources.md#ia-cnk
+[RU-PATCH101]: ../research/sources.md#ru-patch101
+[ZETA-ISBN]: ../research/sources.md#zeta-isbn
+[ABSOC-2]: ../research/sources.md#absoc-2
+[EBAY-ES]: ../research/sources.md#ebay-es
+[IA-CANG-ISO]: ../research/sources.md#ia-cang-iso
+[STOREDB-EN]: ../research/sources.md#storedb-en

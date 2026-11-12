@@ -70,11 +70,15 @@ def save_state(path, state):
     os.replace(tmp, path)  # atomic on the same filesystem
 
 
-def build_corpus(state):
+def build_corpus(state, query=None):
+    """Enumerate the corpus. `query` overrides the module default so the caller can sweep
+    IA's actual `coverdiscs` collection instead of the historical keyword sample."""
+    query = query or state.get("query") or QUERY
+    state["query"] = query
     ids = {it["id"] for it in state["items"]}
     page, added = 1, 0
     while True:
-        url = ("https://archive.org/advancedsearch.php?q=" + urllib.parse.quote(QUERY) +
+        url = ("https://archive.org/advancedsearch.php?q=" + urllib.parse.quote(query) +
                "&fl%5B%5D=identifier&fl%5B%5D=title&rows=100&page=" + str(page) + "&output=json")
         docs = json.loads(fetch(url)).get("response", {}).get("docs", [])
         if not docs:
@@ -115,6 +119,7 @@ def probe_item(item, mb, per_item):
             continue
         if not info:
             rec["error"] = "no-iso9660"
+            worst = "unreadable" if worst == "clean" else worst
             item["files"].append(rec)
             continue
         strs = list(info["dirs"]) + [e.strip() for e in info["root"]]
@@ -157,6 +162,9 @@ def main():
     ap.add_argument("--max-items", type=int, default=0, help="stop after N processed this run (0 = all)")
     ap.add_argument("--include-pl", action="store_true")
     ap.add_argument("--report", action="store_true")
+    ap.add_argument("--query", default=None,
+                    help="override the corpus query, e.g. "
+                         "'collection:coverdiscs AND date:[2001-09-01 TO 2002-06-30]'")
     args = ap.parse_args()
 
     try:
@@ -172,7 +180,7 @@ def main():
 
     if not state["items"]:
         print("building corpus list...", flush=True)
-        added = build_corpus(state)
+        added = build_corpus(state, args.query)
         save_state(args.state, state)
         print("corpus items:", len(state["items"]), f"(+{added})", flush=True)
 

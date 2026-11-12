@@ -22,6 +22,8 @@ The **most probable holders of the lost English demo** are the people who alread
 | **IA user `mirubackup1`** ⭐ *(contact address + uploader-listing link → [`../private/contacts.md`](../private/contacts.md) P4)* | 186 IA uploads | **Top lead.** Archives E2Soft software (uploaded the *Vastian Online* client) + Korean PC‑game magazine coverdiscs (PCGM, GamePia). Most likely holder/finder of the demo — see [`coverdisc-corpus.md`](coverdisc-corpus.md) |
 | **Doogi (두기) classic‑games** blog | <https://nemo838.tistory.com/3220> | Preserved the full Korean game; runs the Doogi launcher |
 | **Doogi Daum cafe** | <https://cafe.daum.net/nemo838> | Has a "윈도우 자료 신청하기" (material request) board — post the demo request here |
+| **Ruliweb — 캔유S1000** (2010) and **폰 루인베르** (2004) | <https://bbs.ruliweb.com/game/4213/read/4263714> · <https://bbs.ruliweb.com/etcs/board/300116/read/1414497> | a documented KR owner with 12 live screenshots; and a **self-identified closed-beta tester who says he is credited** — the only KR board users demonstrably tied to the game [RULIWEB-4213] |
+| **DCInside — casw** (author of the 2011 game-history series; owner of the blog 물개의 게임 이야기) | <https://gall.dcinside.com/board/view/?id=game_classic&no=688005> | knows which period article claimed 10,000+ sales [DC-CHRONO] |
 
 ## Era community witnesses (2000–01) — recovered 2026-08-03/04
 
@@ -50,12 +52,38 @@ E2Soft **merged into Zeus Media in Nov 2003** [INEWS-MERGER]; Zeus CEO **서인�
 - the DIFECA/launch-event photo sets and the `dispel_ad4.zip` ad video [AD-VIDEO];
 - the **English character-art set** from `/e2/english/dispel/character/` (bilingual-named BMP/GIF portraits — listing survives, files don't) [E2-ENG].
 
+**The operator's own storage map (found 2026-08-29, verified 2026-09-14)** [GMECA-ADMIN]: the 자료실 backend leaked on `pcchamp.com` — every file lived at `ftp://ftp.gamemeca.com/{demo,patch,save,map,util,etc}/<gd-id><seq>_<filename>` on the Linux box that was also `www.pcchamp.com`, with the metadata in an **Oracle 8.0.6** database under `/user1/gamemeca/`; the same CMS listed E2Soft and "our company" Gamemeca on one phone line (02-3142-6811). Name the directories and the Oracle instance in the ask — *"do backups of the ftp.gamemeca.com storage tree, or an export of the 자료실 Oracle tables, survive?"* — a DB export alone would recover every filename and download count.
+
 Doors: `mecadesk@gamemeca.com` (Gamemeca editorial) · `jeubooks@jeumedia.com` (Zeus Media) — draft ready on request. *(Name note: the era E2Soft "Mr. Son" appears under two name spellings across the board and a Gamemeca ranking page — details → private P3.)*
+
+## Spanish community & the Spanish licensee — added 2026-09-14 [ABSOC-2] [ZETA-ISBN]
+
+| Contact | Link | Why |
+|---|---|---|
+| **Zeta Multimedia / Grupo Zeta (former multimedia division)** | staff named in the dubbing record [DOBLAJE-ES] | Licensed exactly the three games of the 2001-09-25 English-demo batch (Dispel, Mirror War, Droiyan II — TITANIUM line, 01-04-2003) ⇒ **a documented recipient of E2Soft's English portfolio**; the non-Korean door to an English master/demo |
+| abandonsocios.org — **"Cait Sith"** | <https://www.abandonsocios.org/index.php?topic=8396.15> | built the QEMU+Win98 portable on IA (`Videogame_gghfgfrrr`) — says it **includes the discs**; a second ES disc source |
+| abandonsocios.org — **"trapone"**, **"wave"** | <https://www.abandonsocios.org/index.php?topic=8396.30> | trapone: ran ES data with the PL 1.4x exe (build-line evidence), in contact with the Dispel Discord; wave: authored the ES no-CD patch (offsets 0x1E18–0x1E21) |
+| abandonsocios.org — **"gabriel19681_1"**, **"elfa oscura"** | <https://www.abandonsocios.org/index.php?topic=8372.0> · topic 8396 | the original boxed-copy owner (2008 rip) and a **new physical-copy owner (Nov 2025)** — box/inlay scans, the "1999" printed on the box |
+| IA uploader **"discpreserver"** | <https://archive.org/details/dispel-spain> | dumped the Spanish Dispel *and* Droiyan II Redump-grade the same day (2025-09-11); 706 items, active 2026 [IA-SWEEP-2608] |
+
+## Taiwanese / Chinese community — added 2026-09-14 [PTT-MEGA] [IA-CANG-ISO]
+
+| Contact | Link | Why |
+|---|---|---|
+| PTT Old-Games — **korry** | <https://www.ptt.cc/bbs/Old-Games/M.1424451918.A.B04.html> | held the TW retail 2-CD set in 2015 (CD1 intact, **CD2 badly damaged** — still worth imaging); pointed the world to 藏經閣 #247 |
+| PTT Old-Games — **danny5417** | <https://www.pttweb.cc/bbs/Old-Games/M.1445853561.A.9F8> | uploaded the live MEGA mirror from his own TW-licensed copy |
+| bilibili — **怀旧藏经阁** (uid 3632318195436376) | <https://www.bilibili.com/video/BV14wRjBtE9T> | runs a **numbered disc-image series** (Dispel = no. 247); may hold Korean E2Soft or 1999–2001 magazine discs |
+| bilibili — **快乐游戏闯关** | <https://www.bilibili.com/video/BV11x5j68Ei5> | curates a compatibility-patched index of era games |
+| IA item `SFPCPSSMDC` (Taiwanese manual-scanning project, 2026) | <https://archive.org/details/SFPCPSSMDC> | 533 manuals, no 神鬼戰將 yet — ask about 光譜資訊 titles |
 
 ## Russian collector community
 
 | Contact | Link | Why |
 |---|---|---|
+| old-games.ru threads **21125 "Чернокнижник"** (2007→2022) and **42634 "Dispel"** (2010→2016) | <https://www.old-games.ru/forum/threads/chernoknizhnik.21125/> · <https://www.old-games.ru/forum/threads/dispel.42634/> | two further multi-year owner threads — no English/demo/beta claim; version and patch lore [RU-FAN] |
+| **"nelex"** (repacker of the live v1.43 RePack) | torrent description [P2P-2608] | had a full RU 1.43 install to work from — ask what source media |
+| blackspeller.ru (fan walkthrough author, bought v1.43 at retail) | <https://web.archive.org/web/20070703073130/http://blackspeller.ru/soft/dispel.html> | a low-cost RU-side owner contact [RU-FAN] |
+| IA uploader of `cnk-1999` (RU WIM capture) | <https://archive.org/details/cnk-1999> | prolific RU media archivist [IA-CNK] |
 | old‑games.ru thread — "Dispel/Чернокнижник (не Руссобит)" | <https://www.old-games.ru/forum/threads/dispel-chernoknizhnik-ne-russobit.44778/> | Original‑disc holders; already debated the release history |
 | old‑games.ru thread — "Dispel он же Чернокнижник" | <https://www.old-games.ru/forum/threads/dispel-on-zhe-chernoknizhnik.26642/> | idem |
 
@@ -78,7 +106,7 @@ Doors: `mecadesk@gamemeca.com` (Gamemeca editorial) · `jeubooks@jeumedia.com` (
 
 ## Magazine & disc preservation (best for the coverdisc hunt)
 
-- **Korea Game Magazines Archive**: <https://koreagamemagazinesarchive.org> — OCR‑searchable Korean game magazines. JSON API: `…/api/search?q=디스펠`. **PC파워진 (PC Power Zine)** is the magazine that covered Dispel most; its 2001 cover‑CDs are the top un‑scanned target (not in the archive.org disc corpus). See [`coverdisc-corpus.md`](coverdisc-corpus.md). Accepts submissions — ask the curator to surface Dispel cover‑CD pages.
+- **Korea Game Magazines Archive**: <https://koreagamemagazinesarchive.org> — OCR‑searchable Korean game magazines. JSON API: `…/api/search?q=디스펠`. **PC파워진 (PC Power Zine)** is the magazine that covered Dispel most; its 2001 cover-CDs are largely un-dumped — **exception found 2026-08-29: the 2001-05 disc IS on archive.org as `PCPOWERZINE`** (plain 637 MB ISO). We read its directory tree remotely the same day: `AMATEUR / BANNER / DIRECTX / ED5_WIN / PATCH / UTIL`, and its `PATCH` folder carries Baldur's Gate II KR, Zeus, MechWarrior 4 and others — **no Dispel**. Probe such items before asking anyone. See [`coverdisc-corpus.md`](coverdisc-corpus.md). Accepts submissions — ask the curator to surface Dispel cover‑CD pages.
 - **Redump.org**: <http://redump.org/discs/quicksearch/Chernoknizhnik/> lists the Russian *Чернокнижник* **retail** disc (verified dump exists); **no Dispel demo** in Redump. Watch for Polish/Korean coverdisc dumps + `forum.redump.org` coverdisc threads.
 - **DCInside lost‑media gallery** (KR): <https://gall.dcinside.com/mgallery/board/lists/?id=lostmedia> — Korean community that actively catalogs bundle‑CD 체험판/시연판; a good place to ask.
 
@@ -94,7 +122,6 @@ Doors: `mecadesk@gamemeca.com` (Gamemeca editorial) · `jeubooks@jeumedia.com` (
 [AB-BOARD]: sources.md#ab-board
 [KGMA]: sources.md#kgma
 [NP-VASTIAN]: sources.md#np-vastian
-[LOG]: sources.md#log
 [GMECA-LIB]: sources.md#gmeca-lib
 [WB-KEYWORD]: sources.md#wb-keyword
 [E2-OPENDIR]: sources.md#e2-opendir
@@ -124,3 +151,15 @@ Doors: `mecadesk@gamemeca.com` (Gamemeca editorial) · `jeubooks@jeumedia.com` (
 Korean version (for cafes / mirubackup1 / KGMA):
 
 > **아발론(Abalon)/E2소프트의 액션 RPG 《디스펠》 영문 데모를 찾고 있습니다 (로스트 미디어).** 2001년 9월 25일 E2소프트 홈페이지 자료실에 올라온 **디스펠 영문 데모버젼** — 파일명 `Dispel_Eng_Demo.exe`(추정), 약 **349MB**, 내부 ID **demo00013** 입니다. 당시 다운로드가 **회원 로그인** 뒤에 있어서 인터넷 아카이브에는 저장되지 못했습니다. 옛날 하드디스크·CD‑R·**잡지 부록 CD**(특히 **PC파워진** 2001년호)에 남아 있을 수 있습니다. 일부 손상된 파일이나 분할 압축(RAR) 조각이라도 소중합니다. 또한 **콜로세움 베타 CD**(디스펠 멀티 베타시디)의 온전한 사본, **한국어 패치 1.40**, 미공개 빌드, 전시회 **프레스 키트**, 그리고 당시 **동영상 원본 파일**(트레일러들은 유튜브에 업로드본이 있으나 원본 파일/부록 CD 덤프를 찾습니다 — 특히 PC파워진 1999년 9월호 부록 CD)도 찾습니다. 연락 주시면 감사하겠습니다! 🙏
+[GMECA-ADMIN]: sources.md#gmeca-admin
+[ABSOC-2]: sources.md#absoc-2
+[ZETA-ISBN]: sources.md#zeta-isbn
+[DOBLAJE-ES]: sources.md#doblaje-es
+[IA-SWEEP-2608]: sources.md#ia-sweep-2608
+[PTT-MEGA]: sources.md#ptt-mega
+[IA-CANG-ISO]: sources.md#ia-cang-iso
+[RU-FAN]: sources.md#ru-fan
+[P2P-2608]: sources.md#p2p-2608
+[IA-CNK]: sources.md#ia-cnk
+[RULIWEB-4213]: sources.md#ruliweb-4213
+[DC-CHRONO]: sources.md#dc-chrono
