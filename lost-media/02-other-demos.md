@@ -12,6 +12,8 @@ Besides the primary English demo, several related demos are also missing. They m
 | `demo00015` | **War of Mirror** (English) 거울전쟁 영문데모 | `SETUP_Eng.ex...` | 110 MB | 3,047 | Lost — *not on DemoLand either; in Oct 2001 a Mirror War player asked about English unit names in screenshots [LNK-MW] [DEMOLAND]* |
 | `demo00002` | **Samguk Tongil 체험판** 삼국통일 체험판 | `sam_demo.exe` | 28 MB | 7,247 | Lost |
 
+> **Re-read 2026-11-25:** 2001-09-25 is the day E2Soft filled the download library of its relaunched site, not a release day. The "batch" is a set of files that already existed — the Korean Mirror War demo and the Samguk Tongil demo are demonstrably older — and the English demos had no online home before [E2-RELAUNCH].
+
 This batch is best read as E2Soft's **export/Acclaim-era promo wave** [E2-HIS] — **and as a sales portfolio with a named buyer (2026-09-14):** Spain's Zeta Multimedia licensed exactly these three games — Dispel, Mirror War, Droiyan II — for its TITANIUM line (all published 01-04-2003) [ZETA-ISBN]. The Spanish Droiyan II is now dumped Redump-grade on IA [IA-SWEEP-2608], and a Simplified-Chinese Mirror War conversion by 第三波 sits on the 藏經閣 #247 disc [IA-CANG-ISO]. **ECTS 2001 (checked 2026-10-08):** E2Soft did not exhibit; **Mirror War** was on eSofnet's own booth and a **Droiyan** title on the Korea Game Promotion Centre's, three weeks before the upload [ECTS-2001]. Mirror War's sequel (*Advanced: Silver Woman*, 2001-12) was eSofnet's and reached German shops in 2002 [ESOFNET-WEB] [IA-FTS-2610]; no English Mirror War or Droiyan 2 demo turns up on any OCR'd Western cover disc [IA-FTS-2610].
 
 ## Other demos seen in the download system — [E2-LIST-0202] [E2-DEMO404]
@@ -74,3 +76,4 @@ All are therefore secondary targets of this project.
 [LNK-MW]: ../research/sources.md#lnk-mw
 [GAMEBEST]: ../research/sources.md#gamebest
 [IA-FULLLIST]: ../research/sources.md#ia-fulllist
+[E2-RELAUNCH]: ../research/sources.md#e2-relaunch

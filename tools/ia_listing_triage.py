@@ -18,7 +18,7 @@ sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 UA = {'User-Agent': 'dispel-preservation/ia-listing-triage (lost-media research; 1 req/s)'}
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'output', 'ia_listing'); os.makedirs(D, exist_ok=True)
 CORPUS = os.path.join(D, 'corpus.json'); STATE = os.path.join(D, 'state.json')
-PAT = re.compile(r'DISPEL|DROIYAN|MIRROR ?WAR|MIRRORWAR|E2 ?SOFT|E2_SOFT|ABALON|EXCALIBUG|디스펠|드로이얀|거울전쟁|이투소프트|神鬼|封魔', re.I)
+PAT = re.compile(r'DISPEL|DROIYAN|MIRROR ?WAR|MIRRORWAR|E2 ?SOFT|E2_SOFT|ABALON|AVALON[ _-]?(?:ENT|STUDIO)|EXCALIBUG|디스펠|드로이얀|거울전쟁|이투소프트|E2 ?소프트|아발론|神鬼|封魔|ЧЕРНОКНИЖНИК|ДИСПЕЛ|CHERNOKNI[ZJ]', re.I)
 EXT = re.compile(r'\.(iso|bin|img|mdf|nrg|zip|rar|7z)$', re.I)
 BIGEXT = re.compile(r'\.(exe|zip|rar|7z|cab|bin)$', re.I)
 ROW = re.compile(r'<tr><td>(?:<a href="[^"]*">)?([^<]+)(?:</a>)?<td>.*?<td>([^<]*)<td id="size">(\d*)</tr>')

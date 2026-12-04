@@ -429,9 +429,112 @@ checker.
 - **KGPC site, 2000–2002 in full** [KGPC-2611]: 2,610 pages — Abalon began as **BYBIT Entertainment** (1998-02); E2Soft and Zeus Media shared CEO 서인석 from 1999; no demo or export page.
 - **Chinese-language discs on IA** [ZH-IA-2611]: 105 items, 860 images (all 699 藏經閣 images) read file by file, and every 藏經閣 disc index read for its code → title list (2,062 codes) — only the known Taiwanese repack; no demo.
 
+## 2026-11-14 (dig #38) — Reddit archive, other web archives, Naver, 하나포스, Gamemeca 2003–11 — ❌ no Dispel demo, ✅ a witness to it on a magazine CD [REDDIT-AS-2611]
+
+- **Reddit** [REDDIT-AS-2611]: the Arctic Shift archive answers scripts, so Reddit is readable again — r/DispelRPG in full (31 posts, 2022–2026): no demo, no beta thread. Five larger subreddits (r/lostmedia, r/abandonware, r/tipofmyjoystick, r/retrogaming, r/koreangames) searched for *dispel*: the game turns up only as the answer in r/tipofmyjoystick “what was this game?” threads (23 comments, 2017–2026). The answers never mention a demo, but **the 11 threads behind them, read in full, include one from 2021, solved as Dispel, whose asker had played its demo from a gaming-magazine CD**, in a language they took for Russian or English (magazine and country unnamed) — new lead in [leads](leads.md). About 14 % of the span timed out at first; a second pass in shorter windows left only seven post-search stretches (≈0.3 %) unread.
+- **Other web archives** [WEBARCH-ALT-2611]: only arquivo.pt answers — no E2Soft / Abalon capture, Gamemeca only from 2008 on and without the 자료실; Library of Congress, Stanford and perma.cc refuse scripts; Common Crawl's 2008–09 index timed out. Re-tried the same day, Common Crawl answered: `e2soft.com` only as a 2012 parking page, and Gamemeca’s 2008 자료실 front pages (635 demos, 24,364 user uploads).
+- **Naver** [NAVER-M-2611]: the mobile search answers scripts again — 45 tight queries × 5 tabs (blogs, cafés, 지식iN, web, news), all time and 2000–05: no English demo, no Colosseum or beta holder; but 지식iN shows where players got demos in 2004–07 (하나포스, 심파일) and one player who **downloaded the English Mirror War demo** in 2004.
+- **하나포스 자료실** [HANAFOS-PDS-2611]: followed the 지식iN pointer — the RPG and strategy categories read in full from the Wayback (1,871 titles): E2Soft’s **Korean** Mirror War demo mirrored two days after the batch under E2Soft’s own storage name `demo00014_MirrorWarDemo.exe`; no English batch demo and no Dispel file at all.
+- **Gamemeca 자료실, 2003–2011** [GMECA-LIB2-2611]: the 2003 demo list carries the library from its first entry (2000-06-03) — no Dispel or English batch demo, and no demo at all added in the batch’s week (#323 2001-09-22 → #324 2001-10-08); 고전게임 user uploads (≈10 % seen) — nothing.
+
+## 2026-11-25 (dig #39) — markets (Korean and abroad), delta, search engines other than Google — ❌ no demo, Colosseum or beta on offer
+
+- **Markets** [MARKETS-2611B]: 번개장터, 당근, 중고나라, KOBAY, 옥션, G마켓 and eBay / Mercari — no Dispel, Colosseum or beta disc; ≈3,000 listings and lots read, new bulk lots checked by photo. On offer inside the batch window: the PC파워진 2001-12 cover CD (KOBAY, ends 11-29; its guide lists no Dispel item) and PC플레이어 2002-02 / 2002-03 with their CDs (중고나라).
+- **Delta** [DELTA-2611B]: IA, Wayback, KGMA, Redump, Anakin's blog, Ruliweb, old-games.ru, Reddit — nothing new. GitHub: four new Wayback-based restorations of the E2Soft, T-Time and early Abalon pages — no demo link.
+- **Search engines** [DELTA-2611B]: Bing, DuckDuckGo, Brave, Daum — only known pages, our own repository and homonyms (two modern Steam games named *Dispel*). Yandex, after the owner solved its CAPTCHA — download pages of the full game, a Russian fix pack, a VK post sharing the game, no demo; Lost Media Wiki — no Dispel article; Mojeek (403) not used.
+
+## 2026-11-25 (dig #40) — trade shows 1998–2002, Acclaim and E2Soft at shows — ✅ ECTS 1999 and SICAF '99 found
+
+- **Magazine archive** [SHOWS-9901]: Abalon showed Dispel at **ECTS 1999** in the Game Promotion Center's joint booth (PC파워진 1999-10 p.242) and at **SICAF '99** in Seoul with public play sessions (넷파워 1999-10 p.51); TGS spring 1999 re-confirmed. Nothing for Milia 1999–2002, TGS autumn 1999–2001, E3 / ECTS 2002.
+- **Internet Archive** [SHOWS-IA-2611]: the centre's *Game Infinity* press CD on IA is the **ECTS 2000** one (no Abalon / E2Soft); TGS directories 1999–2000 — nothing; full-text search — E2Soft at ECTS 2000 with its WWII game (*Soft World*, *PC Player*); Acclaim's 1999 and 2000 catalogues — no Dispel.
+- **ECTS 2000 and people** [SHOWS-PEOPLE]: the centre's 2000 booth (12 firms; its director 김동현 interviewed); E2Soft's own booth shared with Dream Enterprise, whose CEO 이상균 (born 1971) is most likely Abalon's former planner of the same name and age; a printed photo of the booth (PC파워진 2000-10 p.249).
+- **New leads** — the centre's **ECTS 1999 press CD**, and **이상균** ([leads](leads.md)); unreachable sources now tracked in [blocked-access](blocked-access.md).
+
+## 2026-11-25 (dig #41) — Russian and Lithuanian magazine discs, the ECTS 2001 discs of a UK collector — ❌ no Dispel
+
+- **Russian and Lithuanian magazine discs on IA, read file by file** [RU-DISCS-2611]: 128 items (168 images, 197,391 paths) of 2001–2004 — Game.EXE, Igromania, Mega Game, Хакер, Страна Игр, Навигатор Игрового Мира, Мир ПК, PC Игры, *Žaidimų Šalis*, *PC Klubas*, *Kompiuterija* — that the 2026-10-23 sweep did not cover: no Dispel file, no batch demo, no file of the demo's size; homonyms only (*ExcaliBug*, *NetAbalone*, *Worms Forts*). IA's runs are thin in the witness's 2002–2004 window. The two Lithuanian uploaders' other 81 items of 2001–2004 (56 images): no Dispel either.
+- **The Retro LAN club** says it has every Igromania disc (and Страна Игр, Навигатор) to 2009; its public disk has the magazine scans only [RU-DISCS-2611].
+- **The UK collector's Korean discs** (*Wizard Soft 2001*, *HelbreatH 2001*) are from the ECTS 2001 pavilion, not 1999 — no Dispel [SHOWS-IA-2611].
+
+## 2026-11-25 (dig #42) — repository review: the site relaunch re-dates the demo; release date, E3 1999 roster, patch 1.40 — ✅ four corrections
+
+- **The listing date re-read** [E2-RELAUNCH]: E2Soft reopened its site on 2001-09-24 and filled the new library on 09-25 with files it already had (old demos carry the same date); the first site had offered patches only. The English demo predates September 2001; its window is mid-2000 → 2001-09.
+- **Korean release** [KR-RELEASE]: on sale between 2000-04-26 and 05-03 ("recently released" in the press of 05-03).
+- **E3 1999** [SHOWS-E3-1999]: the Korean joint booth's roster, read on the scans before and after the show, does not name Abalon — the "inside the pavilion" inference is withdrawn.
+- **Patch 1.40** [PATCH140]: real address `/patch/dispel/Patch140.exe`, 556 KB, bug fixes and fast walk, listed 2001-03-30; never captured.
+- **Igromania 2001-10 → 2004-12** [RU-DISCS-2611]: contents, disc section and alphabetical game index of all 39 issues read by OCR (468 pages) — no Dispel, Чернокнижник or E2Soft title.
+- **KOTRA reports 2000–2003** [KOTRA-2611]: no Dispel licensee or Greek name.
+- **Consistency fixes**: show lists, the "Lord of Darkness" note, the beta dossier's two stale items, timeline order, legend of the ⭑ pages.
+
+## 2026-11-25 (dig #43) — PC World Komputer cover CDs, TGS directories, Central Europe — ✅ IDG's `dispel.avi` located
+
+- **PC World Komputer CDs 06/2000 → 12/2001 on IA** [PCWK-DISCS-2611]: the May 2001 discs carry IDG's "coming soon" show with **`dispel.avi` (43,984,978 B — the exact size of the lost file)** and 25 slides; 06/2001/A carries a Polish "Service Patch 1", 8WA/2001 patch 1.43; the jubilee set had four discs. No Dispel demo on any disc.
+- **Tokyo Game Show directories** [SHOWS-IA-2611]: spring 2000 — the Korean booth's ten exhibitors, no Abalon or E2Soft; autumn 1999 — no Abalon among the legible names.
+- **Central and Eastern European discs** [RU-DISCS-2611]: 250 items, no Dispel.
+- **E2Soft's first board** (`www.e2soft.com/e2board`, 1,338 archived posts, 1999-12 → 2002-02) [E2-BOARDS]: a 삼국통일 community; Dispel in three passing mentions; no demo, beta, Colosseum or export talk.
+- **DemoLand's first year** [DEMOLAND]: all 1,959 captured game pages of 2000-09-29 → 2001-09 — no Dispel, no E2Soft English demo; other Korean export demos were there.
+- **Gamemeca's news, 2000-12-23 → 2001-09-27** [GMECA-NEWS-2611]: 3,309 items read one by one — Dispel only in the two Colosseum notices and a server-company profile; the portal never announced the English demos or the new library.
+- **IA cover discs of 2000-05 → 2001-08** [IA-COVER-0008]: 2,217 items, 3,158 disc images, 4.9 million paths — no demo of the batch; homonyms only, and one unopened picture on a French *Joystick* disc. UDF-only images, which the tools could not read before, now have a reader.
+- **Running:** the wider IA sweep (bootlegs, demo collections, regional software; about 11,000 items) and the second pass over images without an ISO 9660 volume.
+
+## 2026-11-25 (dig #44) — the dailies' own archives — ✅ fourteen dated facts, ❌ no English demo
+
+- **전자신문, read in full for every name variant** [ETNEWS-ARCH] (site search; 7 + 57 + 43 + 23 + 25 articles): the **earliest press record of Dispel (1998-11-16: "first version" finished)**; the grant's exact tiers (1999-03-31, ₩30 million); **the take-over dated 2000-05-04**; Dispel entered for the May 2000 Game of the Month; E3 1999 arithmetic — 16 + 한빛소프트 = all 17 Korean exhibitors, so **Abalon did not exhibit**; E3 2000 — E2Soft neither in the pavilion nor among the four own booths; ECTS 2000 — the bunker stand, and export talks widening to Poland, Russia, China and Taiwan; E2네트 founded as a company 2000-12; a second "Colosseum", an online game, begun by February 2001; Mirage of Poland buying Droiyan in 1998. **No article links E2Soft or Dispel with Acclaim.**
+- **매일경제, 한국경제, 조선일보, 동아일보, 경향신문** [DAILIES-2611]: E2Soft's investor writes that the **Acclaim contract was signed at E3 2000** (매일경제 2000-08-29); Dispel **ninth in the weekly sales chart**, 4th week of May 2000; the investor's ₩500 million; a Japanese joint venture by August 2000; a company 이투아이 registered in October 2000 under the name of Abalon's founder.
+- **Nothing in any daily about an English version, an export demo or a release abroad** beyond the Polish and Greek licences already known [ETNEWS-2001].
+- **The disclosure register (DART)** [DART-ZEUS]: Zeus Media's audit reports for 2004 and 2005 date the absorption of E2Soft to **2003-12-08** and book E2Soft's equipment and "game development software" as assets taken over. E2Soft itself never filed.
+
+## 2026-11-25 (dig #45) — IDG's promo show secured — ✅ `dispel.avi` recovered
+
+- **Downloaded with the owner's consent** [PCWK-DISCS-2611]: the 28 files of IDG's "coming soon" show from *PC World Komputer* 5A/2001 (55 MB), hashed; the 5B/2001 pressing hashed for comparison — 27 of 28 files identical. `dispel.avi` (43,984,978 B) is IDG's own 2-minute Polish teaser. The slides hold the **first picture of the Korean big box**, photographs of the Korean discs, a **"DISPEL PLAYGUIDE" map of DMAN** in English lettering, the announced date of the jubilee issue (23 April 2001), and screens of a build with English interface art. The launcher expects a second video, `prolog.avi`, which is on neither disc.
+- **The *Joystick* picture** [IA-COVER-0008]: `DISPEL_1.JPG` is an abstract wallpaper by a digital artist — a namesake.
+- **New tools:** [`ia_extract_folder.py`](../tools/ia_extract_folder.py) (one folder out of a disc image on IA, with hashes) and [`udf_name_scan.py`](../tools/udf_name_scan.py) (UDF-only images).
+- The Polish patches on the cover discs were not fetched — the owner knows them.
+- **Second pass over images without an ISO 9660 volume** [IA-COVER-0008]: 509 images probed, eleven UDF-only ones read (4,995 names) — nothing; the rest are Macintosh, audio or console images.
+- **"Could the demo be older than we assume?" (owner)** — re-examined: English voices are already in the Korean retail build of April 2000 [GMECA-REV], and Abalon's site had an English section from October 1999 that offered only the ad video [AB-CDX]; the English *text*, though, sits on data of late June 2000 [STOREDB-EN]. A new sweep reads IA's cover and demo discs of 1998-11 → 2000-04 (3,413 items).
+
+## 2026-11-25 (dig #46) — what else could be read — ❌ nothing new on the demo
+
+- **Abalon's 1999 site** [AB-CDX]: an English section from October 1999; the only download, in both languages, was the ad video.
+- **Browser-only archives**: Naver News Library stays closed to the browser extension; **BIGKinds** froze the browser and refuses scripts — both remain manual tasks ([blocked-access](blocked-access.md)). 동아일보's site search now answers scripts.
+- **Japan**: 4Gamer's news indexes of 2000-12 → 2002-06 and a search of the Impress / ITmedia / ASCII sites — no E2Soft, no Dispel, no partner for the joint venture.
+- **Taiwan / China**: nothing beyond what T-Time's own site already gave [TTIME-WEB]; E2Soft's Chinese partner of 2001 ("제이제이소프트") is not identified. Archive.org items with the game's names in their titles are the three we know (the Polish and Spanish discs).
+- **Gamemeca's news after the library was filled** [GMECA-NEWS-2611]: 2,592 items of 2001-09-27 → 2002-05-14 read — Dispel never named, no word on the English demos; E2Soft's news of those months is 태조 왕건, 엑스칼리버그, boxed 뮤 / 미르의 전설 2 and the end of 월드워 2. One catalogue error corrected on the way: 「태조 왕건: 제국의 아침」 is the game of 2001-11-23 itself, not a 2002 follow-up.
+- **Queued**: Chinese-language disc items on IA; the pre-release discs of late 1998 → April 2000; the wide sweep.
+- **동아일보 on its own festival, read in the browser** [DIFECA-2000] [DIFECA-2001]: DIFECA 2000 was co-organised by 제우미디어; its game hall showed the 33 entries of a new game contest, stands handed out game CDs, Dispel won no prize (거울전쟁 took the scenario prize). **DIFECA 2001** — an export-themed show run by 제우미디어 in July 2001: 25 exhibited titles, no Dispel.
+- **KAMEX 2000 and 2001** [KAMEX-0001]: the two big home expos of December 2000 and 2001, read in the co-host paper — E2Soft and Abalon are not on the printed booth list of 2000 and show no title in 2001.
+- **한국경제 finished in the browser** [DAILIES-2611]: all eleven E2Soft items of 1998–2003 and the one "E2소프트" item read — a licence for 무지개요정 통통 (2001-03-12), nothing on Dispel; the title itself has no hit in that paper.
+- **The rest of the archived pcworld.pl** [PCW-FTP] (owner's lane — read and listed only): the issue archive is tables of contents without a games section after January 2000 and without cover-disc lists; „Patche i dodatki" is drivers and updates; neither names Dispel. The order form for special issues gives the jubilee issue its own title — **„PC World Komputer 15 Lat"**, 25.00 zł.
+- **pcworld.pl's 2001 download catalogue, archived** [PCW-FTP]: IDG's six Dispel files with names, sizes and dates — `prolog.avi` is the 3:07 film "zwiastun filmowy"; the patches came on 2001-05-09, 06-18 and 08-21, and **1.44 is IDG's own**; no playable demo was ever listed.
+- **Which build the IDG slides show** [GAMEDATA]: the Korean one — its executable carries the English class names seen on the slides.
+- **Drafts** for four doors written into the private drafts file (nothing sent).
+
+## 2026-11-25 (dig #47) — our own files once more, and Gamemeca's members' library — ❌ nothing hidden on the discs
+
+- **Below the file system** [HIDDEN-2611]: six of our disc images walked sector by sector — no unreferenced data, no file slack, nothing beyond the volumes but run-out and CD audio; fifteen original executables hold no demo, trial or beta wording. New tool `disc_hidden_data.py`.
+- **Korean release** [KR-RELEASE]: the window tightens to 2000-04-27 → 05-03 — CD1 was mastered at 02:26 on the 27th.
+- **Gamemeca's paid members' site, never read before** [GMECA-PRE-2611]: `prewww.gamemeca.com` (16,073 captures) — the staff's 파워업 자료실, the gold-only list, category lists and the request board. No Dispel demo, no English batch demo; the lists are unbroken through the batch's weeks and do carry E2Soft's map editor of 2001-09-29. Found on the way: the first listing of the lost **World War 2 single-player demo** (`ww2.zip`, 114 MB, 2002-02-04). One earlier inference corrected (the "empty week" of the public list).
+- **More unread Gamemeca hosts** found by probing names: `powerup.gamemeca.com` (24,193 captures — the same members' library carried on to 2003, nothing new [GMECA-PRE-2611]), `bbs.gamemeca.com` (18,661), `ftp2.`, `media.` (not yet read).
+- **The missed `cd-roms` tier finished** [IA-CDROMS-2611]: 6,012 items dated 2000-05 → 2003-12, 5,787 with images, 8.6 million paths — homonyms only. Every Internet Archive sweep opened in dig #46–47 is now closed.
+- **Chinese-language discs finished** [IA-CHINESE-2611]: 2,145 items with images, 6.9 million paths — no trial of 神鬼戰將; T-Time's own discs and 軟體世界's archived cover discs carry nothing of Dispel.
+- **Gamemeca's later hosts** [GMECA-LIB2-2611] [GMECA-BBS-2611]: `download.gamemeca.com` (old-games uploads: 4,078 more rows and 794 entries) and `community.gamemeca.com` (27 single-game forums of 2003–2005, 7,599 threads) — nothing of Dispel or E2Soft. `ftp2.` and `media.` hold nothing of use.
+- **A by-catch of the Chinese-language sweep** [IA-FLYINGSB]: a Taiwanese disc of 「날아라 슈퍼보드」 (February 2000) carries E2Soft's logo video — byte for byte Dispel's `E2Logo.avi`, made 1998-09-17, eight days before the firm existed — and solves the patch codename `kct`.
+- **The wide sweep finished** [IA-WIDE-2611]: 10,950 items listed, 6,764 with disc images read (17.5 million paths) — nothing; a Droiyan 2 patch on a Russobit-M disc is the only relative. One corpus query had failed, so the dated `cd-roms` items of 2000-05 → 2003-12 were then read as their own sweep — nothing [IA-CDROMS-2611].
+- **Pre-release cover discs, 1998-11 → 2000-04** [IA-COVER-9804]: the sweep started for the owner's question is finished — 3,229 items, 4,682 disc images, eight million paths; nothing of Dispel, Abalon or E2Soft.
+- **Gamemeca's own boards** [GMECA-BBS-2611]: the role-playing board held 22,815 posts by April 2001, but only fragments are archived — 15,308 thread titles and 180 posts read; Dispel twice, in April 2001 ("how many CDs?" — two), nothing on Colosseum, an English version or a demo.
+
+## 2026-12-01 (dig #48) — the remaining shows, and demos before 2001 — ❌ nothing new; one source lost
+
+- **Shows** [SHOWS-2012]: 전자신문 on TGS autumn 2000 → autumn 2001, SICAF 2000, Milia 2001, the 2000 Korea Game Awards and SOFTEXPO 2000 — Abalon, E2Soft and Dispel never named; Russobit-M's own show pages (E3 2001 → Leipzig 2002) — Чернокнижник never shown.
+- **Demos before 2001**: no 1999–2000 article in 전자신문 reports a Dispel demo or trial. The Korean magazine archive (KGMA), our best source for 1999–2000 cover discs, has been redesigned with a new **「부록 CD」** section — but a request of ours hit a crawler trap and **the site blocked the owner's IP**; only the owner can have it lifted ([blocked-access](blocked-access.md)) [KGMA].
+- **Taiwan** [TTIME-WEB]: T-Time's own pages name no show or trial for the game, but date the Taiwanese release — **2001-09-13**.
+- The owner holds the Spanish disc images himself and has checked them — nothing there.
+- **Korean-language items on the Internet Archive** [IA-KOREAN-2612]: 2,406 items not read before, 1,547 with disc images, 7.9 million paths — nothing new; the items naming Dispel are the known Spanish and Polish ones.
+- **Markets, 2026-12-01** [MARKETS-2612]: KOBAY, 당근, eBay, Meshok — no Dispel beyond the known retail copies, no Colosseum CD, no staff or press discs; 중고나라 and 번개장터 no longer answer scripts.
+
 ## Not yet reachable (needs a human with a browser/account)
 
-- **r/DispelRPG** + the Dispel **Discord** (`discord.gg/XCNrwvdV6R`) — blocked to automated tools; **highest‑probability holders**.
+- **r/DispelRPG** — readable since 2026-11-14 through the Arctic Shift archive, nothing on the demo [REDDIT-AS-2611]; only *posting* an ask stays human. The Dispel **Discord** (`discord.gg/XCNrwvdV6R`) — blocked to automated tools; **highest‑probability holders**.
 - **DCInside / Naver cafe** interactive search; **chomikuj / old‑games.ru** logged‑in search for `Dispel_Eng_Demo`.
 - Korean **packaged‑game** magazine cover‑CD dumps (PC파워진, PC챔프, **게임피아/GamePia**, **PCGM**, V챔프), ~mid/late 2001 — corpus & plan in [`coverdisc-corpus.md`](coverdisc-corpus.md). (넷파워/Net Power ruled out — online‑games only.)
 
@@ -577,3 +680,39 @@ checker.
 [FTP-IA-2611]: sources.md#ftp-ia-2611
 [KGPC-2611]: sources.md#kgpc-2611
 [ZH-IA-2611]: sources.md#zh-ia-2611
+[REDDIT-AS-2611]: sources.md#reddit-as-2611
+[WEBARCH-ALT-2611]: sources.md#webarch-alt-2611
+[NAVER-M-2611]: sources.md#naver-m-2611
+[HANAFOS-PDS-2611]: sources.md#hanafos-pds-2611
+[GMECA-LIB2-2611]: sources.md#gmeca-lib2-2611
+[MARKETS-2611B]: sources.md#markets-2611b
+[DELTA-2611B]: sources.md#delta-2611b
+[SHOWS-9901]: sources.md#shows-9901
+[SHOWS-IA-2611]: sources.md#shows-ia-2611
+[SHOWS-PEOPLE]: sources.md#shows-people
+[RU-DISCS-2611]: sources.md#ru-discs-2611
+[E2-RELAUNCH]: sources.md#e2-relaunch
+[KR-RELEASE]: sources.md#kr-release
+[SHOWS-E3-1999]: sources.md#shows-e3-1999
+[KOTRA-2611]: sources.md#kotra-2611
+[PCWK-DISCS-2611]: sources.md#pcwk-discs-2611
+[ETNEWS-ARCH]: sources.md#etnews-arch
+[DAILIES-2611]: sources.md#dailies-2611
+[DART-ZEUS]: sources.md#dart-zeus
+[GMECA-NEWS-2611]: sources.md#gmeca-news-2611
+[IA-COVER-0008]: sources.md#ia-cover-0008
+[GMECA-REV]: sources.md#gmeca-rev
+[AB-CDX]: sources.md#ab-cdx
+[DIFECA-2001]: sources.md#difeca-2001
+[KAMEX-0001]: sources.md#kamex-0001
+[HIDDEN-2611]: sources.md#hidden-2611
+[GMECA-PRE-2611]: sources.md#gmeca-pre-2611
+[GMECA-BBS-2611]: sources.md#gmeca-bbs-2611
+[IA-COVER-9804]: sources.md#ia-cover-9804
+[IA-WIDE-2611]: sources.md#ia-wide-2611
+[IA-FLYINGSB]: sources.md#ia-flyingsb
+[IA-CHINESE-2611]: sources.md#ia-chinese-2611
+[IA-CDROMS-2611]: sources.md#ia-cdroms-2611
+[SHOWS-2012]: sources.md#shows-2012
+[MARKETS-2612]: sources.md#markets-2612
+[IA-KOREAN-2612]: sources.md#ia-korean-2612

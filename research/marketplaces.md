@@ -15,7 +15,7 @@ Where a **Dispel big box, press kit, or preview/demo disc** could surface. Most 
 | **Bunjang API** (earlier) | 0 game items |
 | **Colosseum beta CD** | **no second copy ever documented or sold anywhere** — the only known specimen is Anakin's [ANAKIN-BLOG]; the r/DispelRPG community actively hunts it [RDR-COLO] |
 
-**Big-box ID checklist** (from [NAMU]): KR package bonus = **2 character art sheets + world map**; 2 game CDs (+ later mail-out Colosseum CD). Best venues to keep watching: KOBAY saved search, Ruliweb 장터, oldpcgames.tistory (collector shop), Bunjang alerts — and **ask Anakin** — his 2008 post photographs an open case holding his Dispel discs alongside the Colosseum beta [ANAKIN-BLOG]; whether he also has the **big-box packaging** (art sheets + world map) is an open question to put to him, not something the post establishes.
+**Big-box ID checklist** (from [NAMU]): KR package bonus = **2 character art sheets + world map**; 2 game CDs (+ later mail-out Colosseum CD). **What the box looks like (2026-11-25):** a product shot survives in IDG's slide show — black box with the hooded figure, a "2CD" badge top left, the E2 mark bottom left, a yellow **"DELUXE PACK"** sticker with Korean text, black-and-yellow hazard stripes down the right side; the discs are printed with the logo, "CD 1" / "CD 2" and the rim text *"Electronic Entertainment Soft • E2 • PC GAME • CD-ROM"*; the bonus **world map is the "DISPEL PLAYGUIDE" map of DMAN**, lettered in English — the owner confirms it, and one slide reproduces it [OWNER] ([pictures](../assets/idg-pl-show/README.md)) [PCWK-DISCS-2611]. Best venues to keep watching: KOBAY saved search, Ruliweb 장터, oldpcgames.tistory (collector shop), Bunjang alerts — and **ask Anakin** — his 2008 post photographs an open case holding his Dispel discs alongside the Colosseum beta [ANAKIN-BLOG]; whether he also has the **big-box packaging** (art sheets + world map) is an open question to put to him, not something the post establishes.
 
 [ANAKIN-BLOG]: sources.md#anakin-blog
 [RDR-COLO]: sources.md#rdr-colo
@@ -47,6 +47,16 @@ Goal: a Dispel or Colosseum disc hiding in an unlabelled "box of old CDs". Such 
 
 **For the next sweep:** a 당근 listing page carries its own `"images":[…]` array (the other images on the page belong to recommendations); 중고나라 keeps older photos under `cafe-article-data/live/` (≈768×1024 at most); KOBAY needs every field of its search form.
 
+## Re-check 2026-12-01 — and a staff member's box of discs? [MARKETS-2612]
+
+| Venue | What was read | Result |
+|---|---|---|
+| **KOBAY** | 32 queries, 1,196 lots (790 new); photos of 9 lots | ❌ no Dispel / Colosseum / E2Soft; a seller clearing Korean magazine cover CDs of 1998–2002 — watch for PC파워진 / 넷파워 discs |
+| **당근** | 53 queries incl. 비매품, 골드 마스터, 개발 자료, 베타, 홍보용, 정품 등록 / 우편 발송 CD; 852 listings; photos of 6 lots | ❌ none; a PC파워진 Droiyan cover disc in one lot |
+| **eBay** (worldwide) | 15 queries in the browser | ❌ Spanish *Titanium* only (8) |
+| **Meshok** | Чернокнижник, Dispel | ❌ the known Russian jewel case ×3 |
+| 중고나라 · 번개장터 · Avito · Yahoo TW | — | not reachable today (403 / API gone / needs your click in the browser) |
+
 ## Re-check 2026-11-06 [MARKETS-2611]
 
 | Venue | New listings since 10-23 | Result |
@@ -75,7 +85,7 @@ Also seen: 하우PC 2001-08 and PC사랑 2002-03 cover CDs — the general-PC-ma
 | Site | Result |
 |---|---|
 | **번개장터 Bunjang** (JSON API) | Searched 디스펠 / 디스펠 콜로세움 / 아발론 / E2소프트 / 신귀전장 → **no Dispel‑game items** (only unrelated products; Colosseum + 신귀전장 = 0). Listings rotate — re‑check periodically. |
-| **Ruten 露天 (TW)** | **18 API results for `神鬼戰將`** (IDs only) [RUTEN](sources.md#ruten). Later browser checks saw live listings of the boxed release — bare 2-disc copies and 首發大盒版 big-box sets; **asking prices noted at the time were ~NT$1,899 and ~NT$18k respectively** *(browser-session observation, not re-verifiable from the API entry; prices fluctuate — re-check before quoting)* [LOG](search-log.md). |
+| **Ruten 露天 (TW)** | **18 API results for `神鬼戰將`** (IDs only) [RUTEN]. Later browser checks saw live listings of the boxed release — bare 2-disc copies and 首發大盒版 big-box sets; **asking prices noted at the time were ~NT$1,899 and ~NT$18k respectively** *(browser-session observation, not re-verifiable from the API entry; prices fluctuate — re-check before quoting)* [LOG](search-log.md). |
 | Shopee TW · eBay · Yahoo Auctions JP | **Bot‑blocked** (DNS/403/timeout to automated fetch) — must be checked in a browser. |
 
 ## 🇰🇷 Korea — used‑market / auction
@@ -119,7 +129,7 @@ Also seen: 하우PC 2001-08 and PC사랑 2002-03 cover CDs — the general-PC-ma
 |---|---|
 | **eBay** | `https://www.ebay.com/sch/i.html?_nkw=Dispel+Abalon+E2Soft` · also `Chernoknizhnik` · `神鬼戰將` |
 | **Delcampe** (collectibles) | search "Dispel Abalon" from `https://www.delcampe.net` *(deep search-links 404 — their URL format changes; checked 2026-08-02)* |
-| **Allegro** (PL) | `https://allegro.pl/listing?string=dispel%20pc` — **live check 2026-08-02: 4 offers of the PL edition, from ~99 zł** — candidates for a complete jubilee set with the trailer discs |
+| **Allegro** (PL) | `https://allegro.pl/listing?string=dispel%20pc` — **live check 2026-08-02: 4 offers of the PL edition, from ~99 zł** — candidates for a complete jubilee set with the trailer discs; the issue's own title is a second search phrase: **„PC World Komputer 15 lat"** [PCW-FTP] |
 
 ## Tips
 
@@ -133,3 +143,8 @@ Also seen: 하우PC 2001-08 and PC사랑 2002-03 cover CDs — the general-PC-ma
 [MARKETS-2623]: sources.md#markets-2623
 [MARKETS-2611]: sources.md#markets-2611
 [NLK-HOWPC]: sources.md#nlk-howpc
+[RUTEN]: sources.md#ruten
+[PCWK-DISCS-2611]: sources.md#pcwk-discs-2611
+[OWNER]: sources.md#owner
+[PCW-FTP]: sources.md#pcw-ftp
+[MARKETS-2612]: sources.md#markets-2612

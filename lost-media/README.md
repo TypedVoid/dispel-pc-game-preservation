@@ -6,11 +6,11 @@ Everything currently missing, most-wanted first. This is the project's live chec
 
 | # | Artifact | Status | Dossier |
 |---|---|---|---|
-| 1 | **Dispel English demo** — `Dispel_Eng_Demo.exe`, 349 MB, 2001-09-25, `demo00013` [E2-LIST-0202] | ❌ Lost | [01-english-demo.md](01-english-demo.md) |
+| 1 | **Dispel English demo** — `Dispel_Eng_Demo.exe`, 349 MB, online from 2001-09-25, `demo00013` [E2-LIST-0202] | ❌ Lost | [01-english-demo.md](01-english-demo.md) |
 | 2 | **Pre-release builds — both betas**: the base game's **closed SP beta** (recruited 1999-12-27, ran Jan–Feb 2000 — no copy known) and the **Colosseum beta CD v1.0** (Anakin's CD-R **no longer reads, recovery declined** — we hunt a **second copy**) [ANAKIN] [KGMA] | ⚠️ No readable copy of either | [03-beta.md](03-beta.md) |
 | 3 | Co-traveller demos (Droiyan 2, War of Mirror, `demo00014/00020/00021`) [E2-LIST-0202] | ❌ Lost | [02-other-demos.md](02-other-demos.md) |
-| 4 | **Trade-show materials & press kits** — TGS/E3/DIFECA confirmed for Dispel; ECTS 2000 = E2Soft booth [AB-NEWS-2000] [E2-HIS]; trailers incl. the **PC파워진 1999-09 cover-CD gameplay video** [KGMA] | ❓ Wanted | [04-trailers-press.md](04-trailers-press.md) |
-| 5 | **Korean patch 1.40** — sole Wayback capture is a 404 (2001-04-17); short-lived release superseded by 1.41 | ❌ Lost | [patch matrix](../found-media/full-game-releases.md) · [PATCH140](../research/sources.md#patch140) |
+| 4 | **Trade-show materials & press kits** — TGS spring 1999, SICAF '99, ECTS 1999 and DIFECA 2000 confirmed for Dispel; E3 1999 / 2000 by the developers' account; ECTS 2000 = E2Soft booth [AB-NEWS-2000] [E2-HIS] [SHOWS-9901]; trailers incl. the **PC파워진 1999-09 cover-CD gameplay video** [KGMA] | ❓ Wanted | [04-trailers-press.md](04-trailers-press.md) |
+| 5 | **Korean patch 1.40** — `Patch140.exe`, 556 KB, listed on 2001-03-30 (bug fixes and fast walk); never captured; replaced by 1.41 within weeks | ❌ Lost | [patch matrix](../found-media/full-game-releases.md) · [PATCH140](../research/sources.md#patch140) |
 | 6 | Any **Greece/China** release (contracts confirmed [E2-HIS], releases unlocated; GR very likely never shipped) | ❓ Unknown | [../docs/versions.md](../docs/versions.md) |
 
 ## Legend
@@ -36,3 +36,4 @@ If yes to any → [open an issue](../../issues). See [CONTRIBUTING](../CONTRIBUT
 [AB-NEWS-2000]: ../research/sources.md#ab-news-2000
 [KGMA]: ../research/sources.md#kgma
 [ANAKIN]: ../research/sources.md#anakin
+[SHOWS-9901]: ../research/sources.md#shows-9901

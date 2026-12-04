@@ -10,9 +10,9 @@ Thank you for helping preserve *Dispel* (디스펠). This project welcomes **fil
 
 1. The **English demo** (above) — full or partial.
 2. Any **beta / preview / press build** of Dispel (a working copy — we know a *damaged* one exists).
-3. The **Korean demo** and the sibling‑game demos uploaded the same day (War of Mirror, Droiyan 2 — see [`lost-media/02-other-demos.md`](lost-media/02-other-demos.md)).
+3. The **sibling‑game demos** that stood beside it in E2Soft's download library (War of Mirror in English and Korean, Droiyan 2 in English — see [`lost-media/02-other-demos.md`](lost-media/02-other-demos.md)).
 4. **Magazine cover discs** (CD/DVD) that bundled Dispel or its demo — Korean, and any European/Russian/Chinese PC magazines.
-5. **Trailers / videos**, especially anything shown at **Tokyo Game Show spring 1999**, **E3 1999/2000** or **ECTS 2000**.
+5. **Trailers / videos**, especially anything shown at **Tokyo Game Show spring 1999**, **E3 1999/2000**, **SICAF '99**, **ECTS 1999/2000** or **DIFECA 2000**.
 6. **Retail discs / ISOs** of any language version — Korean 디스펠, Russian *Чернокнижник*, Chinese/Taiwanese *神鬼戰將*.
 7. **Documents & memories** — box scans, manuals, press kits, and first‑hand accounts from anyone who worked at **Abalon** or **E2Soft**.
 

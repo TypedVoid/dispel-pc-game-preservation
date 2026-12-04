@@ -7,14 +7,14 @@
 | | |
 |---|---|
 | File | **`Dispel_Eng_Demo.exe`** (`Dispel_Eng_D...` on the listing) |
-| Size / date | **349 MB**, uploaded **2001-09-25** |
+| Size / date | **349 MB**; entered in E2Soft's relaunched download library on **2001-09-25** — the demo itself is older, made between mid-2000 and that day [E2-RELAUNCH] |
 | Origin | E2Soft's download system, id **`demo00013`** [E2-LIST-0202] |
-| Downloads | 174 by 2001-12 → **1,093 by 2003-10** (7 archived snapshots [E2-LIST-CURVE]) — over a thousand people had it |
+| Downloads | 174 by 2001-12 → **1,093 by 2003-10** (7 archived snapshots [E2-LIST-CURVE]) — over a thousand downloads |
 | Why it matters | Dispel was signed to **Acclaim** for a Western release that never shipped [E2-HIS] — this demo is likely the **only English build ever made** [OG-RU] — though English game **text** did exist: the Taiwanese and Spanish localisers translated over it, and we recovered 105 lines [STOREDB-EN] |
 | Why it's not on the Internet Archive | download sat behind a member login; the crawler saw only a login alert [E2-GATE] and 404s [E2-DEMO404] — full proof: [`research/wayback-e2soft.md`](research/wayback-e2soft.md) |
 | Status | ❌ **LOST** — zero trace on the indexable web after exhaustive sweeps ([`research/dead-ends.md`](research/dead-ends.md)) |
 
-**Also missing:** the sibling demos from the same 2001-09-25 batch (Droiyan 2 EN · War of Mirror EN/KR · Samguk Tongil) · IDG's promo video `dispel.avi` · Korean patches **1.22 / 1.23 / 1.40** · the official ad video **`dispel_ad4.zip`** · press kits from **TGS/E3/ECTS 2000** · the Korean **big box**. Full list: [`lost-media/`](lost-media/README.md).
+**Also missing:** the sibling demos from the same 2001-09-25 batch (Droiyan 2 EN · War of Mirror EN/KR · Samguk Tongil) · IDG's second promo video `prolog.avi` *(its companion `dispel.avi` was recovered 2026-11-25 [PCWK-DISCS-2611])* · Korean patches **1.22 / 1.23 / 1.40** · the official ad video **`dispel_ad4.zip`** · press kits from **TGS / E3 / ECTS 1999–2000** · the Korean **big box**. Full list: [`lost-media/`](lost-media/README.md).
 
 ## 📣 Do you have any of this?
 
@@ -43,13 +43,14 @@ You may have it **on an old HDD, CD-R, or magazine cover disc** without realisin
 | Official site, art, patches 1.31–1.42 | ♻️ recoverable from Wayback |
 | **English demo `demo00013`** | ❌ **LOST — primary target** |
 | **Colosseum beta CD v1.0** (multiplayer-expansion beta — the known copy is an aged CD-R, no longer readable; **we now hunt a second copy** — test discs went to multiple owners) | ⚠️ |
-| KR patch **1.40** · `dispel.avi` · press kits · KR big box | ❌ lost / wanted |
+| KR patch **1.40** · press kits · KR big box | ❌ lost / wanted |
+| IDG's promo video `dispel.avi` (43,984,978 B) and slide show | ✅ recovered 2026-11-25 from archived PC World Komputer cover CDs (May 2001) — hashed, with the first picture of the Korean big box among the slides [PCWK-DISCS-2611] |
 
 Details: [`found-media/`](found-media/README.md) · dashboard: [`research/README.md`](research/README.md).
 
 ## What is *Dispel*?
 
-An isometric Diablo-like ARPG (continent **DMAN**, a player-named hero — "**Adon**" only in pre-release materials — vs Pope **Piachi**; ~120-spell **morality system**) [E2-SITE]. Korea 2000 [GMECA-REV]; shown at **TGS, E3 1999/2000 and DIFECA 2000**, with an E2Soft company booth at **ECTS 2000** [AB-NEWS-2000] [E2-HIS] [DIFECA-2000]; exported to **PL/RU/ES/TW** (contracts also GR/CN) [E2-HIS]; multiplayer expansion **Colosseum** mailed free to registered owners (2001) [NAMU]. Full story: [`docs/`](docs/game.md).
+An isometric Diablo-like ARPG (continent **DMAN**, a player-named hero — "**Adon**" only in pre-release materials — vs Pope **Piachi**; ~120-spell **morality system**) [E2-SITE]. Korea, on sale between 26 April and 3 May 2000 [KR-RELEASE] [GMECA-REV]; shown at **TGS, SICAF and ECTS in 1999 and at DIFECA 2000**, at **E3 1999 and 2000** by the developers' own account, with an E2Soft company booth at **ECTS 2000** [AB-NEWS-2000] [E2-HIS] [DIFECA-2000] [SHOWS-9901]; exported to **PL/RU/ES/TW** (contracts also GR/CN) [E2-HIS]; multiplayer expansion **Colosseum** mailed free to registered owners (2001) [NAMU]. Full story: [`docs/`](docs/game.md).
 
 ## Provenance policy
 
@@ -88,3 +89,7 @@ Thanks to **Anakin** (the mail-out Colosseum CD + its beta CD) and every contrib
 [OWNER]: research/sources.md#owner
 [E2-PATCHES]: research/sources.md#e2-patches
 [STOREDB-EN]: research/sources.md#storedb-en
+[E2-RELAUNCH]: research/sources.md#e2-relaunch
+[KR-RELEASE]: research/sources.md#kr-release
+[SHOWS-9901]: research/sources.md#shows-9901
+[PCWK-DISCS-2611]: research/sources.md#pcwk-discs-2611

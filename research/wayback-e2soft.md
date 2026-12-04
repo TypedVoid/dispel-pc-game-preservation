@@ -15,7 +15,7 @@ Fetching the **raw** page (`id_`) and stripping tags reveals the demo rows. The 
 디스펠 영문 데모버젼   Dispel_Eng_D...   349MB   2001/09/25
 ```
 
-Uploaded together on **2001‑09‑25**: War of Mirror EN (110 MB), the Korean War of Mirror demo (203 MB), **Dispel (349 MB)**, Droiyan 2 EN (394 MB), and the Samguk Tongil demo (28 MB) — all identified via the parsed 2003‑10 capture ([E2-LIST-0310](sources.md#e2-list-0310)).
+Entered together on **2001‑09‑25** — the day E2Soft filled the library of its relaunched site, not a release day ([E2-RELAUNCH](sources.md#e2-relaunch)): War of Mirror EN (110 MB), the Korean War of Mirror demo (203 MB), **Dispel (349 MB)**, Droiyan 2 EN (394 MB), and the Samguk Tongil demo (28 MB) — all identified via the parsed 2003‑10 capture ([E2-LIST-0310](sources.md#e2-list-0310)).
 
 ## 2. Mapping the demo to internal ID `demo00013`
 

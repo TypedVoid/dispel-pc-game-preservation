@@ -13,11 +13,11 @@
 | Developer | **Abalon Entertainment** → **Abalon Studio** (아발론) | C [MOBY] [PRESS-DAILY] |
 | Publisher / distributor (KR) | **E2Soft** (이투소프트), `www.e2soft.com`; Abalon's own site `www.abalonet.com` | C [E2-CDX] [AB-CDX] |
 | **Western publisher (signed)** | **Acclaim** — export contract; a Western release **never shipped**, only the English demo | C [E2-HIS] |
-| Korean release | **2000** (~Q2; review 24 Jun 2000) | C [GMECA-REV] |
-| In development since | at least early **1999** (PC Champ preview, Feb 1999) | C [NAMU] |
-| Trade shows | **TGS (March)** · **E3 (May, LA — twice)** · **DIFECA 2000 (Seoul)**; **ECTS 2000** = E2Soft company booth (Dispel's presence unconfirmed) | C [AB-NEWS-2000] [E2-HIS] [DIFECA-2000] — details in [`exhibitions.md`](exhibitions.md) |
+| Korean release | **2000** — on sale between 26 April and 3 May; review 24 Jun 2000 | C [KR-RELEASE] [GMECA-REV] |
+| In development since | **1998** — the studio announced on 1998-11-16 that a first version was finished; magazine preview Feb 1999 | C [ETNEWS-ARCH] [NAMU] |
+| Trade shows | **TGS spring 1999** · **SICAF '99** · **ECTS 1999** · **DIFECA 2000 (Seoul)**; **E3 1999 and 2000** by the developers' own account (in neither year as an exhibitor [ETNEWS-ARCH]); **ECTS 2000** = E2Soft company booth (Dispel's presence unconfirmed) | C [AB-NEWS-2000] [E2-HIS] [DIFECA-2000] [SHOWS-9901] — details in [`exhibitions.md`](exhibitions.md) |
 | Multiplayer expansion | **Dispel Colosseum** (디스펠 콜로세움), free patch + mail-out CDs ~2001; era news lists **a multiplayer-only dungeon** among its additions ⭑ [KGMA] | C [NAMU] [ANAKIN] |
-| Recognition | **대상 (grand prize)**, Ministry of Culture & Tourism game pre-production support program (게임사전지원제) [AB-NEWS-2000] [KGMA]; separately, a **정통부 (MIC)** pre-production-support selected title [E2-HIS] | C |
+| Recognition | **대상 (grand prize)**, Ministry of Culture & Tourism game pre-production support program (게임사전지원제) [AB-NEWS-2000] [KGMA]; separately, a **정통부 (MIC)** pre-production-support selected title [E2-HIS]. The grant in figures: one of three top-tier works at ₩30 million each (1999-03-31) [ETNEWS-ARCH]. Entered for the May 2000 Game of the Month (not chosen) [ETNEWS-ARCH]; **9th** in the weekly sales chart, 4th week of May 2000 [DAILIES-2611], but outside the top twenty of the year 2000 [GMECA-NEWS-2611] | C |
 | System requirements | Win 95/98, Pentium MMX 233+, 64 MB RAM+, SVGA, 4× CD-ROM, **DirectX 7.0** per the KR site [E2-SITE] *(the English mini-site, Mar 2001, lists DirectX 6.0 [E2-ENG-KR] — discrepancy noted)* | C |
 | English subtitle **"Lord of Darkness"** | **primary source found 2026-08-05**: printed under the logo in PC게임매거진 1999-05 p.152 [KGMA] ([press timeline](../research/press-timeline.md)) — an **era pre-release subtitle**, absent from the shipped game/packaging. *OCR reads "LORD OF DARKNES[S]" (final letter clipped in OCR — visual confirmation of the scan pending)* | C (existence) / spelling per OCR [KGMA] |
 
@@ -64,7 +64,7 @@ Story chapters on the site are titled e.g. **여명** ("Dawn") and a chapter set
 
 Gamemeca's 24 Jun 2000 review [GMECA-REV] praised the magic and morality systems but criticized frequent **crashes**, dark visuals, awkward animation, and the odd mix of "Korean text with English voice effects."
 
-**Market and sales traces (added 2026-09-14):** on Gamemeca's own auction board two retail copies hammered at **26,000원 and 20,000원** in mid-October 2000 (Diablo II 36–39k the same week) — normal mid-tier value four months after release [GMECA-ADMIN]. A 2011 Korean game-history post attributes **"1만장 이상"** (10,000+ copies) to a period article it does not name — unlocated, treat as a claim [DC-CHRONO]. A viewer recalls the game being *"advertised enormously as the Korean Ultima"* [YT-MINE]. The Russian retail build shipped **without multiplayer** although the publisher advertised 8-player IPX/TCP play [RUSSOBIT-NEWS] [KG-REVIEW]; a Taiwanese player reported a progression-blocking bug at the hut NW of Fetae after delivering the king's letter [PTT-MEGA].
+**Market and sales traces (added 2026-09-14):** on Gamemeca's own auction board two retail copies hammered at **26,000원 and 20,000원** in mid-October 2000 (Diablo II 36–39k the same week) — normal mid-tier value five months after release [GMECA-ADMIN]. A 2011 Korean game-history post attributes **"1만장 이상"** (10,000+ copies) to a period article it does not name — unlocated, treat as a claim [DC-CHRONO]. A viewer recalls the game being *"advertised enormously as the Korean Ultima"* [YT-MINE]. The Russian retail build shipped **without multiplayer** although the publisher advertised 8-player IPX/TCP play [RUSSOBIT-NEWS] [KG-REVIEW]; a Taiwanese player reported a progression-blocking bug at the hut NW of Fetae after delivering the king's letter [PTT-MEGA].
 
 ## Related / sibling games (disambiguation) — source: [E2-CDX]
 
@@ -106,3 +106,8 @@ E2Soft/Abalon siblings include **Droiyan / Droiyan 2** (드로이얀), **Samguk 
 [KG-REVIEW]: ../research/sources.md#kg-review
 [PTT-MEGA]: ../research/sources.md#ptt-mega
 [STOREDB-EN]: ../research/sources.md#storedb-en
+[KR-RELEASE]: ../research/sources.md#kr-release
+[SHOWS-9901]: ../research/sources.md#shows-9901
+[ETNEWS-ARCH]: ../research/sources.md#etnews-arch
+[DAILIES-2611]: ../research/sources.md#dailies-2611
+[GMECA-NEWS-2611]: ../research/sources.md#gmeca-news-2611

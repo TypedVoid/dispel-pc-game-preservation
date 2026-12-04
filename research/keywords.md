@@ -8,7 +8,7 @@ Every name, alias, filename and encoding used to hunt Dispel's lost media — in
 |---|---|---|---|
 | Korea | **디스펠** | EUC-KR `%B5%F0%BD%BA%C6%E7` · UTF-8 `%EB%94%94%EC%8A%A4%ED%8E%A0` | [E2-SITE] |
 | West | **Dispel** (PL/ES boxes use the same name) | — | [IA-DPL] [DOBLAJE-ES] |
-| Russia | **Чернокнижник** | UTF-8 `%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BA%D0%BD%D0%B8%D0%B6%D0%BD%D0%B8%D0%BA` · CP1251 `%D7%E5%F0%ED%EE%EA%ED%E8%E6%ED%E8%EA` | [OG-RU] |
+| Russia | **Чернокнижник** — search variants, not attested in print: the original title transliterated, **Диспел**, and the Russian title in Latin letters as file or folder names, `Chernoknizhnik` / `Chernoknijnik` | UTF-8 `%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BA%D0%BD%D0%B8%D0%B6%D0%BD%D0%B8%D0%BA` · CP1251 `%D7%E5%F0%ED%EE%EA%ED%E8%E6%ED%E8%EA` | [OG-RU] |
 | Taiwan | **神鬼戰將** | **Big5 `%AF%AB%B0%AD%BE%D4%B1N`** (era sites!) · UTF-8 `%E7%A5%9E%E9%AC%BC%E6%88%B0%E5%B0%87` | [BAHA] |
 | Taiwan (pre-release) | **封魔志** | Big5 `%AB%CA%C5%5D%A7%D3` | [SWM] |
 | China (simplified) | **神鬼战将** | GBK `%C9%F1%B9%ED%D5%BD%BD%AB` | [CANG-247] |
@@ -22,6 +22,7 @@ Every name, alias, filename and encoding used to hunt Dispel's lost media — in
 | **Dispel Colosseum** | — | EN form used by the community [RDR-COLO] |
 | **디스펠 멀티 베타시디** | 베타시디 = EUC-KR `%BA%A3%C5%B8%BD%C3%B5%F0` | Anakin's label for the **beta CD-R v1.0** [ANAKIN-BLOG] |
 | **DISPEL COLOSSEUM SINGLE EDITION** | — | printed on the PL CD1 installer background (a bitmap, 2001-03-09) — the Polish edition's own label [DISCS] |
+| **PC World Komputer 15 Lat** · PCWK CD J/2001 | — | the Polish edition's carrier: the jubilee special issue under its own title (IDG's order form, 25.00 zł) and the marking on its discs [PCW-FTP] [DISCS] |
 | 데모버젼 / 체험판 / 영문 데모 | `%B5%A5%B8%F0%B9%F6%C1%AF` / `%C3%BC%C7%E8%C6%C7` / `%BF%B5%B9%AE%20%B5%A5%B8%F0` | era demo terminology (데모버젼 = E2Soft's own listing wording [E2-LIST-0202]) |
 
 ## 3. Companies & infrastructure
@@ -29,9 +30,9 @@ Every name, alias, filename and encoding used to hunt Dispel's lost media — in
 | Entity | Forms | Encoded (EUC-KR) |
 |---|---|---|
 | **E2Soft** | brand **"E2 소프트" / E2소프트** (dominant in print); legal **(주)이투소프트**; press phonetic **이투소프트**; Latin `e2soft` | E2소프트: `E2%BC%D2%C7%C1%C6%AE` · 이투소프트: `%C0%CC%C5%F5%BC%D2%C7%C1%C6%AE` [KGMA] |
-| **Abalon** | **아발론**, 아발론 스튜디오, Abalon Entertainment → Abalon Studio; site `abalonet.com` | `%BE%C6%B9%DF%B7%D0` [MOBY] [AB-CDX] |
+| **Abalon** | **아발론**, 아발론 엔터테인먼트, 아발론 스튜디오, Abalon Entertainment → Abalon Studio; first name **BYBIT Entertainment** (1998-02 → 08) [KGPC-2611]; site `abalonet.com`. **아발론 is also how Korean writes "Avalon"** — foreign show guides, catalogues and press may print **Avalon Entertainment / Avalon Studio**; Japanese アバロン / アヴァロン; Russian Абалон / Авалон. Search both spellings and expect noise (Avalon Hill, *Siege of Avalon*, the Russian studio Avalon Style, the German distributor Avalon of Hamburg) | `%BE%C6%B9%DF%B7%D0` [MOBY] [AB-CDX] |
 | **E2 Net** | **E2넷** — E2Soft's network service (live Nov 1999; on the Colosseum beta title screen) | `E2%B3%DD` [KGMA] [ANAKIN-BLOG] |
-| Successor | **Zeus Media / 제우미디어** (merged 2003-11); Gamemeca 게임메카 | 제우미디어: `%C1%A6%BF%EC%B9%CC%B5%F0%BE%EE` [INEWS-MERGER] |
+| Successor | **Zeus Media / 제우미디어** (absorbed E2Soft on 2003-12-08, announced 2003-11 [DART-ZEUS]); Gamemeca 게임메카 | 제우미디어: `%C1%A6%BF%EC%B9%CC%B5%F0%BE%EE` [INEWS-MERGER] |
 | Partners | Acclaim 어클레임; Lyon Music **리옹 뮤직** (print: PC파워진 1999-08 p.167 [KGMA]); Trigger Soft; TW 光譜資訊/Spectrum; RU Russobit-M/Руссобит-М + Akella; ES Zeta Multimedia; TW **T-Time** (光譜資訊, `ttime.com.tw`) [TTIME-WEB]; PL IDG Poland; GR **벤더스인터액티브** [ETNEWS-2001]; Mirror War developer **L&K로직코리아**; its sequel's publisher **eSofnet 이소프넷** (`esofnet.co.kr`) [ESOFNET-WEB]; the KGPC **게임종합지원센터 / Game Infinity** (`gameinfinity.or.kr`) [ECTS-2001]; WWII developer **Dream Enterprise 드림엔터프라이즈** (`dream21c.co.kr`) [DREAM-WEB]; **search tip (2026-10-21):** IA's CJK OCR spaces characters — query 神 鬼 战 将, 封 魔 志, 디 스 펠 [CJK-OCR]; 2001 Korean demo mirrors: **DemoLand 데모랜드** (`demoland.co.kr`), **Game Best 게임베스트** (`gamebest.co.kr` / `gamebest.com`) [DEMOLAND] | 어클레임: `%BE%EE%C5%AC%B7%B9%C0%D3` [E2-HIS] [ALI213] |
 
 ## 4. Era people & handles (details in [community.md](community.md))
@@ -47,6 +48,7 @@ Dispel_Eng_Demo.exe   Dispel_Eng_D   demo00013
 Droiyan2EngD          demo00012      SETUP_Eng.ex
 MirrorWarDem          demo00014      sam_demo.exe   demo00002
 demo00016_setup.exe   demo00017_excalibug.exe   ex.zip
+demo00013_Dispel_Eng_D   demo00012_Droiyan2EngD   demo00015_SETUP_Eng   demo00014_MirrorWarDemo.exe
 Patch122.zip  Patch123.zip  디스펠 1.23패치.zip  디스펠.zip
 Patch131.exe  patch131.zip  Patch140.exe  Patch141.exe  Patch142.exe
 DispelPatch143.exe    Patch107p.exe
@@ -60,6 +62,10 @@ mwef115p.exe   patch00019    (WoM 1.15 @e2soft, 2 MB — ≠ our mwlsb1.15p copy
 movie00006                    (oldest e2soft movie id, pre-2001-09-25 — unidentified; Dispel-video candidate)
 ftp.gamemeca.com/gamemovie/   (movie-storage FTP, scheme {gd-id}_{fname}, e.g. gd506200100044_66.mpeg)
 ```
+
+**Mirrors kept E2Soft’s storage names:** 하나포스 posted the Korean Mirror War demo as `demo00014_MirrorWarDemo.exe` (2001-09-27) [HANAFOS-PDS-2611] — search the English demos with the `demoNNNNN_` prefix as well as without it.
+
+**Homonyms (2026-11-25):** two modern Steam games are called *Dispel* / *DISPEL* (apps 2629410 and 4223220), both with Steam demos — exclude `steampowered` / `steamdb` hits when searching for "Dispel demo" [DELTA-2611B].
 
 ## 6. Official English lore vocabulary — alert keys ⚠
 
@@ -135,3 +141,8 @@ Bandal Frondo  Beron Sron  Bercuss Yam  Ivan Shen  Arob Sennu  Abel Yam
 [DREAM-WEB]: sources.md#dream-web
 [CJK-OCR]: sources.md#cjk-ocr
 [DEMOLAND]: sources.md#demoland
+[HANAFOS-PDS-2611]: sources.md#hanafos-pds-2611
+[DELTA-2611B]: sources.md#delta-2611b
+[KGPC-2611]: sources.md#kgpc-2611
+[DART-ZEUS]: sources.md#dart-zeus
+[PCW-FTP]: sources.md#pcw-ftp

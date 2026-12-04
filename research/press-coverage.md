@@ -16,7 +16,7 @@ The game's "home" magazine — from the first mention to the Colosseum review.
 
 | Issue | Page(s) | What | Link |
 |---|---|---|---|
-| **1998-12** | 150 | **Earliest known mention**: year-end industry roundup — "신생업체 아발론… '디스펠'" | <https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=1998_12&p=150> |
+| **1998-12** | 150 | **Earliest magazine mention** (the daily 전자신문 has the game a month earlier, 1998-11-17 [ETNEWS-ARCH]): year-end industry roundup — "신생업체 아발론… '디스펠'" | <https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=1998_12&p=150> |
 | **1999-01** | 179–180 | **First big preview** — "울티마와 디아블로의 절묘한 만남?!" (dev 아발론, distributor 미정) + screenshots | <https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=1999_1&p=179> |
 | **1999-02** | 199–203 | **Feature preview + dev interview** — incl. the *naming story* ("대표적인 마법인 디스펠로 결정") and the then-planned **Aug-1999 release** | <https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=1999_2&p=199> |
 | **1999-04** | 158, 275 | **News: two versions planned — retail package AND online-only** (온라인 전용) — the online edition never shipped *(cut plan)*; preview note "출시 예정일: 7월" | <https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=1999_4&p=158> |
@@ -97,3 +97,4 @@ The game's "home" magazine — from the first mention to the Colosseum review.
 [OG-RU]: sources.md#og-ru
 [SWEEP-2608]: sources.md#sweep-2608
 [LOG]: sources.md#log
+[ETNEWS-ARCH]: sources.md#etnews-arch

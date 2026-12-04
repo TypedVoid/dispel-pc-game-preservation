@@ -1,6 +1,6 @@
 # LOST: Dispel English Demo (`demo00013`) — PRIMARY TARGET
 
-The single most-wanted artifact of this project: the official **English playable demo** of *Dispel*, distributed from E2Soft's website in 2001 — very likely produced for the **Acclaim** Western-publishing deal [E2-HIS]. Source IDs resolve in the [source registry](../research/sources.md).
+The single most-wanted artifact of this project: the official **English playable demo** of *Dispel*, distributed from E2Soft's website from September 2001 — and made earlier, very likely for the export push around the **Acclaim** deal [E2-HIS] [E2-RELAUNCH]. Source IDs resolve in the [source registry](../research/sources.md).
 
 ## Identification (from the archived E2Soft download listing) — [E2-LIST-0202]
 
@@ -9,13 +9,13 @@ The single most-wanted artifact of this project: the official **English playable
 | Listing title | **디스펠 영문 데모버젼** — "Dispel English demo version" |
 | Displayed filename | `Dispel_Eng_D...` (truncated in the table) → **`Dispel_Eng_Demo.exe`** (inferred; `.exe` vs `.zip` unconfirmed — the info page was also login-gated) |
 | File size | **349 MB** |
-| Upload date | **2001-09-25** |
-| Download count | **174** (2001-12) → 484 → 681 → 947 → 997 → 1,066 → **1,093** (2003-10) — all 7 archived snapshots [E2-LIST-CURVE]; fastest uptake Dec-2001→Feb-2002; **over a thousand potential holders** |
+| Date in the listing | **2001-09-25** — the day E2Soft filled its **relaunched** download library (the site reopened on 09-24 with the library still empty; older files carry the same date). **It is not the demo's creation date**, which lies between mid-2000 and this day [E2-RELAUNCH] |
+| Download count | **174** (2001-12) → 484 → 681 → 947 → 997 → 1,066 → **1,093** (2003-10) — all 7 archived snapshots [E2-LIST-CURVE]; fastest uptake Dec-2001→Feb-2002; **over a thousand downloads**, all through the Korean members-only library |
 | E2Soft internal ID | **`demo00013`** (seq 12, category `down01`) |
 | Original download gate | `http://www.e2soft.com/kr/download/download.html?id=demo00013&seq=12&sub_code=down01` |
-| Original file path (pattern) | `http://www.e2soft.com/kr/download/demo/demo00013_<slug>.exe` |
+| Original file path (pattern) | `http://www.e2soft.com/kr/download/demo/demo00013_Dispel_Eng_D….exe` — the id plus the original file name |
 
-Sibling files confirm the naming scheme: `demo00016_setup.exe`, `demo00017_excalibug.exe` [E2-DEMO404]. So Dispel's physical file was almost certainly `demo00013_dispel.exe` (or similar slug), while the **user-facing** name was `Dispel_Eng_Demo.exe`. The ID↔title mapping is anchored by `demo00017_excalibug.exe` (see [`../research/wayback-e2soft.md`](../research/wayback-e2soft.md)).
+Sibling files confirm the naming scheme: `demo00016_setup.exe`, `demo00017_excalibug.exe` [E2-DEMO404]. The stored name was the id plus the original file name — 하나포스 mirrored the Korean Mirror War demo as `demo00014_MirrorWarDemo.exe` [HANAFOS-PDS-2611] — so Dispel's file was **`demo00013_Dispel_Eng_D….exe`**, most likely `demo00013_Dispel_Eng_Demo.exe`. The ID↔title mapping is anchored by `demo00017_excalibug.exe` (see [`../research/wayback-e2soft.md`](../research/wayback-e2soft.md)).
 
 ## Why it is lost (and not on the Internet Archive)
 
@@ -27,13 +27,48 @@ Sibling files confirm the naming scheme: `demo00016_setup.exe`, `demo00017_excal
 
 ## Why an English demo exists at all — the Acclaim deal [E2-HIS]
 
-E2Soft's own company history lists a **Dispel export contract with Acclaim** and export contracts for **Greece, Poland, Russia, Spain, China, Taiwan**. The 2001-09-25 upload batch (Dispel + Droiyan 2 + War of Mirror, all "영문 데모" [E2-LIST-0202]) is best read as the **international/export promo wave**. The Western release never shipped — which makes the demo **very likely the only English build ever produced** [OG-RU]. *(Nuance, 2026-10-07: English game **text** — at least the shop and inn database — was produced and handed to the Taiwanese and Spanish licensees [STOREDB-EN]; whether a complete English build existed besides the demo is open.)* That both raises its historical value and points the hunt West. *(2026-10-08: E2Soft did **not** exhibit at ECTS 2001, three weeks before the upload; Mirror War and a Droiyan title were shown there by other Korean firms [ECTS-2001].)* *(2026-10-21: nor at E3 2001 [ECTS-2001] — E2Soft had no show presence in 2001, so the September batch was not booth material.)*
+E2Soft's own company history lists a **Dispel export contract with Acclaim** and export contracts for **Greece, Poland, Russia, Spain, China, Taiwan**. The three English demos entered on 2001-09-25 (Dispel, Droiyan 2, War of Mirror, all "영문 데모" [E2-LIST-0202]) are E2Soft's **export promo set** — but that date is only the day the relaunched site's library was filled; the demos existed before and had no online home until then [E2-RELAUNCH]. The Western release never shipped — which makes the demo **very likely the only English build ever produced** [OG-RU]. *(Nuance, 2026-10-07: English game **text** — at least the shop and inn database — was produced and handed to the Taiwanese and Spanish licensees [STOREDB-EN]; whether a complete English build existed besides the demo is open.)* That both raises its historical value and points the hunt West. *(2026-10-08: E2Soft did **not** exhibit at ECTS 2001, three weeks before the upload; Mirror War and a Droiyan title were shown there by other Korean firms [ECTS-2001].)* *(2026-10-21: nor at E3 2001 [ECTS-2001] — E2Soft had no show presence in 2001, so the September batch was not booth material.)*
+
+## The date re-read: the demo is older than its listing (2026-11-25) — [E2-RELAUNCH]
+
+Until now we read 2001-09-25 as the day E2Soft released a batch of English demos. The archive says otherwise:
+
+- E2Soft's first site (to September 2001) offered **patches only** — no demo of any game, in any of the five archived versions of its library page.
+- The site **reopened in a new version on 2001-09-24** ("이투소프트가 새롭게 개장하였습니다"), with member accounts; that day its download lists were still empty.
+- On **2001-09-25** the library was filled. The same date stands on the English demos **and on old files**: the Korean Mirror War demo (a Korean Mirror War demo had already been on a magazine disc a year earlier), the demo of Samguk Tongil, a game of 1999–2000, and a World War II movie.
+
+So the date marks the upload into the new library, nothing more. What this changes:
+
+1. **The demo's age.** It was made between mid-2000 and September 2001. The earlier end is the likelier one (inference): a beta version of Dispel was handed to Acclaim at E3 in May 2000 (its language is not stated), and the "export English master" was due that summer [KGMA]; and the English data handed to the Taiwanese and Spanish licensees was frozen on mid-2000 data and never revised [STOREDB-EN].
+2. **Where it lived first.** Not online. Three CD-sized English demos (349, 394 and 110 MB) and a movie look like a promo kit burned for buyers and licensees. **ECTS 2000** (September 2000) is the first known occasion: E2Soft's first own booth, an English site built days before [E2-ENG], Spanish and Polish producers at the booth [GMECA-ECTS] — the later licensees.
+3. **The search window.** Cover discs and mirrors must be read from **mid-2000**, not from September 2001. Our file-level sweep of the Internet Archive's cover discs began at 2001-09 [IA-FULLLIST]; the discs of 2000-05 → 2001-08 were read on 2026-11-25 — no demo [IA-COVER-0008].
+4. **The 1,093 downloads** were downloads by members of a Korean members-only library. Copies abroad travelled another way.
+
+**What the widened window has given so far (2026-11-25):**
+
+- **DemoLand, the main Korean demo site, read for its whole first year** (1,959 game pages, September 2000 → September 2001): no Dispel in any language — although the site did post other Korean publishers' export demos in English, and files of 250 MB and more [DEMOLAND].
+- **The daily press** — 전자신문 read in full for every spelling of the game, studio and publisher, and five more dailies by site search: **no English version, no export demo, no release abroad** is ever mentioned; the paper trail of the Acclaim deal gains one voice, E2Soft's investor, who writes in August 2000 that the supply contract was signed at E3 2000 [ETNEWS-ARCH] [DAILIES-2611].
+- **ECTS 2000 as the starting point is now better founded:** the Korean game agency reported that export talks widened at that show to Poland, Russia, China and Taiwan — four of the countries Dispel was later licensed to — and E2Soft's chief himself credited the show for his European contracts [ETNEWS-ARCH] [ETNEWS-2001].
+- **E2Soft's own first board** (1,338 archived posts) and **PC World Komputer's cover discs of 2000–2001** hold no demo either [E2-BOARDS] [PCWK-DISCS-2611].
+- **The Internet Archive's cover discs of 2000-05 → 2001-08**: 2,217 items and 3,158 disc images read file by file — no demo of the batch [IA-COVER-0008].
+- **Gamemeca's own news**, every item from December 2000 to May 2002 (5,901 of them): the publisher's portal never announced the English demos — not before the library was filled and not in the eight months after; in that time its E2Soft news is all 태조 왕건 [GMECA-NEWS-2611].
+- **Gamemeca's paid members' library**, found 2026-11-25 on a separate host: the staff's list is numbered without a gap through the fortnight around 2001-09-25 and carries E2Soft's own map editor of 09-29 — but none of the three English demos [GMECA-PRE-2611].
+- **The home show of July 2001**: DIFECA 2001, organised by E2Soft's sister firm under the theme of Korean games going abroad, with a day for foreign buyers — the organiser's list of 25 exhibited titles has no Dispel; E2Soft's circle showed only 태조왕건 [DIFECA-2001].
+- **The wide sweep** — Russian bootlegs and compilations, demo collections of any date, software in Russian and in the languages of the neighbouring countries: 6,764 items with disc images, 17.5 million file paths, **no demo and no Чернокнижник file** [IA-WIDE-2611]. **Chinese-language discs** (2,145 items with images, 6.9 million paths, among them discs of the Taiwanese publisher T-Time): no trial of 神鬼戰將 [IA-CHINESE-2611]. **The dated `cd-roms` collection of 2000-05 → 2003-12**, which the wide sweep missed: 5,787 items with images, 8.6 million paths — nothing [IA-CDROMS-2611]. **Korean-language items on the Internet Archive** (2,406 items, 1,547 with disc images, 7.9 million paths — Korean magazines' discs, collectors' uploads, everything added since September 2026): nothing [IA-KOREAN-2612].
+
+**Could it be older still? (the owner's question, 2026-11-25)** — yes for the English *material*, not shown for an English *demo*:
+
+- **English was in the game from the start.** The interface art is English in every build [OPCSTORY], and the Korean executable carries English class names beside the Korean ones [GAMEDATA]; the **Korean retail build of April 2000 already speaks English** — its review complains of "Korean text with English voices", like a foreign game localised into Korean (Gamemeca 2000-06-24 [GMECA-REV]; printed in 넷파워 2000-07 p.216 [KGMA]); and Abalon's own site had an **English section from October 1999** [AB-CDX]. The studio had pitched the game for the American and European market since early 1999 [KGMA].
+- **But the English text is younger.** By our reading of the data, the English lines that reached the Taiwanese and Spanish licensees were written over Korean data of late June 2000 [STOREDB-EN], and the "export English master" was still to be delivered that summer [KGMA]. A demo cut from that translation dates from July 2000 at the earliest — which is why the window above starts at mid-2000.
+- **What may be older** is a hand-out for foreign buyers that was not this file: the beta given to Acclaim at E3 in May 2000, or whatever Abalon carried to ECTS in September 1999. With English art and English voices, even the Korean-text build could be shown abroad.
+- **Not released in public before the 2001 library, as far as anything shows:** from October 1999 to May 2000 the only download on Abalon's site, in Korean and in English, was the ad video [AB-CDX]; E2Soft's first site carried patches only [E2-RELAUNCH].
+- **Checked because of this question:** the Internet Archive's cover and demo discs of **November 1998 → April 2000** — the months before the Korean release, which no earlier sweep covered — were read file by file: 3,229 items, 4,682 disc images, eight million file paths, and **nothing of Dispel's** [IA-COVER-9804].
 
 ## English game data existed — and travelled (2026-10-07) — [STOREDB-EN]
 
 The Taiwanese (Aug 2001) and Spanish (2002) localisers both translated over an **English** `STORE.DB`, the shop and inn database. Their leftovers agree byte for byte and give back **105 English lines** ([`../found-media/recovered/store-db-english-remnants.tsv`](../found-media/recovered/store-db-english-remnants.tsv)). The Polish and Russian translators still worked from Korean. What follows for the hunt:
 
-**Extended 2026-10-08:** a three-layer comparison against the Korean original shows the English layer in **33 fixed-record data files**, not one: shop and inn lines, NPC names and roles (*woodcutter*, *owner of weapon shop*, *herb collector*, *minstrel*, *Shereg King*), weapons and armour, quest and healing items, map objects (signboards, locked doors, statues, gates) — 564 more fragments in [`../found-media/recovered/english-data-remnants.tsv`](../found-media/recovered/english-data-remnants.tsv) [STOREDB-EN]. So the licensees received a **fully English database**. The dialogue scripts are plain text files rewritten whole, so whether they existed in English cannot be tested this way. **Dated:** the English layer sits on 1.31-era data (June 2000 or later), the window of the English master delivered to Acclaim; the Polish and Russian files never had it; a field-by-field concordance (English fragment beside the Korean, Polish, Spanish and Chinese string) is in [`../found-media/recovered/english-data-concordance.tsv`](../found-media/recovered/english-data-concordance.tsv) [STOREDB-EN].
+**Extended 2026-10-08:** a three-layer comparison against the Korean original shows the English layer in **33 fixed-record data files**, not one: shop and inn lines, NPC names and roles (*woodcutter*, *owner of weapon shop*, *herb collector*, *minstrel*, *Shereg King*), weapons and armour, quest and healing items, map objects (signboards, locked doors, statues, gates) — 564 more fragments in [`../found-media/recovered/english-data-remnants.tsv`](../found-media/recovered/english-data-remnants.tsv) [STOREDB-EN]. So the licensees received a **fully English database**. The dialogue scripts are plain text files rewritten whole, so whether they existed in English cannot be tested this way. **Dated:** the English layer sits on 1.31-era data (June 2000 or later), the window in which the English master was due for delivery to Acclaim; the Polish and Russian files never had it; a field-by-field concordance (English fragment beside the Korean, Polish, Spanish and Chinese string) is in [`../found-media/recovered/english-data-concordance.tsv`](../found-media/recovered/english-data-concordance.tsv) [STOREDB-EN].
 
 1. English data was **in licensees' hands by August 2001**, a month before the demo went online — at least two licensees, probably three (the Greek licensee was to be supplied from July 2001 [ETNEWS-2001]). Each localisation team is a possible holder of English text files or an English build (search plan 2b/2c below).
 2. **New identification keys.** A genuine English build or demo must contain these lines in full, e.g. *"…there is a room at 23GOLD. How's that?"* or *"…may the Goddess of Fortune be with you."* A hit on them in anything other than the TW/ES game files points to the English data line.
@@ -57,7 +92,7 @@ Multiple independent sweeps (Korean web; file-search/FTP/Polish; China/Taiwan/Ru
 
 0. **The preservation community (highest probability).** The people who already saved the patches, ISOs and sites — see **[`../research/community.md`](../research/community.md)**: the Dispel **Discord** (the community's de-facto file stash [RDR-WIKI]), **butcherabsol** [GH-BUTCH], the Korean preservationist **mirubackup1** [IA-MIRU], **Doogi** [DOOGI], old-games.ru collectors [OG-RU]. Post a precise request citing `demo00013` / `Dispel_Eng_Demo.exe` / 349 MB / 2001-09-25.
 1. **Personal/collector storage** — **1,093 downloads happened** by Oct 2003 [E2-LIST-CURVE] (484 of them by Feb 2002 [E2-LIST-0202]); old HDDs, CD-Rs, backups. Korean retro communities are the door (DCInside lost-media gallery, cafes).
-2. **Magazine cover discs.** (a) **Korean**: the un-archived **PC파워진** 2001 cover-CDs — the one magazine that demonstrably covered Dispel [KGMA]; (b) **European, Acclaim-era angle** [E2-HIS]: UK/PL/ES/**GR** discs 2001–2004 — **the archived IA coverdisc corpus is now probed negative on both sides of the release window**: 256 items for 2001-09→2002-06 (2026-08-05) plus **170 items for 2002-07→2004-06, incl. 51 Spanish-language discs around the March-2003 ES release** (2026-08-06); 19 packed items unprobeable — [tool](../tools/ia_coverdisc_triage.py). This sub-lane therefore lives only in **discs IA doesn't hold** and physical collections. The archived PCGM/GamePia corpus was already negative earlier [LOG].
+2. **Magazine cover discs.** (a) **Korean**: the un-archived **PC파워진** 2001 cover-CDs — the one magazine that demonstrably covered Dispel [KGMA]; (b) **European, Acclaim-era angle** [E2-HIS]: UK/PL/ES/**GR** discs 2001–2004 — **the archived IA coverdisc corpus is now probed negative on both sides of the release window**: 256 items for 2001-09→2002-06 (2026-08-05) plus **170 items for 2002-07→2004-06, incl. 51 Spanish-language discs around the March-2003 ES release** (2026-08-06); 19 packed items unprobeable — [tool](../tools/ia_coverdisc_triage.py). This sub-lane therefore lives only in **discs IA doesn't hold** and physical collections. The archived PCGM/GamePia corpus was already negative earlier [LOG]. **2026-11-25:** with the demo now dated mid-2000 → September 2001 [E2-RELAUNCH], the cover discs of **2000-06 → 2001-08** come into scope; they have not been read yet.
 2b. **The Spanish licensee (new 2026-09-14).** Zeta Multimedia's TITANIUM line = exactly the three games of the English-demo batch (Dispel, Mirror War, Droiyan II; published 01-04-2003) [ZETA-ISBN]. A licensee evaluating three Korean titles in 2001–02 was sent English builds or demos; former Zeta multimedia staff (named in [DOBLAJE-ES]) and the Spanish localisation chain are a **non-Korean door** to an English master or demo ([`../research/manual-tasks.md`](../research/manual-tasks.md) 1.13/1.15/1.23). **Confirmed 2026-10-07:** Zeta's translator worked over the English `STORE.DB` [STOREDB-EN].
 2c. **The Taiwanese and Greek licensees (new 2026-10-07).** 光譜資訊 also translated from the English data [STOREDB-EN]; its 2001 localisation staff are a second non-Korean door (manual-tasks 1.24). The Greek licensee 벤더스인터액티브, to be supplied from July 2001 [ETNEWS-2001], would have received the same package.
 3. **ECTS / E3 / TGS press kits & preview discs** — shows confirmed [AB-NEWS-2000] [E2-HIS]; Acclaim-era promo may carry the build or a trailer. Hunt auctions ([`../research/marketplaces.md`](../research/marketplaces.md)).
@@ -73,6 +108,8 @@ Recovered 2026-08-05 from E2Soft's own English marketing site (built Aug 2000 fo
 > Kingdoms **DEAMONLON / DAEMONLON / DAEMONON** (all three spellings official), **AESH**, **YAMM/YAEM**, **SHEREG**, continent **DMAN**, capital **NAHASHI**; hero **ADON** *(pre-release name only — the shipped game lets the player name the hero)*, resistance leader **SHEM**, god **Haras**; characters **Shyas Hearon, Unkus Toom, Hera Toom, Haren Galluc, Jin Monan, Hak Millian, Bandal Pronto, Parchen Mute, Fredric Aesh, Kasra Aesh, Ronin Galluc, Yass Hen, Razkel**.
 
 **Second spelling family — the in-game one (added 2026-08-06)** [GAMEDATA]: the retail data files carry their own romanizations, which differ from the marketing site's. Grep candidates for **both**: *Casra Aesh · Palchen Mute · Gin Monen · Hak Milan · Hara Tume · Haren Galuc · Bandal Frondo* (plus, identical in both: *Fredric Aesh, Yass Hen, Nahashi, Aesh, Shereg, Dman, Shem, Haras*).
+
+**Place names from the official maps (added 2026-11-25)** [PCWK-DISCS-2611]: two maps lettered in English survive among IDG's slides. The **"DISPEL PLAYGUIDE" map of DMAN** reads *shereg, aesh, yam, nahashi, jaken, jeya, komae, lawa, kokaf, illem, batajel, ayal, youba, hazl, mountain karadia, the land of death, white dragon's lair, mystic statues, halom's sactuary* [sic]*, halom's cave, numa's altar, vata's altar, wolve's cave, yeti's cave, mino taur's cave, remains of gods, maze of darkness, hill of earth* (a few more are too small to read). The **in-game map of Aesh** reads *barajel, tetae, mountain kardia, jeya, jaken, komae, guard camp, bandits' cave, goblins' cave*. Note the two spellings of one mountain (*karadia* / *kardia*) and of one village (*batajel* / *barajel*) — as with the names of people, the printed and the in-game families differ.
 
 **Two discriminators worth knowing when a candidate build appears** [GAMEDATA]:
 1. **`DAEMONLON` and `ADON` appear nowhere in retail data** — a build containing either is *pre-release by construction*, not a copy of the shipped game.
@@ -112,7 +149,7 @@ Daemonlon / Deamonlon / Nahashi
 
 ## Current status
 
-**❌ Not yet located** [LOG]. Latest sweep integrated 2026-09-14 — no trace of the bytes; new doors: Zeta Multimedia, the Gamemeca storage map for the Zeus ask, a dead 2019 Korean torrent hash [SWEEP-2608]. 2026-10-07: 105 lines of the English shop and inn text recovered from the TW and ES data [STOREDB-EN]; still no trace of the demo bytes. Active searches: [`../research/search-log.md`](../research/search-log.md); open leads: [`../research/leads.md`](../research/leads.md).
+**❌ Not yet located** [LOG]. Latest sweep integrated 2026-09-14 — no trace of the bytes; new doors: Zeta Multimedia, the Gamemeca storage map for the Zeus ask, a dead 2019 Korean torrent hash [SWEEP-2608]. 2026-10-07: 105 lines of the English shop and inn text recovered from the TW and ES data [STOREDB-EN]; still no trace of the demo bytes. 2026-11-25: the listing date re-read — the demo predates September 2001 [E2-RELAUNCH]. Active searches: [`../research/search-log.md`](../research/search-log.md); open leads: [`../research/leads.md`](../research/leads.md).
 
 <!-- Citations — registry: ../research/sources.md -->
 [E2-ENG]: ../research/sources.md#e2-eng
@@ -165,3 +202,20 @@ Daemonlon / Deamonlon / Nahashi
 [DEMOLAND]: ../research/sources.md#demoland
 [GAMEBEST]: ../research/sources.md#gamebest
 [IA-FULLLIST]: ../research/sources.md#ia-fulllist
+[E2-RELAUNCH]: ../research/sources.md#e2-relaunch
+[HANAFOS-PDS-2611]: ../research/sources.md#hanafos-pds-2611
+[GMECA-ECTS]: ../research/sources.md#gmeca-ects
+[ETNEWS-ARCH]: ../research/sources.md#etnews-arch
+[DAILIES-2611]: ../research/sources.md#dailies-2611
+[E2-BOARDS]: ../research/sources.md#e2-boards
+[PCWK-DISCS-2611]: ../research/sources.md#pcwk-discs-2611
+[IA-COVER-0008]: ../research/sources.md#ia-cover-0008
+[GMECA-NEWS-2611]: ../research/sources.md#gmeca-news-2611
+[GMECA-REV]: ../research/sources.md#gmeca-rev
+[DIFECA-2001]: ../research/sources.md#difeca-2001
+[GMECA-PRE-2611]: ../research/sources.md#gmeca-pre-2611
+[IA-COVER-9804]: ../research/sources.md#ia-cover-9804
+[IA-WIDE-2611]: ../research/sources.md#ia-wide-2611
+[IA-CHINESE-2611]: ../research/sources.md#ia-chinese-2611
+[IA-CDROMS-2611]: ../research/sources.md#ia-cdroms-2611
+[IA-KOREAN-2612]: ../research/sources.md#ia-korean-2612

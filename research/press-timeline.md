@@ -4,7 +4,8 @@ A human-readable digest of every substantive magazine article in the [press inde
 
 ## 1998 — a six-person team and an online dream
 
-- **1998-12** — the earliest known mention: year-end industry news presents newcomer Abalon — **6 people** (1 planner, 2 graphics, 2 programmers + CEO) building *"정통 롤플레잉"* in the Ultima mould, **already planning an online edition** (*"아발론은 이 디스펠을 온라인 게임으로도 제공할 예정"*), contact 02-678-3950. [→ PC챔프 1998-12 p.150](https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=1998_12&p=150)
+- **1998-11-17** — the earliest press record, in the daily 전자신문: Abalon says the game's **first version** is finished and promises a release in the first half of 1999 [ETNEWS-ARCH].
+- **1998-12** — the earliest magazine mention: year-end industry news presents newcomer Abalon — **6 people** (1 planner, 2 graphics, 2 programmers + CEO) building *"정통 롤플레잉"* in the Ultima mould, **already planning an online edition** (*"아발론은 이 디스펠을 온라인 게임으로도 제공할 예정"*), contact 02-678-3950. [→ PC챔프 1998-12 p.150](https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=1998_12&p=150)
 
 ## 1999 — hype year: shifting dates, world-market ambitions
 
@@ -18,6 +19,7 @@ A human-readable digest of every substantive magazine article in the [press inde
 - **1999-07** — multiplayer promise gets numbers: **8 players/room, 1,000 concurrent**; runs well on MMX200; "the first Korean multiplayer RPG". [→ p.190](https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=1999_7&p=190)
 - **1999-09** — the cover-CD carries the Dispel video (recovered 2026 via YouTube); preview finalizes **41 spells** + casting-time system; 윤진영: **battle-net play "by the end of 1999"**; guild uniforms & PK crews roaming the battle-net "planned". [→ p.121/168](https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=1999_9&p=121)
 - **1999-10** — E2Soft announces **E2넷**: server hardware already in place; 삼국통일 first, Dispel next, *"every future E2 title"* after that. A pre-release ad quotes praise from four magazines (*PC GAME MAGAZINE, PC PLAYER, PC POWER ZINE, PC게임정보*). [→ 넷파워 1999-10 p.30/51](https://www.gamemeca.com/magazine/view.php?mgz=netpower&ym=1999_10&p=30)
+- **1999-10 (show reports)** — PC파워진's ECTS 1999 report (by its writer "레이첼") names **Abalon** in the Game Promotion Center's joint booth "Korea Infinity"; 넷파워 reports **SICAF '99**, where Abalon and other developers held public play sessions [SHOWS-9901]. [→ p.242](https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=1999_10&p=242)
 - **1999-11** — the slip chain begins in public: mid-October target moved — now **November 1999, simultaneously in Korea and overseas** (the first simultaneous-global-release plan). Abalon's own reader-Q&A answer the same month: "mid-November". [→ 넷파워 1999-11 p.44](https://www.gamemeca.com/magazine/view.php?mgz=netpower&ym=1999_11&p=44)
 - **1999-12** — E2Soft in reader-Q&A: slipped to **January 2000** "for a perfect finish"; battle-net-style server being built; **price announced: 29,700원**, bookstore distribution. [→ PC파워진 1999-12 p.415](https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=1999_12&p=415)
 
@@ -32,7 +34,7 @@ A human-readable digest of every substantive magazine article in the [press inde
 
 ## 2000 (H2) — the Acclaim deal and the 400 MB promise
 
-- **2000-07 — the export story**, in E2's own words (**유병현 이사 / director Yoo Byung-hyun**): the deal was struck **during E3 in LA (May 2000)**, where **Acclaim took the English beta away for a 4-week internal test** *(the New York location is an inference from Acclaim's HQ — p.162 names no city)*; contract = **per-copy royalty, ~$1.2M expected**; Acclaim projected **200,000+ copies**; E2 to deliver the **English master WITH the battle server bundled**, and to launch the server domestically — *"battle-server patch via E2NET within July"*. [→ PC파워진 2000-07 p.162](https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=2000_7&p=162)
+- **2000-07 — the export story**, in E2's own words (**유병현 이사 / director Yoo Byung-hyun**): the deal was struck **during E3 in LA (May 2000)**, where **a beta version was handed to Acclaim, which tested it for four weeks** and then decided to distribute the game *(scan viewed 2026-11-25: "E3에서 건네받은 베타버전" — the article names neither the beta's language nor the place of the test)*; contract = **per-copy royalty, ~$1.2M expected**; Acclaim projected **200,000+ copies**; E2 **still to deliver** the **English master, with the battle server bundled**, and to launch the server domestically — *"battle-server patch via E2NET within July"*. [→ PC파워진 2000-07 p.162](https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=2000_7&p=162)
 - **2000-07** — 넷파워's July **cover-CD carries "디스펠 최신 패치"** — in the 1.22/1.23 era, a candidate carrier of the **lost 1.2x patches** ([corpus note](coverdisc-corpus.md)). *(The PC파워진 2000-07 p.97 line is 넷파워's own cover text reproduced as an ad, not a second disc — corrected 2026-09-14 ⭑.)* [→ 넷파워 2000-07 cover](https://www.gamemeca.com/magazine/view.php?mgz=netpower&ym=2000_7&p=1)
 - **2000-08 → 10** — ads keep the battle-server promise alive ("7월 중 패치를 받으세요" — kept in print into autumn), then pivot: **"디스펠 멀티 패치 보너스 CD (400M 예정) 무료 제공!"** — the 400 MB free bonus-CD announced (Sept), repeated (Oct). **PC파워진's August 5th-anniversary double-disc issue carries patch 1.31** (`2번 CD\Patch\Patch131.exe`, disc guide p.191 ⭑); the 게임파워/넷파워 September "1.31" lines are ads for that issue (corrected 2026-09-14). The September issue also reports DIFECA 2000: a **Dispel video ran throughout the festival** (pp.231–232 ⭑). [→ 400M ad p.121](https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=2000_9&p=121) · [1.31 disc guide p.191](https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=2000_8&p=191) · [DIFECA report p.231](https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=2000_9&p=231)
 - **2000-11 → 2001-02** — the registration-card campaign: *"고객 등록카드를 보내주세요 — 디스펠 멀티플레이 콜로세움을 무료로 보내드립니다"*; January ads add "1월 중 배포 예정" and the famous *"죄송합니다 — 디스펠 콜로세움은 따로 팔지 않습니다"* (free service-CD, never sold). [→ 2000-11 p.129](https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=2000_11&p=129) · [2001-02 p.101](https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=2001_2&p=101)
@@ -66,3 +68,5 @@ A human-readable digest of every substantive magazine article in the [press inde
 <!-- Citations — registry: sources.md -->
 [KGMA]: sources.md#kgma
 [SWEEP-2608]: sources.md#sweep-2608
+[SHOWS-9901]: sources.md#shows-9901
+[ETNEWS-ARCH]: sources.md#etnews-arch

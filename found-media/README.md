@@ -14,6 +14,7 @@ What the project already has, and what can be pulled back from the Internet Arch
 | **Patches — Korean** | **1.31, 1.41, 1.42** (❌ **1.40 missing** — Wayback holds only a 404; see [PATCH140](../research/sources.md#patch140)) | idem |
 | **Patches — Russian** | **1.01** | idem |
 | **English game text** (2026-10-07) | 105 shop and inn lines of the lost English data, recovered from leftovers in the Taiwanese and Spanish `STORE.DB` — both were translated over the same English file; **+564 fragments from 32 more data files** (NPCs, items, map objects; 2026-10-08) | [recovered/store-db-english-remnants.tsv](recovered/store-db-english-remnants.tsv) · [recovered/english-data-remnants.tsv](recovered/english-data-remnants.tsv) · concordance with the KR/PL/ES/TW strings: [recovered/english-data-concordance.tsv](recovered/english-data-concordance.tsv) [STOREDB-EN] |
+| **IDG Poland's promo show** (2026-11-25) | the teaser video `dispel.avi` (43,984,978 B — original bytes) and a 25-picture slide show from *PC World Komputer*'s May 2001 cover CDs; among the slides the first picture of the Korean big box and an English-lettered map of DMAN [PCWK-DISCS-2611] | [manifest](manifests/idg-dispel-show.tsv) · [pictures](../assets/idg-pl-show/README.md) |
 
 ## Recoverable from the Internet Archive (verified live)
 
@@ -38,3 +39,4 @@ What the project already has, and what can be pulled back from the Internet Arch
 [OWNER]: ../research/sources.md#owner
 [DISCS]: ../research/sources.md#discs
 [STOREDB-EN]: ../research/sources.md#storedb-en
+[PCWK-DISCS-2611]: ../research/sources.md#pcwk-discs-2611
