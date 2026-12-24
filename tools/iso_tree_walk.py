@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""iso_tree_walk.py — full ISO9660/Joliet tree walk over HTTP Range for raw disc images IA cannot list (.bin/.mdf/.img/.nrg).
+"""iso_tree_walk.py — full ISO9660/Joliet tree walk over HTTP Range for raw disc images IA cannot list (.bin/.mdf/.img/.nrg,
+and PowerISO "DAA" images, which people upload with the name .iso).
 
 Reads the first --mb MB, detects sector geometry (2048/2352/2448/2336/2340/2368, data offset up to 1 MB),
 prefers the Joliet tree (long names), walks every directory (extents outside the buffer fetched by Range,
@@ -11,12 +12,16 @@ capped), and greps every path + flags big exe/zip by size/date like p19_ia_listi
   python iso_tree_walk.py gz <url>     # same for a compressed .iso.gz / .iso.xz, streaming only its start
 Stdlib only. Extends iso_dir_probe.py (path table only) to every file name, with Joliet long names.
 """
-import json, os, re, sys, time, urllib.parse, urllib.request
+import json, os, re, struct, sys, time, urllib.parse, urllib.request, zlib
 sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 UA = {'User-Agent': 'dispel-preservation/raw-tree-probe (lost-media research; 1 req/s)'}
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'output', 'ia_listing'); os.makedirs(D, exist_ok=True)
 RAW = os.path.join(D, 'state_raw.json')
-PAT = re.compile(r'DISPEL|DROIYAN|MIRROR ?WAR|MIRRORWAR|E2 ?SOFT|E2_SOFT|ABALON(?!E)|EXCALIBUG|디스펠|드로이얀|거울전쟁|이투소프트|神鬼|封魔', re.I)
+# A disc without Joliet keeps its names in the local 8-bit code page, and walk() reads them as Latin-1: 디스펠 is then µð½ºÆç.
+LOCAL = (('디스펠', 'cp949'), ('콜로세움', 'cp949'), ('이투소프트', 'cp949'), ('드로이얀', 'cp949'), ('거울전쟁', 'cp949'), ('神鬼', 'gb18030'), ('封魔', 'gb18030'),
+         ('神鬼', 'big5'), ('封魔', 'big5'), ('Чернокнижник', 'cp1251'), ('Чернокнижник', 'cp866'))
+PAT = re.compile(r'DISPEL|DROIYAN|MIRROR ?WAR|MIRRORWAR|E2 ?SOFT|E2_SOFT|ABALON(?!E)|EXCALIBUG|디스펠|드로이얀|거울전쟁|이투소프트|神鬼|封魔|'
+                 + '|'.join(re.escape(w.encode(cp).decode('latin-1')) for w, cp in LOCAL), re.I)
 BIGEXT = re.compile(r'\.(exe|zip|rar|7z|cab|bin)$', re.I)
 RAWEXT = re.compile(r'\.(bin|mdf|img|nrg|iso)$', re.I)
 MB = 16
@@ -72,10 +77,39 @@ def geometry(buf):
     return None
 
 
+class Daa:
+    """PowerISO image (magic "DAA", usually uploaded with the name .iso): the disc is cut into chunks packed with raw
+    deflate, and a table of their packed sizes stands before the data - so any part can be read by Range requests."""
+
+    def __init__(self, url, head):
+        so, ver, do, _, _, self.chunk, self.iso, _ = struct.unpack('<6I2Q', head[16:56])
+        if ver != 0x100:
+            raise ValueError('daa-version-%x' % ver)
+        t = head[so:do] if len(head) >= do else rng(url, so, do - so)
+        self.url, self.pos, p = url, [], do
+        for i in range(0, len(t) - 2, 3):
+            n = t[i] << 16 | t[i + 2] << 8 | t[i + 1]  # yes: high, low, middle byte
+            self.pos.append((p, n)); p += n
+
+    def read(self, start, n):
+        a, b = start // self.chunk, min((start + n - 1) // self.chunk, len(self.pos) - 1)
+        if a > b:
+            return b''
+        p0 = self.pos[a][0]
+        raw = rng(self.url, p0, sum(self.pos[b]) - p0)
+        out = b''.join(zlib.decompress(raw[p - p0:p - p0 + k], -15) for p, k in self.pos[a:b + 1])
+        return out[start - a * self.chunk:][:n]
+
+
+def fetch(url, start, n):
+    return url.read(start, n) if isinstance(url, Daa) else rng(url, start, n)
+
+
 class Disc:
     def __init__(self, url, buf, ss, base, hdr):
         self.url, self.buf, self.ss, self.base, self.hdr, self.extra = url, buf, ss, base, hdr, 0
         self.segs = []  # (start, bytes) ranges prefetched from the path table
+        self.lost = []  # directories that lie beyond the end of the image
 
     def _seg(self, start, end):
         for s0, data in self.segs:
@@ -96,7 +130,7 @@ class Disc:
             if self.extra >= 400:
                 raise RuntimeError('extra-cap')
             self.extra += 1
-            raw = rng(self.url, start, nsec * self.ss)
+            raw = fetch(self.url, start, nsec * self.ss)
             time.sleep(0.3)
         if self.ss == 2048:
             return raw[:nbytes]
@@ -112,7 +146,13 @@ def walk(disc, root_rec, joliet, limit=60000):
         if lba in seen or size > 4_000_000:
             continue
         seen.add(lba)
-        data = disc.read(lba, size)
+        try:
+            data = disc.read(lba, size)
+        except OSError as e:
+            if '416' not in str(e):
+                raise
+            disc.lost.append(path)  # this directory lies beyond the end of a cut-off image: name it, read the others
+            continue
         j = 0
         while j < len(data):
             L = data[j]
@@ -164,7 +204,7 @@ def prefetch(disc, vd, sectors_per_dir=4, gap=256 * 1024, max_seg=4 << 20, budge
     for a, b in merged:
         if used + (b - a) > budget:
             break
-        disc.segs.append((a, rng(disc.url, a, b - a))); used += b - a
+        disc.segs.append((a, fetch(disc.url, a, b - a))); used += b - a
         time.sleep(0.2)
     return len(merged)
 
@@ -173,6 +213,11 @@ def tree(url):
     buf = rng(url, 0, MB * 1024 * 1024)
     if len(buf) < 65536:  # short read (connection dropped): one retry
         time.sleep(5); buf = rng(url, 0, MB * 1024 * 1024)
+    if buf[:4] == b'DAA\0':
+        try:
+            url = Daa(url, buf); buf = url.read(0, int(MB * 1024 * 1024))
+        except (ValueError, zlib.error) as e:
+            return None, str(e)
     g = geometry(buf)
     if not g:
         return None, 'no-iso9660'
@@ -188,18 +233,26 @@ def tree(url):
             jol = vd
         elif vd[0] == 255:
             break
-    use = jol or pvd
-    if use is None:
+    if pvd is None and jol is None:
         return None, 'no-pvd'
-    try:
-        prefetch(disc, use)
-    except Exception:
-        pass  # the walk still fetches what it misses, one directory at a time
-    try:
-        entries = walk(disc, use[156:190], joliet=use is jol)
-    except RuntimeError as e:
-        return None, str(e)
-    return {'geom': g, 'joliet': use is jol, 'extra': disc.extra, 'entries': entries}, None
+    entries, err, use, lost = [], None, None, []
+    for vd in (jol, pvd):  # long names first; an image cut off at the end may have lost that tree and still hold the one with DOS names
+        if vd is None or (entries and not lost):
+            continue
+        disc.extra, disc.lost = 0, []
+        try:
+            prefetch(disc, vd)
+        except Exception:
+            pass  # the walk still fetches what it misses, one directory at a time
+        try:
+            found = walk(disc, vd[156:190], joliet=vd is jol)
+        except (RuntimeError, OSError) as e:
+            err = str(e) or type(e).__name__; continue
+        if len(found) > len(entries):
+            entries, use, lost = found, vd, disc.lost
+    if not entries and err:
+        return None, err
+    return {'geom': g, 'joliet': use is jol, 'extra': disc.extra, 'entries': entries, 'lost': lost}, None
 
 
 def gz_tree(url, limit=48 * 1024 * 1024):
@@ -256,6 +309,9 @@ def run():
             meta = json.loads(urllib.request.urlopen(urllib.request.Request('https://archive.org/metadata/' + urllib.parse.quote(iid), headers=UA), timeout=60).read())
             files = [f for f in meta.get('files', []) if RAWEXT.search(f.get('name', '')) and f.get('source') != 'derivative']
             files.sort(key=lambda f: -int(f.get('size', 0) or 0))
+            if len(files) > 3:          # the largest three show what kind of item it is; say what is left unread
+                res['left_out'] = [f['name'] for f in files[3:]]
+                print('  ! %s: %d of %d images left out' % (iid[:45], len(files) - 3, len(files)), flush=True)
             for f in files[:3]:
                 url = 'https://archive.org/download/%s/%s' % (urllib.parse.quote(iid), urllib.parse.quote(f['name']))
                 rec = {'name': f['name'][-80:]}

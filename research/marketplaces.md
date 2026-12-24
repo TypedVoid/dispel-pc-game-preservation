@@ -72,7 +72,7 @@ Also seen: 하우PC 2001-08 and PC사랑 2002-03 cover CDs — the general-PC-ma
 
 | Venue | Item | Price | Notes | Source |
 |---|---|---|---|---|
-| **Meshok** (RU) | *Чернокнижник* jewel case ×2 — Krasnodar buy-now (to 2026-09-10); Moscow auction ended 2026-09-17 (closed by 2026-10-07) | ₽110 / from ₽500 | cheapest verified Dispel anywhere; the insert advertises a 2001 magazine promotion; a completed lot #74810416 shows the licensed release circulates | [MESHOK] |
+| **Meshok** (RU) | *Чернокнижник* jewel case ×2 — Krasnodar buy-now (to 2026-09-10); Moscow auction ended 2026-09-17 (closed by 2026-10-07) | ₽110 / from ₽500 | cheapest verified Dispel anywhere; the insert advertises a 2001 magazine promotion; a completed lot #74810416 shows the licensed release circulates **2026-12-22:** one lot left, ₽150, St Petersburg, until 2026-12-24 (lot 371077554) [MARKETS-2612B]. **Also wanted:** the three-CD set «Новогодний боекомплект» RPG, 2002 [INFOREG-RU] | [MESHOK] |
 | **eBay ES** ×5 | Dispel Titanium (Zeta Games, Grupo Zeta) | €7.73–18.90 | the 2003 edition in its DVD-style case; E2 Soft + Abalon logos on the inlay; siblings Droiyan II / Mirror War Titanium also live (eBay, todocoleccion) | [EBAY-ES] |
 | **Ruten** (TW) | 神鬼戰將 bare 2-disc set, dealer 隨緣電玩 (listed 2017, stock 1) | NT$1,899 | the only genuine TW listing; **"big box" listings at NT$17–23k are dropship fakes** (seven shops, stock in the dozens) — their photos prove a complete big box exists somewhere, probably on 闲鱼 | [RUTEN] |
 | KOBAY / Bunjang / Danggeun | 디스펠 · 이투소프트 · 아발론 | — | method-verified zero | [SWEEP-2608] |
@@ -148,3 +148,5 @@ Also seen: 하우PC 2001-08 and PC사랑 2002-03 cover CDs — the general-PC-ma
 [OWNER]: sources.md#owner
 [PCW-FTP]: sources.md#pcw-ftp
 [MARKETS-2612]: sources.md#markets-2612
+[MARKETS-2612B]: sources.md#markets-2612b
+[INFOREG-RU]: sources.md#inforeg-ru

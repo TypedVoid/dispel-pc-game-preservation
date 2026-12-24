@@ -12,13 +12,15 @@
 
 On **2000-05-04** **E2Soft took over all of Abalon Entertainment's shares** (about 1.3 billion won) and merged its own developers with Abalon's into an in-house venture named **"Abalon Studio" (아발론 스튜디오)** [ETNEWS-ARCH]. At the announcement, Abalon was reportedly "finalizing the Dispel battle server." **C** [PRESS-DAILY] [PRESS-INEWS]
 
+**The founder in his own words (found 2026-12-23):** on 2000-07-25 the daily 디지털타임스 portrayed 박창식, then 30. The studio is named after Avalon, the hill where King Arthur lies. More than half of the team's effort went into planning, and every game had a project manager with full powers. He gave the wish to concentrate on development as the reason for joining E2Soft [BIGKINDS-2612].
+
 > Two secondary sources disagree with the press and are recorded here so they are not re-imported: a 2011 DCInside company chronology frames Abalon as *one of E2Soft's in-house teams* from Sept 1999 [DC-CHRONO], and a 2019 Korean blog dates the absorption to 2002 [JAMPURI]. The dated press (May 2000, ~1.3 bn won) stands. **Corroborating how close the companies sat:** in March 2001 Gamemeca's own CMS listed E2Soft and "our company" Gamemeca on **one phone number (02-3142-6811)** [GMECA-ADMIN], while E2Soft's ads printed Abalon's own line separately (02-335-2845) ⭑ [KGMA].
 
 | Person | Role | KO | Source |
 |---|---|---|---|
 | Seo In-seok | E2Soft CEO | 서인석 | [MOBY] [PRESS-DAILY] |
 | Yu Byung-hyun | E2Soft director | 유병현 | [PRESS-DAILY] |
-| Lee Sang-gyun | Abalon planning director (기획실장); **29 in May 1999** per the grant news ⭑ | 이상균 | [KGMA] — **most likely later CEO of Dream Enterprise** (WWII; same name, born 1971; absent from Dispel’s retail credits) — inference [SHOWS-PEOPLE]; that firm closed in April 2002 [GMECA-NEWS-2611] |
+| Lee Sang-gyun | Abalon planning director (기획실장); **29 in May 1999** per the grant news ⭑ | 이상균 | [KGMA] — **most likely later CEO of Dream Enterprise** (WWII; same name, born 1971; absent from Dispel’s retail credits) — inference [SHOWS-PEOPLE]; that firm, founded on 1 June 1999 [DREAM-WEB], closed in April 2002 [GMECA-NEWS-2611] |
 | An Yong-jin | composer — **founder / 대표 of LYON MUSIC** (est. Dec 1998), per 1999-08 press ⭑ | 안용진 | [KGMA] |
 | Park Chang-sik | Abalon CEO per Korean press [PRESS-DAILY] *(the restored English news page styles him "Director" [AB-NEWS-EN]; "Arthur Park" is officially credited in the Colosseum credits [DISCS] — whether the two names are the same person remains unconfirmed)* | 박창식 | identity link **U** |
 
@@ -26,7 +28,7 @@ On **2000-05-04** **E2Soft took over all of Abalon Entertainment's shares** (abo
 
 The complete staff list (≈69 people, from the in-game credits via MobyGames [MOBY]) is on its own page: **[`credits.md`](credits.md)**. Highlights: lead design/scenario **Jin-young Yun (윤진영)**; sound & music **Yong-jin An (안용진)** of **LYON MUSIC** (studio independently confirmed on Abalon's news page [AB-NEWS-2000]); engine by Jong-hun Park & Dae-woo Kim.
 
-**The money around it (found 2026-11-25):** in March 2000 Daum took 10% of E2Soft for ₩1 billion through the Hyundai–Daum fund [ETNEWS-ARCH] [DAUM-2000]; in April–May 2000 동원창투 (Dongwon Venture Capital) invested ₩500 million, and its president named the Acclaim contract, the Abalon merger and a joint venture in Japan as his reasons [DAILIES-2611]. In December 2000 E2Soft and 리드정보시스템 set up the game-server company E2네트 [ETNEWS-ARCH]. Abalon itself had been one of eight young studios founding a developers' association in February 1999, and announced Dispel on 1998-11-16 [ETNEWS-ARCH].
+**The money around it (found 2026-11-25):** in March 2000 Daum took 10% of E2Soft for ₩1 billion through the Hyundai–Daum fund [ETNEWS-ARCH] [DAUM-2000]; in April–May 2000 동원창투 (Dongwon Venture Capital) invested ₩500 million, and its president named the Acclaim contract, the Abalon merger and a joint venture in Japan as his reasons [DAILIES-2611]. In December 2000 E2Soft and 리드정보시스템 set up the game-server company E2네트 [ETNEWS-ARCH]; it offered game makers a ready multiplayer server with IPX support, ran *Mirror War* and was building the Colosseum server for Dispel [BIGKINDS-2612]. Abalon itself had been one of eight young studios founding a developers' association in February 1999, and announced Dispel on 1998-11-16 [ETNEWS-ARCH].
 
 ## Company track record (self-reported, 2001) — [E2-HIS]
 
@@ -70,3 +72,5 @@ If you were part of **Abalon**, **E2Soft**, or worked on the **Acclaim** deal �
 [DAUM-2000]: ../research/sources.md#daum-2000
 [DART-ZEUS]: ../research/sources.md#dart-zeus
 [GMECA-NEWS-2611]: ../research/sources.md#gmeca-news-2611
+[BIGKINDS-2612]: ../research/sources.md#bigkinds-2612
+[DREAM-WEB]: ../research/sources.md#dream-web

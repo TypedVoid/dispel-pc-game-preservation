@@ -31,7 +31,9 @@ Verified 2026-07-21 by reading the **Net Power 2001-11** disc scan ([item](https
 | PC Power Zine | PC파워진 | ❌ hunt elsewhere |
 | PC Champ | PC챔프 | ❌ |
 | V-Champ | V챔프 | ❌ |
-| Game Line / Game World | 게임라인 / 게임월드 | ❌ |
+| Game Line / Game World | 게임라인 / 게임월드 | ❌ (one issue of *Game Line*, no. 54 of 2001, is scanned: console games, no Dispel [GAMELINE-2612]) |
+
+**Added 2026-12-23:** the discs of PC Power Zine and V-Champ, and those of PC Player, How PC, PC Sarang, PC Line and hello PC, are in the National Library of Korea — see [below](#the-national-library-of-korea-has-the-discs-no-archive-holds-found-2026-12-23) [NLK-DISCS-2612].
 
 Documented Dispel magazine coverage already found: **PC Champ 2/1999** and **PC Power Zine 6/2000** (per Namuwiki — [NAMU](sources.md#namu)) — those issues' discs are worth locating too.
 
@@ -43,6 +45,13 @@ The dumps are stored as **raw CloneCD / Alcohol / BIN-CUE images** (`.img+.ccd`,
 2. **Read the per-disc scan images** — each item bundles PNG/JPG scans of the disc labels/booklets that print the demo list. Only a few 2001-era issues have scans (GamePia **No.71**=2001-09, **No.64**=2001-02), so this alone can't cover the decisive Oct/Nov discs.
 3. **Ask the uploader** (see above) — fastest if they answer.
 4. **Targeted download + mount** of a specific issue once steps 1–2 flag it — then scan the mounted filesystem and record checksums. Heavy (~500–650 MB/disc) — a last step, not a blind bulk fetch.
+5. **Ask for every media type (2026-12-23)** [IA-MEDIATYPE-2612]. Many uploaders file discs as *data*, *texts* or *image*; a query with `mediatype:software` does not see them.
+6. **Look for somebody's list first.** A fan-made file index [RO-DISCS-2612], a photograph of the printed disc or a museum's page [CEE-LABELS-2612] answers in minutes what the discs answer in hours.
+7. **An image "without ISO 9660" may only be packed.** Look at its first bytes: `DAA` is a PowerISO file, which [`iso_tree_walk.py`](../tools/iso_tree_walk.py) reads since 2026-12-23 [PCMASTER-GR].
+8. **Take the whole list and subtract (2026-12-23)** [SW-GAP-2612]. The scrape interface gives every software item with an ISO image in some ten minutes; what we and DiscMaster have read is subtracted by identifier (DiscMaster writes them in lower case). Guessing titles misses every language one does not think of.
+9. **No silent limit (2026-12-23)** [IA-CAP-2612]. Six of our sweeps read the first 10 or 12 files of an item and called the item read. A program that leaves files out has to print how many and which.
+10. **Names in the disc's own alphabet (2026-12-23)** [IA-CAP-2612]. Without Joliet a Korean or Chinese disc shows its names in Latin letters: look for `µð½ºÆç` (디스펠) and `Éñ¹í` (神鬼) as well ([keywords](keywords.md)).
+11. **Read the magazine, not the disc (2026-12-24)** [MAGTEXT-2612] [MAGSITES-2612]. Many magazines print the contents of their disc, and some keep a catalogue of all discs on their website. Where the scans have recognised text, four years of discs take an afternoon, and the missing discs are covered as well.
 
 > ⚠️ A full disc image is **many hundred MB of binary**. Step 1 avoids that for triage; only step 4 downloads a whole disc, and only for a flagged issue.
 
@@ -73,13 +82,49 @@ Scanned the ISO9660 directory tree of **16 disc images** covering **every PCGM +
 - ~~Action: ask the archive's curator to surface PC파워진/게임챔프 2001 cover-CDs~~ *(deprioritized 2026-08-05 per the owner — scene already covered it).*
 - **Corpus census 2026-08-29** [KGMA] [SWEEP-2608]: 84 locally hosted issues, **no ingest since 2026-04-13**; the Gamemeca-side index is exactly pcchamp / gamechamp / netpower. Queries for a Dispel 체험판/데모/시연판 on any cover CD return **nothing** ⇒ for the indexed print record, the answer to "did a Korean cover CD ever carry the game or a demo" is **no** — only patches (넷파워 2000-07, PC파워진 2000-08) and the 1999-09 video. A full-game covermount, if one existed, was on a magazine KGMA does not index (PC플레이어, 게임피아 1999–2002, PC게임매거진 2000–02, 컴퓨터게임).
 
+## The National Library of Korea has the discs no archive holds (found 2026-12-23)
+
+The library's catalogue lists the cover CDs of ten magazines one by one — 313 discs for the issues of 2000-06 → 2002-03, 66 of them for the half-year after the demo was listed [NLK-DISCS-2612]. They are used in its Digital Library in Seoul on request. Six of the magazines are a corpus nobody has read for Dispel. **First to ask for — these 44 discs:**
+
+| Magazine · call number | 2001-10 | 2001-11 | 2001-12 | 2002-01 | 2002-02 | 2002-03 |
+|---|---|---|---|---|---|---|
+| **PC Player** · `OB691.15-13-` | 2001(10.1), (10.2) | 2001(11.1), (11.2) | 2001(12.1), (12.2) — catalogued under `OB691.15-3-` | 2002(1) | 2002(2.1), (2.2) | 2002(3.1), (3.2) |
+| **V Champ** · `OB691.1505-4-` | 2001(10.1), (10.2) | 2001(11.1), (11.2) | 2001(12.1), (12.2) | 2002(1.1), (1.2) | 2002(2.1), (2.2), (2.3) | 2002(3) |
+| **How PC** · `OB004-1-` | 2001(10) | 2001(11) | 2001(12) | 2002(1) | 2002(2) | 2002(3) |
+| **PC Sarang** · `OB005-14-` | 2001(10) | — | 2001(12.1), (12.2) | 2002(1) | 2002(2) | 2002(3.1), (3.2) |
+| **PC Line** · `OB028.605-1-` | 2001(10) | 2001(11) | 2001(12) | — | 2002(2) | 2002(3) |
+| **hello PC** · `OB005.43-19-` | 2001(10) | — | — | 2002(1) | 2002(2) | — |
+
+The full call number adds the issue to the stem, and nearly always `=2`, as in `OB691.15-13-2001(11.1)=2`. The October issues went on sale about the days the demo was listed (PC Player on 20 September); the November issues are the first that could follow it.
+
+**Second:** Net Power 2000-07, `OB691.15-36-2000(7.1)`, `(7.2)`, `(7.3)` — its cover promises the latest Dispel patch, in the weeks of the lost 1.22 and 1.23. **Third:** the same six magazines, issues 2000-06 → 2001-09 (151 discs), because the demo may be older than its listing [E2-RELAUNCH]; and PC Game Magazine 2001-09, `OB691.1505-3-2001(9)`, the one issue the Internet Archive's run lacks.
+
+**What to look for** — the file list of each disc is enough (folder windows or a `dir /s` listing): `Dispel_Eng…`, `demo0001…`, `Droiyan2Eng…`, `MirrorWar…`, `Patch12…`, 디스펠, 콜로세움, 이투소프트, E2Soft, and any single installer of about 349 MB. **Odds:** unknown. The demo was made for export, and the disc guides of PC파워진 for the same months list no Dispel [KGMA].
+
 ## Status
 
 - [x] Corpus identified; Net Power ruled out; PCGM/GamePia flagged as priority.
 - [x] **2000 patch carriers pinned to two discs** (넷파워 2000-07 · PC파워진 2000-08 CD2 `\Patch\Patch131.exe`) — 2026-09-14; the three "carrier" ads struck.
 - [x] 61 further KR magazine-disc images on IA read remotely — clean (2026-08-29) [IA-SWEEP-2608].
 - [ ] Triage PCGM/GamePia per-disc scans for a printed **디스펠** demo entry.
+- [ ] ⭐ **The National Library's discs (found 2026-12-23)** [NLK-DISCS-2612]: 44 discs of six unread magazines first, then Net Power 2000-07 — a written question or a visit in Seoul ([manual-tasks](manual-tasks.md) 1.11).
 - [ ] Email IA user mirubackup1 (P4).
+- [x] **Discs kept packed on the Internet Archive (gap found 2026-12-22, closed for dated cover discs 2026-12-23)** [IA-PACKED-2612]: an image inside a ZIP, RAR or 7z file shows only its own name in the site's listing, and our sweeps had counted such discs as read. The dated cover discs of 1998-11 → 2004-06 have been opened since: no Dispel. Undated groups ~~are left~~ followed on 2026-12-24, with the 7z files whose disc the site's listing had hidden: 267 more images, no Dispel; the entry keeps the figures.
+- [x] **DiscMaster's file index asked by name, size and content (2026-12-22)** [DISCMASTER-2612] — no Dispel on any disc it holds; 34 of 35 control names found. Ask it again every quarter: it keeps growing.
+- [x] **Hungarian game magazines, 2001-06 → 2005-12 (2026-12-23)** [HU-DISCS-2612]: 544 images, 833,502 paths — no Dispel. Open: the same uploader's general computer magazines, about 635 images of 2000–2005.
+- [x] **Other discs filed as something else than software** [IA-MEDIATYPE-2612]: 267 chosen items, 395 of 1147 images read, and 85 more from a short list, among them *Game.EXE* complete for 2000–2005; the rest (Spanish discs of the 1990s, collections of modern games, music) left out on purpose — no Dispel.
+- [x] **Turkish magazine discs (2026-12-23)** [TR-DISCS-2612] [LEVEL-TR-2612]: 59 discs of the game magazines and 345 of the computer magazines read file by file — no Dispel.
+- [ ] **Software items our queries never named (2026-12-23)** [SW-GAP-2612]: the whole list, 183,331 software items with an ISO image, minus what we or DiscMaster have read, leaves about 2,500 that look like magazine discs. 825 of them read, the game magazines of 2000–2005 first: 1163 images, 1,522,579 paths — no Dispel. Open: some 700 discs of general computer magazines and utilities, and items without an `.iso`.
+- [ ] **Items of which we had read only the first 10 or 12 discs (2026-12-23)** [IA-CAP-2612]: 9,674 images and 15,552 packed archives in 310 items were left, more than half of them in the sets of a Chinese group of collectors. Read since: 2489 discs, 4,965,154 paths, those of game and computer magazines first — no Dispel.
+- [ ] **Discs without an ISO image (2026-12-24)** [IA-NOISO-2612]: packed or kept as `.bin`, `.nrg`, `.mdf`, `.iso.gz`. 157 images and 849 file trees read, no Dispel. Left: the later years of the Portuguese runs (*BGamer*, *Mega Score*, *PCGuia*, *Exame Informática*) and undated compilations.
+- [ ] **Items lost by unsorted result pages (2026-12-24)** [IA-PAGING-2612]: 2,863 of 20 MB and more in six sweeps, Korean ones first. 884 images read, no Dispel.
+- [ ] **Redump packs (2026-12-24)** [REDUMP-PACKS-2612]: some 3,547 magazine and demo discs in 45 packs. 233 discs of 2000–2005 read in the open packs, no Dispel; 463 more need a login at the Internet Archive.
+- [ ] **July 2004 → December 2005 (2026-12-24)** [MAG0405-2612]: 482 images, 1,128,846 paths, no Dispel; the rest is being read.
+- [ ] **Whole disc sets under titles that say little (2026-12-24)** [DISC-SETS-2612]: 859 images read, no Dispel, among them *Bug* (Croatia) and *Moj mikro* (Slovenia) without a gap for the years that matter. 26,162 items that could hold the demo by size and date are left; the reading goes on.
+- [ ] **Lists that break off (2026-12-24)** [SHORT-LISTS-2612]: a list counts as read only if its files add up to 84% of the image. 65 images of the newer sweeps read again, no Dispel; 3,993 of the older sweeps are being checked, 75 done.
+- [ ] **Not filed as software, asked the other way round (2026-12-24)** [IA-MEDIATYPE-2612]: 8,480 items could hold the demo by size and date; the magazine discs among them are being read, 359 images so far, and 85 packed discs besides, no Dispel.
+- [ ] **Brazil (2026-12-24)** [DATASSETTE-2612]: 484 discs of the archive Datassette, 785,104 paths, no Dispel.
+- [ ] **A collector's index outside the archives**: KultCDs, more than 8,000 discs, many German [KULTCDS-2612] — one question, the owner's decision ([manual-tasks](manual-tasks.md) 1.27).
 - ~~Locate PC파워진 / PC챔프 2001–2002 issues~~ *(deprioritized 2026-08-05 per the owner)*.
 
 > **PC파워진 cover discs after the demo upload — read 2026-10-08** [KGMA]: the disc guides of the 2001-10, 2001-11, 2001-12, 2002-01 and 2002-02 issues (full games Jagged Alliance 2 UB / Heroes III SoD / 임진록 2 / 신조협려 / Ys II; bonus discs with patches, utilities, online clients and a few demos) list **no Dispel item and no English demo**. The December 2001 disc does carry **E2Soft's Korean Excalibug trial** (`CD\DEMO\SETUP.EXE`) — the distributor did use this channel for its own demos. The 2001-09 issue went to press before the 2001-09-25 upload.
@@ -89,3 +134,27 @@ Scanned the ISO9660 directory tree of **16 disc images** covering **every PCGM +
 [SWEEP-2608]: sources.md#sweep-2608
 [LOG]: sources.md#log
 [IA-SWEEP-2608]: sources.md#ia-sweep-2608
+[IA-PACKED-2612]: sources.md#ia-packed-2612
+[DISCMASTER-2612]: sources.md#discmaster-2612
+[KULTCDS-2612]: sources.md#kultcds-2612
+[NLK-DISCS-2612]: sources.md#nlk-discs-2612
+[E2-RELAUNCH]: sources.md#e2-relaunch
+[IA-MEDIATYPE-2612]: sources.md#ia-mediatype-2612
+[HU-DISCS-2612]: sources.md#hu-discs-2612
+[RO-DISCS-2612]: sources.md#ro-discs-2612
+[CEE-LABELS-2612]: sources.md#cee-labels-2612
+[PCMASTER-GR]: sources.md#pcmaster-gr
+[TR-DISCS-2612]: sources.md#tr-discs-2612
+[LEVEL-TR-2612]: sources.md#level-tr-2612
+[SW-GAP-2612]: sources.md#sw-gap-2612
+[IA-CAP-2612]: sources.md#ia-cap-2612
+[IA-NOISO-2612]: sources.md#ia-noiso-2612
+[IA-PAGING-2612]: sources.md#ia-paging-2612
+[DATASSETTE-2612]: sources.md#datassette-2612
+[REDUMP-PACKS-2612]: sources.md#redump-packs-2612
+[MAG0405-2612]: sources.md#mag0405-2612
+[MAGTEXT-2612]: sources.md#magtext-2612
+[MAGSITES-2612]: sources.md#magsites-2612
+[DISC-SETS-2612]: sources.md#disc-sets-2612
+[SHORT-LISTS-2612]: sources.md#short-lists-2612
+[GAMELINE-2612]: sources.md#gameline-2612

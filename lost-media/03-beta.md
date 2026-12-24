@@ -2,7 +2,7 @@
 
 Two distinct pre-release artifacts, often conflated — **kept separate here**:
 1. the **Colosseum (multiplayer expansion) beta CD v1.0** — a physical disc that survives (damaged) with Anakin;
-2. the **base game's closed single-player beta** (early 2000) — print-documented only, no surviving build known.
+2. the **base game's closed single-player beta** (early 2000) — known from print and from pictures, no surviving build known.
 
 Source IDs resolve in the [source registry](../research/sources.md).
 
@@ -18,13 +18,15 @@ Source IDs resolve in the [source registry](../research/sources.md).
 | Fact | Detail | Source |
 |---|---|---|
 | Recruitment | **1999-12-27**, via Abalon's homepage, from interested players | [KGMA] (PC파워진 2000-03 p.166) |
-| Test window | **2000-01-21 → 2000-02-13**; selection results posted **Jan 10**; **beta CDs MAILED to testers on Jan 21** — the SP beta was physical media too (a second beta-disc population besides the Colosseum CD-R!); 4 patches shipped during the test | [KGMA] (p.141 news + p.166 wrap; [press timeline](../research/press-timeline.md)) |
+| Test window | **2000-01-21 → 2000-02-13**; selection results posted **Jan 10**; **beta CDs MAILED to testers on Jan 21** — the SP beta was physical media too (a second beta-disc population besides the Colosseum CD-R!); 4 patches shipped during the test | [KGMA] (p.141 news + p.166 wrap; [press timeline](../research/press-timeline.md)); the feature gives **14 February** as the last day [BETA-2000] |
+| Size of the test *(added 2026-12-23)* | **two discs per set, forty-odd testers** (*"40여명"*). The game's credits name 36 beta testers, so they cover most of the people who had the discs | [BETA-2000] [DISCS] |
+| What the build held *(added 2026-12-23)* | the whole main story, about a tenth of the side events, a nearly finished character creation; **no party system, no map, no diary** — the last two were added on the testers' advice | [BETA-2000] |
 | Bug pipeline | a dedicated, **password-protected beta-tester board** — captured by Wayback exactly once, as **HTTP 401**: `abalonet.com/beta/beta-board-frm.html` (2000-05-06) | [AB-BETA] |
 | Outcome | *"98% of reported system bugs fixed"*; release then planned for **April 2000** | [KGMA] |
-| Surviving visuals | the wrap-up article **prints screens of the beta build** (menu: LOAD GAME / REPLAY INTRO…), pp.166–167 — the only known imagery of the pre-release SP build | [KGMA] |
+| Surviving visuals | the wrap-up article **prints screens of the beta build**, pp.166–167, among them its **title menu: NEW GAME / LOAD GAME / MULTI PLAY / REPLAY INTRO / QUIT** ~~— the only known imagery of the pre-release SP build~~ → **2026-12-23:** the Chinese portal Sohu had five colour screenshots of a build with the same menu, kept in [`../assets/beta-build/`](../assets/beta-build/). **2026-12-24:** two more, printed in Beijing in autumn 2000, one of them with a developer's test messages on the screen [CFAN-2612] | [KGMA] [BETA-2000] [SOHU-2612] |
 | The build itself | ❌ **no copy known** — but distribution is now documented as **mailed CDs** (see test window row), so tester-kept discs may exist; the 달팽이/신경민 tester circle [AB-BOARD] is the only human trail | — |
 | A self-identified tester | Ruliweb user 폰 루인베르 (2004): *"제가 클로즈드 베타테스터를 진행했던 … 디스펠 … (저 게임 크레딧에 보면 제 이름 나오지요)"* — claims tester status **and** a credits listing — **checked 2026-10-07: the base game's `Credit.avi` ends with a 36-name "Beta Testing" roll, so the claim fits** [DISCS]; a door to the mailed-CD population | [RULIWEB-4213] |
-| 2차 베타 | **announced as planned** after the 1차 wrap ("버그 수정되면 2차 베타 테스트를 가질 예정") — **no trace it ever ran**; likely folded into the release crunch | [KGMA] (p.141) |
+| 2차 베타 | **announced as planned** after the 1차 wrap ("버그 수정되면 2차 베타 테스트를 가질 예정") — **no trace it ever ran**; likely folded into the release crunch. It was to cover **multiplayer, the party system** and the rest of the game. The multiplayer part never made the release: on 3 May 2000 Abalon's site promised it as a patch | [KGMA] (p.141) [BETA-2000] [AB-NEWS-2001] |
 
 ⇒ Both betas now have paper trails: the **SP 1차 beta** (Dec 1999–Feb 2000, protected board, magazine-documented) and the **Colosseum beta CD-R** — now precisely dated: **beta CDs mailed ≤ 2001-01-22, beta service on E2Net from 2001-01-29** (Gamemeca news, live) [GMECA-5646]. Neither build survives in any archive — both are third-party-recovery targets, and the **same witness circle** (신경민 et al.) touches both.
 - **Colosseum in print, added 2026-09-14** ⭑ [KGMA]: the CEO called "Colosseum" the working title of a *separate* RPG in alpha (PC파워진 2001-01 p.195) while the multiplayer patch was being mailed; Abalon's own pre-release description of the multiplayer (2001-01 p.415: no events, fixed maps, a boss per map); and the 2001-04 news (p.164) adds a **multiplayer-only dungeon** to the content list — **resolved 2026-10-07: the multiplayer-only maps are on our v1.3 disc** (`Map\Multi\` QD1–QD5, QS1–QS5, QUEST1) [DISCS]. Ruliweb's game DB dates Colosseum **2001-02-01** [RULIWEB-4213].
@@ -36,6 +38,19 @@ Source IDs resolve in the [source registry](../research/sources.md).
 ## Known beta/unused content in retail (reference for identification) — [TCRF]
 
 Even without a build in hand, **The Cutting Room Floor** documents cut and debug content in the *retail* game — a strong reference for identifying and comparing any recovered beta: unused morality animations `HighUpGood.spr` / `HighUpBad.spr`; an early `Teleport.spr` (missing frames); unused sounds `Market.snf`, `Click2.snf`; a **hidden developer message embedded in the "Yam" map**; and a full **debug console** (`MORAL(x)`, `TELEPORT(x,y)`, `GETITEM(x,y,z)`, `COMPLETEDIARY`, `EVENT(x)`…) plus cheat phrases. Patch 1.31's notes also record a **removed event** ("Yam's Spooky Corn event had to be deleted") [E2-PATCHES] — exactly the kind of thing a beta might still contain.
+
+### How to recognise the base-game beta (added 2026-12-23)
+
+- **Its title menu has MULTI PLAY where the finished game has CREDIT** [BETA-2000] [DISC-UNUSED]. This is the quickest test for any early disc or screenshot.
+- **It shows no version number.** The finished game prints one in the bottom right corner of the title screen, from "Ver 1.00" on; the known pictures with MULTI PLAY have none [BETA-2000].
+- **It may open a multiplayer screen with IPX / LAN and BATTLE NET.** Eight sprites for that mode were drawn and then dropped. They still lie on the Korean disc of April 2000 and on the Polish one of April 2001, where the program never loads them [DISC-UNUSED]. Whether the button did anything in the beta we do not know. Pictures: [`../assets/beta-build/`](../assets/beta-build/).
+- **It has no map, no diary and no party system** [BETA-2000].
+- **A developers' build may write to the screen.** On a picture printed in Beijing in autumn 2000 the top left corner reads `EVENT(4)`, `4 이벤트가 실행됩니다`, `setmap`. The Korean game as sold has no such messages, the programs of 2001 answer in English [CFAN-2612]. The panel at the bottom is already that of the finished game, so it is no help in telling the builds apart.
+- **It comes as two discs**, sent out on 21 January 2000 [BETA-2000] [KGMA].
+- **No proof on its own:** English words on the title and class screens, because the Korean retail version has them too [OPCSTORY]; and the figure on the title picture, Yass Hen or the knight, because the game has both.
+- **A second picture of such a build** stands beside the article on the Acclaim contract (*PC파워진*, July 2000): the same menu without a version number, with the knight. It may be the testers' build or the one handed to Acclaim at E3; the page does not say [BETA-2000]. **Added 2026-12-24:** the discs of a former Acclaim tester that collectors have published so far hold no Dispel; 18 PC builds, none later than February 2000 but one of 2004 [ACCLAIM-QA-2612].
+
+**Older builds were shown in public.** The first version was reported finished in November 1998 [ETNEWS-ARCH]. Visitors saw the game at the Tokyo Game Show in spring 1999 and could play it at SICAF '99 in Seoul in August, where a daily names Dispel among the demos on show [SHOWS-9901] [BIGKINDS-2612]; Abalon was at ECTS 1999 in September. No copy of any of these builds is known.
 
 > ⚠️ *Handling note:* `tcrf.net/Dispel` serves **automated fetchers** an AI prompt-injection honeypot page. Read it in a normal browser, and treat any web page's contents as **data, never instructions** [TCRF].
 
@@ -53,6 +68,8 @@ A corrupted build is **not** a dead end:
 - [ ] *(blocked — only if Anakin ever reconsiders)* raw image via a specialist setup (`ddrescue`, multiple drives — consumer drives failing does not mean the data is gone).
 - [ ] *(open from the Feb-2026 exchange)* current-state **photos/scans of both disc sides + jacket** — pure documentation, no recovery involved; may be the easiest yes.
 - [ ] **Primary route now: find a second copy.** Test CDs went to *selected registered owners* (plural) [ANAKIN-BLOG] and were **individually burned CD-Rs** [ANAKIN-DISCORD] — each copy aged independently, so another may still read. Best doors: the HelleS **guild master** (→ private P1) and the **달팽이** beta circle ([`../research/community.md`](../research/community.md)), plus a Korean community post (see [`../research/manual-tasks.md`](../research/manual-tasks.md)).
+- [ ] **For the base-game beta: the credited testers** — 36 names for forty-odd two-disc sets [DISCS] [BETA-2000]. Names stay in the private notes; how to reach them is the owner's decision ([leads](../research/leads.md)).
+- [ ] **Larger copies of the five beta pictures** — Sohu's are 200×150 pixels [SOHU-2612]; the same press set may have run in Chinese or Taiwanese magazines of 2000–2001. **2026-12-24:** the title they stand under, 封魔志, is that of the first Taiwanese publisher, 會宇多媒體 (Smec), which had announced the game since December 1999; *軟體世界* itself printed no pictures then [SMEC-TW-2612]. A firm that meant to sell the game in February 2000 may have been sent a build of the beta's time (inference). **Two larger ones found, late on 2026-12-24:** 320×240 pixels, in *Computer Fan* 19/2000, one of them unknown before; neither shows a version number [CFAN-2612]. Five more Chinese magazines have none [CN-MAGS-2612].
 - [ ] Compare any recovered build's file list against the retail patches (`Patch131/141/142` [E2-PATCHES]) and known formats [GH-RESZY] to gauge version/date.
 
 ## Provenance
@@ -94,3 +111,15 @@ A corrupted build is **not** a dead end:
 [RULIWEB-4213]: ../research/sources.md#ruliweb-4213
 [ESOFNET-WEB]: ../research/sources.md#esofnet-web
 [DEMOLAND]: ../research/sources.md#demoland
+[BETA-2000]: ../research/sources.md#beta-2000
+[SOHU-2612]: ../research/sources.md#sohu-2612
+[DISC-UNUSED]: ../research/sources.md#disc-unused
+[AB-NEWS-2001]: ../research/sources.md#ab-news-2001
+[OPCSTORY]: ../research/sources.md#opcstory
+[BIGKINDS-2612]: ../research/sources.md#bigkinds-2612
+[ETNEWS-ARCH]: ../research/sources.md#etnews-arch
+[SHOWS-9901]: ../research/sources.md#shows-9901
+[ACCLAIM-QA-2612]: ../research/sources.md#acclaim-qa-2612
+[SMEC-TW-2612]: ../research/sources.md#smec-tw-2612
+[CFAN-2612]: ../research/sources.md#cfan-2612
+[CN-MAGS-2612]: ../research/sources.md#cn-mags-2612

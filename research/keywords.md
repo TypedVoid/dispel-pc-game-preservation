@@ -8,11 +8,17 @@ Every name, alias, filename and encoding used to hunt Dispel's lost media — in
 |---|---|---|---|
 | Korea | **디스펠** | EUC-KR `%B5%F0%BD%BA%C6%E7` · UTF-8 `%EB%94%94%EC%8A%A4%ED%8E%A0` | [E2-SITE] |
 | West | **Dispel** (PL/ES boxes use the same name) | — | [IA-DPL] [DOBLAJE-ES] |
-| Russia | **Чернокнижник** — search variants, not attested in print: the original title transliterated, **Диспел**, and the Russian title in Latin letters as file or folder names, `Chernoknizhnik` / `Chernoknijnik` | UTF-8 `%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BA%D0%BD%D0%B8%D0%B6%D0%BD%D0%B8%D0%BA` · CP1251 `%D7%E5%F0%ED%EE%EA%ED%E8%E6%ED%E8%EA` | [OG-RU] |
+| Russia | **Чернокнижник** — search variants, not attested in print: the original title transliterated, **Диспел**, and the Russian title in Latin letters as file or folder names, `Chernoknizhnik` / `Chernoknijnik` — **attested 2026-12-22:** `Chernoknizhnik` is a folder on the September 2001 *Игромания* disc (its pictures are spelled `chernoknozhnik.jpg`) [IGROMANIA-0109]. Compilation with the game: **«Новогодний боекомплект» RPG**, 2002 [INFOREG-RU] | UTF-8 `%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BA%D0%BD%D0%B8%D0%B6%D0%BD%D0%B8%D0%BA` · CP1251 `%D7%E5%F0%ED%EE%EA%ED%E8%E6%ED%E8%EA` | [OG-RU] |
 | Taiwan | **神鬼戰將** | **Big5 `%AF%AB%B0%AD%BE%D4%B1N`** (era sites!) · UTF-8 `%E7%A5%9E%E9%AC%BC%E6%88%B0%E5%B0%87` | [BAHA] |
-| Taiwan (pre-release) | **封魔志** | Big5 `%AB%CA%C5%5D%A7%D3` | [SWM] |
-| China (simplified) | **神鬼战将** | GBK `%C9%F1%B9%ED%D5%BD%BD%AB` | [CANG-247] |
+| Taiwan (pre-release) | **封魔誌** in print, 2000; **封魔志** on the web. Its publisher then: **會宇多媒體** / Smec, shop 遊戲貘 (`smec.com.tw`, `gamemall.com.tw`) | 封魔誌: Big5 `%AB%CA%C5%5D%BB%78` · UTF-8 `%E5%B0%81%E9%AD%94%E8%AA%8C`; 封魔志: Big5 `%AB%CA%C5%5D%A7%D3` | [SMEC-TW-2612] [SWM] |
+| China (simplified) | **神鬼战将** | GBK `%C9%F1%B9%ED%D5%BD%BD%AB` | [CANG-247]; in print since September 2001 [DNB-2001] |
+| China, before release | **封魔志** (the same characters as in Taiwan) | GBK `%B7%E2%C4%A7%D6%BE` | [SOHU-2612] |
+| Korea, register of programs | **S-2000-004889** (디스펠, 2000-07-24) | — | [KR-PROGREG-2612] |
 | Japan (press only) | ディスペル | UTF-8 `%E3%83%87%E3%82%A3%E3%82%B9%E3%83%9A%E3%83%AB` | *(no JP release [LOG])* |
+
+**Look-alikes, none of them ours:** the characters 封魔 also stand in 刀剑封魔录 (*Blade & Sword*), 東方封魔録 (*Touhou 2*) and 神剑封魔 (*Zeliard*); search for the full 封魔志 [IA-CAP-2612]. In the games magazines also 封魔传奇 (*Beyond the Beyond*), 封魔球 and 封魔阵 [CN-MAGS-2612].
+
+**E2Soft's other games in China (2026-12-24)** [JJSOFT-2612]: *Mirror War* 魔界争霸：镜子战争, also 镜子之战 (on old discs `Ä§½çÕù°Ô`, `¾µ×ÓÕ½Õù`), agent 北京捷径电脑公司 (`½Ý¾¶`); *Droiyan 2* 银河风暴 II (`ÒøºÓ·ç±©`); *Droiyan Online* 决战. A trial version is 体验版 or 试玩版.
 
 ## 2. Colosseum & pre-release builds
 
@@ -24,6 +30,7 @@ Every name, alias, filename and encoding used to hunt Dispel's lost media — in
 | **DISPEL COLOSSEUM SINGLE EDITION** | — | printed on the PL CD1 installer background (a bitmap, 2001-03-09) — the Polish edition's own label [DISCS] |
 | **PC World Komputer 15 Lat** · PCWK CD J/2001 | — | the Polish edition's carrier: the jubilee special issue under its own title (IDG's order form, 25.00 zł) and the marking on its discs [PCW-FTP] [DISCS] |
 | 데모버젼 / 체험판 / 영문 데모 | `%B5%A5%B8%F0%B9%F6%C1%AF` / `%C3%BC%C7%E8%C6%C7` / `%BF%B5%B9%AE%20%B5%A5%B8%F0` | era demo terminology (데모버젼 = E2Soft's own listing wording [E2-LIST-0202]) |
+| **MULTI PLAY** · IPX / LAN · BATTLE NET · EXIT MULTI PLAYER; files `MULTI.SPR`, `MBack.spr`, `SelectGameBG.spr`, `CreateGameBG.spr` | — | marks of the base game's lost beta of early 2000: menu words and the unused files of its multiplayer mode [BETA-2000] [DISC-UNUSED] |
 
 ## 3. Companies & infrastructure
 
@@ -65,7 +72,13 @@ ftp.gamemeca.com/gamemovie/   (movie-storage FTP, scheme {gd-id}_{fname}, e.g. g
 
 **Mirrors kept E2Soft’s storage names:** 하나포스 posted the Korean Mirror War demo as `demo00014_MirrorWarDemo.exe` (2001-09-27) [HANAFOS-PDS-2611] — search the English demos with the `demoNNNNN_` prefix as well as without it.
 
-**Homonyms (2026-11-25):** two modern Steam games are called *Dispel* / *DISPEL* (apps 2629410 and 4223220), both with Steam demos — exclude `steampowered` / `steamdb` hits when searching for "Dispel demo" [DELTA-2611B].
+**The Mirror War demo under its English name (2026-12-23):** the Korean library 보물섬 listed it as `거울전쟁(Evil Force)` in November 2000 [FTP-LIB-2612] — add `Evil Force` and `Evilforce` when looking for the family's demos.
+
+**Korean magazine discs in library catalogues (2026-12-23):** the National Library files them under Latin titles — `PC player`, `V champ`, `PC power zine`, `Net power`, `PC game magazine`, `How PC`, `PC line`, `hello PC`, `Gamepia` — in the category 멀티미디어; the Korean names do not always find them (파워진: no hit) [NLK-DISCS-2612].
+
+**A Korean member CD (2026-12-24):** the portal Shareware Korea (쉐어웨어 코리아, company 아이누리) posted a monthly disc to its club 소프트클럽 — on the markets it would be called `아이누리 패밀리 CD`, `소프트클럽 CD` or `쉐어웨어 코리아 회원 CD`. The issues known to us hold no Dispel [INURI-2612].
+
+**Homonyms (2026-11-25):** two modern Steam games are called *Dispel* / *DISPEL* (apps 2629410 and 4223220), both with Steam demos — exclude `steampowered` / `steamdb` hits when searching for "Dispel demo" [DELTA-2611B]. **2026-12-23:** *Dispel* was also an English–Slovene dictionary program for the ZX Spectrum (1984) — Yugoslav computer magazines of the 1980s name it, not our game [IA-FTS-2612].
 
 ## 6. Official English lore vocabulary — alert keys ⚠
 
@@ -73,11 +86,16 @@ Any web hit on these = near-certain lead (they exist **only** on E2Soft's archiv
 
 ```
 DEAMONLON  DAEMONLON  DAEMONON  NAHASHI  AESH  YAMM  YAEM  SHEREG  DMAN
+史瑞格 (Shereg)  亚须 (Aesh)  亚姆 (Yam)  迪门大陆 (DMAN)  梵地岗  皮亚屈  海拉斯 (Haras)
+法拉 (Vara)  努玛 (Numa)  荷隆 (Halom)  盖高多 (Galgadol)  罗宁 哥斯 (Ronin Galluc)  卡斯拉 亚须 (Kasra Aesh)  费德列克 (Fredric)  亚斯 (Yas)
+雪瑞葛 (Shereg)  艾锡 (Aesh)  耶安 (Yam)  曼大陆 (DMAN)  教皇厅  卡卡石
 ADON  SHEM  Haras  Piachi
 "Shyas Hearon"  "Unkus Toom"  "Hera Toom"  "Haren Galluc"  "Jin Monan"
 "Hak Millian"  "Bandal Pronto"  "Parchen Mute"  "Fredric Aesh"  "Kasra Aesh"
 "Ronin Galluc"  "Yass Hen"  "Razkel"  "Yabo Yamm"  "Abell Yamm"  "Verukus Yam"
 ```
+
+The Chinese names come from two translations: the first two lines are the released game's, from Sina's walkthrough [CN-WEB-2612]; the third is the 封魔志 version's, from Sohu's preview [SOHU-2612]. **On old discs** without Unicode names the titles appear in Latin letters: 디스펠 `µð½ºÆç`, 콜로세움 `ÄÝ·Î¼¼¿ò`, 神鬼战将 `Éñ¹íÕ½½«` (GBK), 封魔志 `·âÄ§Ö¾` (GBK), Чернокнижник `×åðíîêíèæíèê` (Windows-1251) [IA-CAP-2612].
 
 **Second family — the in-game spellings** (read out of the retail data 2026-08-06 [GAMEDATA]). These are *not* zero-hit terms: they can legitimately appear in fan walkthroughs, so treat a hit as a lead only with context. Use them for **file/string grepping** and for verifying a candidate build:
 
@@ -89,6 +107,7 @@ Bandal Frondo  Beron Sron  Bercuss Yam  Ivan Shen  Arob Sennu  Abel Yam
 > **Note on ADON**: the pre-release/marketing hero name only — the shipped game lets the player name the hero, and the string is absent from retail data [GAMEDATA]. So `ADON` inside a build = **pre-release material**.
 
 **English-data alert keys (2026-10-07)** [STOREDB-EN]: lines of the lost English shop and inn database, e.g. `"there is a room at 23GOLD"` · `"may the Goddess of Fortune be with you"` · `"haggling. OK. I'll deal at that price"` (all 105: [`../found-media/recovered/store-db-english-remnants.tsv`](../found-media/recovered/store-db-english-remnants.tsv)). A hit outside the TW/ES game files means the English data line. Extended 2026-10-08 with database fragments: `"owner of weapon shop"` · `"herb collector"` · `"Shereg King"` · `"minstrel"` ([`../found-media/recovered/english-data-remnants.tsv`](../found-media/recovered/english-data-remnants.tsv)).
+**Captions of the English press pictures (2026-12-24)** [GAMEMAD-2612] — a download page may have copied them into its description of the demo: `"41 magics"` · `"4 types include summon skeletons"` · `"party system with full AI"` · `"many fantastic places to explore"` · `"dazzling magic effects"` · `"over 80 armors and weapons"` · `"over 15 town"` · `"skill learning system"` · `"detailed game graphic"`. And the subtitle, which a demo may be filed under without the word *Dispel*: `"Lord of Darkness"` (in print in Korea in 1999 [KGMA], on a Taiwanese site from 2000 [GAMEBASE-2612]). Two web searches and all the lists we have stored since September — file names of the discs read, lists of portals, 5 GB in all — have it only for other games.
 
 ## 7. Korean lore terms
 
@@ -146,3 +165,21 @@ Bandal Frondo  Beron Sron  Bercuss Yam  Ivan Shen  Arob Sennu  Abel Yam
 [KGPC-2611]: sources.md#kgpc-2611
 [DART-ZEUS]: sources.md#dart-zeus
 [PCW-FTP]: sources.md#pcw-ftp
+[IGROMANIA-0109]: sources.md#igromania-0109
+[INFOREG-RU]: sources.md#inforeg-ru
+[KR-PROGREG-2612]: sources.md#kr-progreg-2612
+[FTP-LIB-2612]: sources.md#ftp-lib-2612
+[NLK-DISCS-2612]: sources.md#nlk-discs-2612
+[SOHU-2612]: sources.md#sohu-2612
+[CN-WEB-2612]: sources.md#cn-web-2612
+[BETA-2000]: sources.md#beta-2000
+[DISC-UNUSED]: sources.md#disc-unused
+[IA-FTS-2612]: sources.md#ia-fts-2612
+[DNB-2001]: sources.md#dnb-2001
+[IA-CAP-2612]: sources.md#ia-cap-2612
+[INURI-2612]: sources.md#inuri-2612
+[SMEC-TW-2612]: sources.md#smec-tw-2612
+[GAMEBASE-2612]: sources.md#gamebase-2612
+[GAMEMAD-2612]: sources.md#gamemad-2612
+[CN-MAGS-2612]: sources.md#cn-mags-2612
+[JJSOFT-2612]: sources.md#jjsoft-2612

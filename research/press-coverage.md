@@ -8,7 +8,7 @@ Built from a **full-text sweep of the Korea Game Magazines Archive** (2026-08-05
 >
 > **Verified on the scans 2026-10-07:** every ⭑ row below was read on the full-resolution page JPEGs of the IA `gamechamp` mirror — all hold. Two wordings were corrected (1999-05 p.139, 2003-11 p.148) and new detail was added from the pages [KGMA]. The ⭑ now only marks where a row came from.
 
-> Non-Korean press: the game's only known Western *retail* coverage lanes are closed negatives ([dead-ends](dead-ends.md) — no Western release existed); Polish coverage (PC World Komputer covermount, jubilee trailer) is documented in [found-media](../found-media/full-game-releases.md) and deliberately not expanded here (owner's call, 2026-08-05). Taiwanese/Spanish/Russian print was never located; their traces are database/web-level [BAHA] [OG-RU].
+> Non-Korean press: the game's only known Western *retail* coverage lanes are closed negatives ([dead-ends](dead-ends.md) — no Western release existed); Polish coverage (PC World Komputer covermount, jubilee trailer) is documented in [found-media](../found-media/full-game-releases.md) and deliberately not expanded here (owner's call, 2026-08-05). ~~Taiwanese and Spanish print was never located; their traces are database/web-level~~ [BAHA] [OG-RU] → **corrected 2026-12-23:** Taiwanese print is on record since July — 軟體世界 of 2000–2001 with distributors' lists, T-Time's advertisements and the notice of the release in #150 [SWM] [CJK-OCR]; Spanish print is still not located. **Russian print, corrected 2026-12-22:** *Компьютерная газета* no. 31/2001 (review, [KG-REVIEW]); *Игромания* no. 9 (48), September 2001 — verdict **6.0** and three screenshots on its cover CD, advertisement on p. 31 [IGROMANIA-0109] [MOBY]; *Mega Game*, September 2001 — a review listed by MobyGames, not read by us [MOBY]; *Игромания*, February 2003 — the New Year set with the game [INFOREG-RU]. **Chinese web, added 2026-12-23:** Sohu's preview under the title 封魔志, archived on 2001-01-11, with five screenshots of a beta-era build [SOHU-2612]; Sina's two-page walkthrough of late 2001 [CN-WEB-2612]. **Chinese print, added 2026-12-23:** 电脑爱好者, autumn 2000 — a preview as 封魔志 [CJK-OCR]; the weekly 电脑报, No. 36/2001 — a preview as 神鬼战将 (Dispel) [DNB-2001]; 大众软件, 2000-01 → 2002-03 — nothing in the contents of 54 issues [POPSOFT-2612].
 
 ## PC파워진 / PC챔프 (the magazine renamed ~1999; KGMA slugs `pcchamp_YYYY_MM`)
 
@@ -29,7 +29,7 @@ The game's "home" magazine — from the first mention to the Colosseum review.
 | **1999-12** | 182, 415 | Reader-vote graphics news; reader letter "디스펠을 기다리는 게이머입니다" | <https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=1999_12&p=182> |
 | **2000-01** | 173, 220, 359–360, 393 | Gift-guide entry; game-awards note (missed 1999 release); **"디스펠 만들기" making-of column by 윤진영 — part 1**; release schedule | <https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=2000_1&p=359> |
 | **2000-02** | cover, 196–198, 342–346, 375 | Cover blurb; **big pre-release feature** ("RPG의 새로운 역사"); **making-of parts (scenario timing, system design)**; release list | <https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=2000_2&p=196> |
-| **2000-03** | cover, 112, 141, 166–168, **361** ⭑ | Cover; full-page ad; **news: 1차 베타 실시** (test ran 1/21–2/13; recruitment had opened 1999-12-27); **beta-test wrap-up feature 〈두 번째〉 with beta-build screens** (pp.166–167) + scenario piece; **p.361 ⭑: E2Soft-sponsored 삼국통일 map contest — retail Dispel/Droiyan 2 as prizes for ten winners, two months before release** | <https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=2000_3&p=166> |
+| **2000-03** | cover, 112, 141, 166–168, **361** ⭑ | Cover; full-page ad; **news: 1차 베타 실시** (test ran 1/21–2/13; recruitment had opened 1999-12-27); **beta-test wrap-up feature 〈두 번째〉 with beta-build screens** (pp.166–167; two discs, forty-odd testers, a title menu with MULTI PLAY [BETA-2000]) + scenario piece; **p.361 ⭑: E2Soft-sponsored 삼국통일 map contest — retail Dispel/Droiyan 2 as prizes for ten winners, two months before release** | <https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=2000_3&p=166> |
 | **2000-04** | 104, 170–172 | Ad; **series part 〈세 번째〉** ("흔들리지 않는 아성… 대박 1순위") + systems pages | <https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=2000_4&p=170> |
 | **2000-05** | 120, 345–346 | Ad (abalonet.com contact block); **news: 시사회 + "5월 개봉 박두"** with fresh screenshots & dialogue excerpts | <https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=2000_5&p=345> |
 | **2000-06** | 433–444 | **Release review + multi-page quest guide** (maps, missions incl. 야스헨/르와츠켈/화이트 드래곤 chapters) | <https://www.gamemeca.com/magazine/view.php?mgz=pcchamp&ym=2000_6&p=433> |
@@ -81,6 +81,45 @@ The game's "home" magazine — from the first mention to the Colosseum review.
 | PC게임매거진 2000-01 | 213 | Release-schedule table (1월 예정) | <https://koreagamemagazinesarchive.org/magazines/36/page/213> |
 | V챔프 1999-06 | 187 | Grant-selection news (11 titles incl. 디스펠) | <https://koreagamemagazinesarchive.org/magazines/17/page/187> |
 
+## Russian press (added 2026-12-24)
+
+| Issue | Page(s) | What | Link |
+|---|---|---|---|
+| ***Страна Игр* 14 (95), July 2001** | image n60 of 102 | full-page Russobit-M advertisement for «Чернокнижник»: Yass Hen, concept art, two screenshots, logos of Руссобит-М, Abalon Studio and E2 | <https://archive.org/details/Game_Land_2001-14-95> |
+| ***Страна Игр* 15 (96), August 2001** | image n44 of 101 | the same advertisement | <https://archive.org/details/Game_Land_2001-15-96> |
+| ***Навигатор Игрового Мира* 8 (51), August 2001** | about p. 101 | the same advertisement | <https://archive.org/details/GameWorldNavigator_2001-08-051> |
+| ***Mega Game* 8 (32), August 2001** | — | the same advertisement | <https://archive.org/details/MegaGame20010832> |
+| ***Mega Game* 9 (33), September 2001** | 88 | review [IA-FTS-2610] | <https://archive.org/details/MegaGame20010933> |
+| ***Игромания* 9 (48), September 2001** | 31 | advertisement; review, 6.0 [IGROMANIA-0109] | — |
+| ***Игромания* 2 (65), February 2003** | — | the New Year set «Златогорье» + «Zак» + «Чернокнижник» [INFOREG-RU] | — |
+
+None of them speaks of a demo. The web review in *Компьютерная газета* no. 31/2001 is in [KG-REVIEW]. For *Droiyan II* in the same magazines see [MAGTEXT-2612].
+
+## Taiwanese press (added 2026-12-24)
+
+| Issue | Page | What | Link |
+|---|---|---|---|
+| ***軟體世界* 129, 131, 132, 133** (January, March–May 2000) | 22, 38, 14, 6 | release schedule: *Dispel*, Chinese version, publisher 會宇多媒體 (Smec) | <https://archive.org/details/swm-2000> |
+| ***軟體世界* 135 → 140** (July–December 2000) | 5, 10, 22 | release schedule: 封魔誌 (Dispel), NT$780, due October, then November | <https://archive.org/details/swm-2000> |
+| ***軟體世界* 148** (August 2001) | 165 | full-page preview of 神鬼戰將, four screenshots | <https://archive.org/details/swm-2001> |
+| ***軟體世界* 149** (September 2001) | 52 | release schedule, publisher 光譜資訊 (T-Time) | <https://archive.org/details/swm-2001> |
+| ***軟體世界* 150** (October 2001) | 139 | new-release note, beside T-Time's advertisement with `www.e2soft.com` [SWM] | <https://archive.org/details/swm-2001> |
+| ***電遊人* 14** (August 2001) | 82 | preview, not seen: known from the contents page | <https://tocr.simagame.me/magazines/game-walker/issues/14> |
+
+In *軟體世界*, whose contents pages are indexed almost completely, the preview of August 2001 is the only article on the game. Nothing speaks of a trial version [SMEC-TW-2612].
+
+**On the web (added in the evening of 2026-12-24):** GameBase previewed 封魔誌 in 2000 (not saved) and 神鬼戰將 on 2001-07-20 (saved); 遊戲玩國 on 2000-08-17 and 遊戲家族 on 2000-11-30 wrote about 封魔誌 (both lost); 遊戲頻道 and 遊戲狂 keep a record of the game each, the latter with five of E2Soft's press pictures [GAMEBASE-2612] [GAMEMAD-2612].
+
+## Mainland Chinese press (added 2026-12-24)
+
+| Magazine | Issue | What it has |
+|---|---|---|
+| 电脑爱好者 (*Computer Fan*), Beijing | No. 19/2000 (about 1 October), p. 51 | a page on 封魔志 (Dispel) with two pictures of a developers' build; no publisher, no demo [CFAN-2612] |
+| Sohu (web) | saved 2001-01-11 | preview of 封魔志 with five pictures [SOHU-2612] |
+| 电脑报 (weekly) | No. 36/2001 | a paragraph on 神鬼战将 (Dispel), publisher T-Time of Taiwan [DNB-2001] |
+
+Nothing in 大众软件 [POPSOFT-2612] nor in 家用电脑与游戏, 电子游戏软件, 电子游戏与电脑游戏 and 游戏天地 [CN-MAGS-2612]. *Mirror War*, on the other hand, was advertised in China in April 2001 [JJSOFT-2612].
+
 ## What the sweep newly established (integrated into the repo)
 
 1. **TGS 1999 is now press-dated** — spring 1999 ("지난 4월", Korea pavilion) [KGMA] → [exhibitions](../docs/exhibitions.md).
@@ -98,3 +137,22 @@ The game's "home" magazine — from the first mention to the Colosseum review.
 [SWEEP-2608]: sources.md#sweep-2608
 [LOG]: sources.md#log
 [ETNEWS-ARCH]: sources.md#etnews-arch
+[KG-REVIEW]: sources.md#kg-review
+[IGROMANIA-0109]: sources.md#igromania-0109
+[MOBY]: sources.md#moby
+[INFOREG-RU]: sources.md#inforeg-ru
+[BETA-2000]: sources.md#beta-2000
+[SOHU-2612]: sources.md#sohu-2612
+[CN-WEB-2612]: sources.md#cn-web-2612
+[CJK-OCR]: sources.md#cjk-ocr
+[DNB-2001]: sources.md#dnb-2001
+[POPSOFT-2612]: sources.md#popsoft-2612
+[SWM]: sources.md#swm
+[MAGTEXT-2612]: sources.md#magtext-2612
+[IA-FTS-2610]: sources.md#ia-fts-2610
+[SMEC-TW-2612]: sources.md#smec-tw-2612
+[GAMEBASE-2612]: sources.md#gamebase-2612
+[GAMEMAD-2612]: sources.md#gamemad-2612
+[CFAN-2612]: sources.md#cfan-2612
+[CN-MAGS-2612]: sources.md#cn-mags-2612
+[JJSOFT-2612]: sources.md#jjsoft-2612

@@ -79,7 +79,7 @@ def build_corpus(state, query=None):
     page, added = 1, 0
     while True:
         url = ("https://archive.org/advancedsearch.php?q=" + urllib.parse.quote(query) +
-               "&fl%5B%5D=identifier&fl%5B%5D=title&rows=100&page=" + str(page) + "&output=json")
+               "&fl%5B%5D=identifier&fl%5B%5D=title&sort%5B%5D=identifier+asc&rows=100&page=" + str(page) + "&output=json")  # without an order the pages overlap and lose items
         docs = json.loads(fetch(url)).get("response", {}).get("docs", [])
         if not docs:
             break

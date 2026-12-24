@@ -11,8 +11,7 @@ The **most probable holders of the lost English demo** are the people who alread
 | **r/DispelRPG** (Reddit) | <https://www.reddit.com/r/DispelRPG/> | The main English‑speaking Dispel hub |
 | **Discord** (Dispel/Abalon preservation) | <https://discord.gg/XCNrwvdV6R> · alt invite <https://discord.com/invite/fSVfhkfJ88> | Active preservation chat and the community's **de-facto file repository** (the r/DispelRPG wiki repeatedly notes files live on the Dispel Discord [RDR-WIKI]). Highest-probability place to ask directly |
 | **reszy / DispelTools** (GitHub) | <https://github.com/reszy/DispelTools> | Reverse-engineers Dispel's file formats — technically deep; may know of demo/beta builds |
-| **butcherabsol** (GitHub) | <https://github.com/butcherabsol?tab=repositories> | Recreated Abalon's English site (`abalonet-eng`), backs up Dispel material; Polish fan guide `dispel.rpg.prv` **2026-11-10/11:** four more restorations — E2Soft’s English Dispel pages, E2Soft’s 2001 Dispel site, T-Time’s Dispel page, the early Abalon Entertainment site — all from Wayback captures, no demo [DELTA-2611B] |
-| ↳ recreated site | <https://butcherabsol.github.io/abalonet-eng/main.htm> | Mirror of the original English `abalonet.com` |
+| ~~**butcherabsol** (GitHub)~~ | — | **Closed 2026-12-23, the owner's call: known to the owner, holds nothing of what we are missing.** Recreated Abalon's English site and, on 2026-11-10/11, four more — E2Soft's English Dispel pages, E2Soft's 2001 Dispel site, T-Time's Dispel page, the early Abalon Entertainment site — all from Wayback captures, no demo [DELTA-2611B]. The addresses we knew no longer answer; the originals are in the Wayback Machine [AB-CDX] [GH-BUTCH] |
 | **dimspell / gladiator** (GitHub) | <https://github.com/dimspell/gladiator> | Fan project recreating Dispel's multiplayer — technically deep contributors |
 
 ## Korean preservation community
@@ -23,7 +22,7 @@ The **most probable holders of the lost English demo** are the people who alread
 | **Doogi (두기) classic‑games** blog | <https://nemo838.tistory.com/3220> | Preserved the full Korean game; runs the Doogi launcher |
 | **Doogi Daum cafe** | <https://cafe.daum.net/nemo838> | Has a "윈도우 자료 신청하기" (material request) board — post the demo request here |
 | **Ruliweb — 캔유S1000** (2010) and **폰 루인베르** (2004) | <https://bbs.ruliweb.com/game/4213/read/4263714> · <https://bbs.ruliweb.com/etcs/board/300116/read/1414497> | a documented KR owner with 12 live screenshots; and a **self-identified closed-beta tester who says he is credited** — the only KR board users demonstrably tied to the game [RULIWEB-4213] |
-| **DCInside — casw** (author of the 2011 game-history series; owner of the blog 물개의 게임 이야기) | <https://gall.dcinside.com/board/view/?id=game_classic&no=688005> | knows which period article claimed 10,000+ sales [DC-CHRONO] |
+| **DCInside — casw** (author of the 2011 game-history series; owner of the blog 물개의 게임 이야기) | <https://gall.dcinside.com/board/view/?id=game_classic&no=688005> | ~~knows which period article claimed 10,000+ sales~~ [DC-CHRONO] — we found it ourselves on 2026-12-23 [BIGKINDS-2612] |
 
 ## Era community witnesses (2000–01) — recovered 2026-08-03/04
 
@@ -72,6 +71,7 @@ Doors: `mecadesk@gamemeca.com` (Gamemeca editorial) · `jeubooks@jeumedia.com` (
 |---|---|---|
 | PTT Old-Games — **korry** | <https://www.ptt.cc/bbs/Old-Games/M.1424451918.A.B04.html> | held the TW retail 2-CD set in 2015 (CD1 intact, **CD2 badly damaged** — still worth imaging); pointed the world to 藏經閣 #247 |
 | PTT Old-Games — **danny5417** | <https://www.pttweb.cc/bbs/Old-Games/M.1445853561.A.9F8> | uploaded the live MEGA mirror from his own TW-licensed copy |
+| **GameBase, the players' board of the game** (2001–2004) | <https://web.archive.org/web/20011224125952/http://www.gamebase.com.tw:80/forum/board.asp?gno=3632> | 92 threads, 80 of them saved with their text: what the first Taiwanese buyers made of the game. No word of a trial, an English edition or a patch; read whole 2026-12-24, no names noted [GAMEBASE-2612]. By June 2012 the board counted 91 threads and 391 posts, the last of October 2008; today its address is dead (404). |
 | bilibili — **怀旧藏经阁** (uid 3632318195436376) | <https://www.bilibili.com/video/BV14wRjBtE9T> | runs a **numbered disc-image series** (Dispel = no. 247); may hold Korean E2Soft or 1999–2001 magazine discs |
 | bilibili — **快乐游戏闯关** | <https://www.bilibili.com/video/BV11x5j68Ei5> | curates a compatibility-patched index of era games |
 | IA item `SFPCPSSMDC` (Taiwanese manual-scanning project, 2026) | <https://archive.org/details/SFPCPSSMDC> | 533 manuals, no 神鬼戰將 yet — ask about 光譜資訊 titles |
@@ -95,6 +95,7 @@ Doors: `mecadesk@gamemeca.com` (Gamemeca editorial) · `jeubooks@jeumedia.com` (
 | **The Strong / ICHEG** (Rochester, NY) | largest press-kit/marketing holdings; much unprocessed backlog — ask about Acclaim/ECTS-2000/Korean materials | named curator contact → private **P5** |
 | **Centre for Computing History** (Cambridge, UK) | holds an **ECTS press-kit artifact** (CH66791) → ECTS ephemera in scope; searchable catalog | `collection@computinghistory.org.uk` |
 | **Nexon Computer Museum** (Jeju, KR) | archives **unreleased/discontinued Korean games**; growing KR package-game archive | KR-language contact form |
+| **Netmarble Game Museum** (Seoul, KR) | opened 2025; about 1,300 games, 700 of its items donated; the inventory runs on a screen inside only [NMUSEUM-2612] | `museum@netmarble.com` |
 | archive.org | already hosts the **Sony ECTS-2000 press kit** (PS2/PSone discs — checked, no PC content) [ECTS-IA] and a Virgin ECTS-1999 kit — publisher ECTS kits *do* survive | — |
 
 > Ask each: "any Acclaim 2000–2001 / ECTS 2000 / Korean-publisher press kits or demo discs, incl. unprocessed backlog?" Their catalogs are bot-blocked — run the search boxes manually before emailing.
@@ -102,6 +103,7 @@ Doors: `mecadesk@gamemeca.com` (Gamemeca editorial) · `jeubooks@jeumedia.com` (
 ## Ex-staff outreach targets (public professional records only)
 
 - **Ex-Abalon:** 박정수 / Park Jung-su (Dispel character design → Wemade '창천' lead, 2005 etnews profile) [ETNEWS-PARK]; the era Colosseum **shipping contact** per the archived board *(identity → private **P3**)* [AB-NEWS-EN] [AB-BOARD]; **Anakin's E2Soft acquaintance — reachable simply by asking Anakin** [ANAKIN-BLOG].
+- **Ex-E2Soft, added 2026-12-22** [STAFF-2612]: **금강선 / Keum Kang-sun** — from 2002 in E2Soft's *Vastian Online* team, later the first director of *Lost Ark*; and the *Vastian* people who, by Namuwiki, went on to Wemade's 창천 after 2003 (박정수 above among them). Public professional channels only; the owner decides.
 - **Ex-Acclaim (a beta build handed over at E3 in May 2000 underwent Acclaim's 4-week test; an English master was due that summer — the article names neither the beta's language nor the place of the test [KR-PRINT]):** Mark Bilger (EVP Worldwide PD 2000, oversaw external production), John Ma (EVP PD 2001), Greg Suarez (VP BizDev 2001), Rod Cousens (COO International → Codemasters CEO — most findable), Barry Jafrato (MD International Publishing), Don Jackson (PC Product Manager) [ACCLAIM-CORP]. **Today's "Acclaim" (2025 relaunch) has zero archival continuity — don't bother** [ACCLAIM-CORP].
 
 ## Magazine & disc preservation (best for the coverdisc hunt)
@@ -109,6 +111,11 @@ Doors: `mecadesk@gamemeca.com` (Gamemeca editorial) · `jeubooks@jeumedia.com` (
 - **Korea Game Magazines Archive**: <https://koreagamemagazinesarchive.org> — OCR‑searchable Korean game magazines. JSON API: `…/api/search?q=디스펠`. **PC파워진 (PC Power Zine)** is the magazine that covered Dispel most; its 2001 cover-CDs are largely un-dumped — **exception found 2026-08-29: the 2001-05 disc IS on archive.org as `PCPOWERZINE`** (plain 637 MB ISO). We read its directory tree remotely the same day: `AMATEUR / BANNER / DIRECTX / ED5_WIN / PATCH / UTIL`, and its `PATCH` folder carries Baldur's Gate II KR, Zeus, MechWarrior 4 and others — **no Dispel**. Probe such items before asking anyone. See [`coverdisc-corpus.md`](coverdisc-corpus.md). Accepts submissions — ask the curator to surface Dispel cover‑CD pages.
 - **Redump.org**: <http://redump.org/discs/quicksearch/Chernoknizhnik/> lists the Russian *Чернокнижник* **retail** disc (verified dump exists); **no Dispel demo** in Redump. Watch for Polish/Korean coverdisc dumps + `forum.redump.org` coverdisc threads.
 - **DCInside lost‑media gallery** (KR): <https://gall.dcinside.com/mgallery/board/lists/?id=lostmedia> — Korean community that actively catalogs bundle‑CD 체험판/시연판; a good place to ask.
+- **KultCDs ("Hallfiry"), Germany** — a private file-level index of more than 8,000 magazine and demo discs; the online search is gone, the collector is active on the Internet Archive [KULTCDS-2612].
+- **VOGONS** — "Rare and lost demo/shareware releases wanted list", a thread read by demo collectors [VOGONS-2612].
+- **candaparerevista.ro, Romania** — scans of the country's game press and a fan-made index of every file on *LEVEL*'s discs [RO-DISCS-2612]; its makers may know who has the discs of the other Romanian magazines.
+- **The Hungarian uploader on the Internet Archive** — the disc supplements of two dozen or so Hungarian computer magazines (29 items), put up in January 2026 [HU-DISCS-2612].
+- **Turkey, Slovenia, Israel** — readers' archive of *LEVEL Türkiye*, the *Joker* discs of the Computer Museum in Ljubljana (27 of the magazine's discs are on the Internet Archive as well [DISC-SETS-2612]), the Hebrew magazine repository; addresses in [CEE-LABELS-2612].
 
 ## Reference sites (not download sources, but authoritative)
 
@@ -165,3 +172,15 @@ Korean version (for cafes / mirubackup1 / KGMA):
 [DC-CHRONO]: sources.md#dc-chrono
 [DELTA-2611B]: sources.md#delta-2611b
 [SHOWS-PEOPLE]: sources.md#shows-people
+[STAFF-2612]: sources.md#staff-2612
+[KULTCDS-2612]: sources.md#kultcds-2612
+[VOGONS-2612]: sources.md#vogons-2612
+[AB-CDX]: sources.md#ab-cdx
+[GH-BUTCH]: sources.md#gh-butch
+[BIGKINDS-2612]: sources.md#bigkinds-2612
+[RO-DISCS-2612]: sources.md#ro-discs-2612
+[HU-DISCS-2612]: sources.md#hu-discs-2612
+[CEE-LABELS-2612]: sources.md#cee-labels-2612
+[NMUSEUM-2612]: sources.md#nmuseum-2612
+[DISC-SETS-2612]: sources.md#disc-sets-2612
+[GAMEBASE-2612]: sources.md#gamebase-2612

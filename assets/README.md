@@ -12,6 +12,10 @@ Recovered **images** live here — official screenshots and character art pulled
 
 **[`idg-pl-show/`](idg-pl-show/)** — IDG Poland's Dispel promo show of March 2001, recovered from *PC World Komputer* cover CDs: four slides at original bytes (the **Korean big box**, the Korean discs, the "DISPEL PLAYGUIDE" map of DMAN, the date slide) and overview sheets of all 25 slides and of the teaser video; provenance and descriptions inside.
 
+**[`beta-build/`](beta-build/)** — what the lost closed beta of the base game (early 2000) looked like: five web screenshots from Sohu's preview of January 2001, with **MULTI PLAY** in the title menu, two larger ones from the Beijing magazine *Computer Fan* of autumn 2000, one of them with a developer's test messages on the screen, and a sheet of the four unused multiplayer screens on the Korean retail disc; provenance, MD5s and descriptions inside.
+
+**[`tw-press/`](tw-press/)** — three listings from the Taiwanese magazine *軟體世界*, December 1999 → August 2000: the game under its first Taiwanese publisher and its first Chinese title, 封魔誌; and three of E2Soft's press pictures of 2001 at full size, with English captions.
+
 **[`image-manifest.tsv`](image-manifest.tsv)** lists every archived Dispel image that is **confirmed recoverable at HTTP 200** — currently **27 unique images** (7 character portraits `kisa-s01…s07`, game screenshots `game1‑s…game7‑s`, plus big art, icons and menu graphics), each with a ready‑to‑use raw Wayback replay URL. (The CDX has ~120 image capture rows in total, but most are duplicate timestamps, redirects or 404s.)
 
 ## How to populate

@@ -114,6 +114,24 @@ def load_other(path):
         return {}
 
 
+def listing(base):
+    """[(name, date, size)] of one image or archive as the site lists it. The site's listing of a 7z file breaks off at the first large
+    member, so a 7z file is asked for its own header instead (found 2026-12-24: whole series of cover discs had passed as archives without a disc)."""
+    if base.lower().endswith('.7z'):
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import ia_7z_members
+        try:
+            return [(n, d, s) for n, s, d in ia_7z_members.open_archive(base).members]
+        except Exception:        # encrypted or damaged header: take what the site shows
+            pass
+    return [(n, ts, int(sz) if sz else 0) for n, ts, sz in ROW.findall(get(base + '/', to=180).decode('utf-8', 'replace'))]
+
+
+def packed(fname, rows):
+    """Disc images inside an archive: this sweep sees their names only, ia_packed_disc_read.py opens them."""
+    return [n for n, _, sz in rows if sz > 12e6 and re.search(r'\.(iso|bin|img|mdf|nrg|cdi)$', n, re.I)][:40] if re.search(r'\.(zip|rar|7z)$', fname, re.I) else []
+
+
 def probe(item):
     meta = json.loads(get('https://archive.org/metadata/' + urllib.parse.quote(item['id'])))
     files = [f for f in meta.get('files', []) if EXT.search(f.get('name', '')) and f.get('source') != 'derivative']
@@ -121,24 +139,27 @@ def probe(item):
     res = {'files': [], 'hits': [], 'big': []}
     if not files:
         res['status'] = 'noimage'; return res
+    if len(files) > 4:          # `rest` reads these; an item with this key is not finished
+        res['left_out'] = [f['name'] for f in files[4:]]
     for f in files[:4]:
-        u = 'https://archive.org/download/%s/%s/' % (urllib.parse.quote(item['id']), urllib.parse.quote(f['name']))
+        u = 'https://archive.org/download/%s/%s' % (urllib.parse.quote(item['id']), urllib.parse.quote(f['name']))
         rec = {'name': f['name'][-80:]}
         try:
-            t = get(u, to=180).decode('utf-8', 'replace')
+            rows = listing(u)
         except Exception as e:
             rec['err'] = str(e)[:60]; res['files'].append(rec); time.sleep(1); continue
-        rows = ROW.findall(t)
         if not rows:  # IA's extractor failed (200 with an empty table) -> left for `zero` / iso_tree_walk
             rec['err'] = 'empty-listing'; res['files'].append(rec); time.sleep(1); continue
         rec['n'] = len(rows)
         yrs = sorted({ts[:4] for _, ts, _ in rows if ts[:4].isdigit()})
         rec['yrs'] = (yrs[0], yrs[-1]) if yrs else None
+        if packed(f['name'], rows):
+            rec['packed'] = packed(f['name'], rows)
         for name, ts, sz in rows:
             if PAT.search(name):
                 res['hits'].append([f['name'][-60:], name, ts, sz])
-            if sz and int(sz) >= 200_000_000 and BIGEXT.search(name):
-                res['big'].append([f['name'][-60:], name, ts, int(sz)])
+            if sz >= 200_000_000 and BIGEXT.search(name):
+                res['big'].append([f['name'][-60:], name, ts, sz])
         res['files'].append(rec)
         time.sleep(1)
     ok = any('n' in r for r in res['files'])
@@ -226,7 +247,9 @@ def scan_file(iid, fname, force_raw=False):
     rows = None
     if not force_raw and re.search(r'\.(iso|zip|7z|rar)$', fname, re.I):
         try:
-            rows = [(n, ts, int(sz) if sz else 0) for n, ts, sz in ROW.findall(get(base + '/', to=180).decode('utf-8', 'replace'))]
+            rows = listing(base)
+            if packed(fname, rows):
+                rec['packed'] = packed(fname, rows)
             if not rows:
                 rows = None; rec['err'] = 'empty-listing'
         except Exception as e:
@@ -400,6 +423,9 @@ def report():
         for b in v.get('big', []):
             if 340_000_000 <= b[3] <= 372_000_000 or b[2][:7] in ('2001-09', '2001-10'):
                 print('BIG', i, b)
+    inside = sum(len(r.get('packed') or []) for v in state.values() for r in v.get('files', []) if isinstance(r, dict))
+    if inside:
+        print('disc images inside archives, seen by name only: %d -> open them with ia_packed_disc_read.py' % inside)
     # second passes: remaining images of capped items, and files whose IA listing came back empty
     for name in ('state_rest_0.json', 'state_rest_1.json', 'state_zero.json'):
         extra = load_other(os.path.join(D, name))
