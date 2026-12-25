@@ -47,7 +47,9 @@ Story chapters on the site are titled e.g. **여명** ("Dawn") and a chapter set
 
 **Cheat/debug strings inside the retail `Dispel.exe`** (read first-hand 2026-08-19 [GAMEDATA]): `Cheat Enabled`, `Show me the monkey`, `Too cruel`, `Not enough blood`, `Pupil of archmage`, `Avatar comes`, `Turn off the light`. The binary also carries the internal skill/stat vocabulary (`PICKPOCKET`, `LOCKPICK`, `HAGGLE`, `DISARMTRAP`, `DETECTTRAP`, `WIZARDRY`, `HOLYMAGIC`, `DARKMAGIC`, `POLEARM`, `ARCHERY`, `EDGEDWEAPON`, `BLUNTEDWEAPON`, `MORAL`) and English spell symbols beside the localized names — useful both for documentation and for identifying any build.
 
-**The first Korean release has other phrases** (read out of the program of 2000-04-26 on 2026-12-24 [GAMEDATA]): `Cheat Enabled`, then `그래도멋있는말로해야되지않나요` ("shouldn't it be something that sounds good, though?"), `치트키는대충정하지뭐` ("let's just pick any cheat codes"), `자기야너무어두워` ("darling, it's too dark"), `불좀꺼줘` ("turn off the light") and `Show me the Monkey`. The English ones came with a later program. The console with `EVENT`, `TELEPORT` and `GETITEM` is not in it either, though a picture printed in autumn 2000 shows a developers' build that had one, with its answers in Korean [CFAN-2612].
+**The first Korean release has other phrases** (read out of the program of 2000-04-26 on 2026-12-24 [GAMEDATA]): `Cheat Enabled`, then `그래도멋있는말로해야되지않나요` ("shouldn't it be something that sounds good, though?"), `치트키는대충정하지뭐` ("let's just pick any cheat codes"), `자기야너무어두워` ("darling, it's too dark"), `불좀꺼줘` ("turn off the light") and `Show me the Monkey`. The English ones came with a later program. The console with `EVENT`, `TELEPORT` and `GETITEM` is not in it either; it came with patch 1.31, though a picture printed in autumn 2000 shows an older developers' build that had one [CFAN-2612] [CONSOLE-2612].
+
+**Patch 1.31 of June 2000 brings the console back** (read 2026-12-25 [CONSOLE-2612]): 26 commands, answers in Korean, and the phrases `너무잔인해` ("too cruel"), `피가부족해` ("not enough blood"), `Pupil of Archmage`, `Avatar comes`, `자기야너무어두워`, `불좀꺼줘` and `Show me the Monkey`. The programs of 2001 answer in English, "Event executed."
 
 **Localization is baked into the executable**: display strings are hard-coded, so **each language version is a separate build** (PL binary = Polish labels, RU = Russian) [GAMEDATA]. The four classes appear in the PL build as *Rycerz / Wojownik / Łucznik / Mag*. Data files carry text too, localised by overwriting strings in place — which is why the Taiwanese and Spanish copies of the shop and inn database `STORE.DB` still hold leftovers of an **English** version [STOREDB-EN].
 
@@ -120,3 +122,4 @@ E2Soft/Abalon siblings include **Droiyan / Droiyan 2** (드로이얀), **Samguk 
 [BIGKINDS-2612]: ../research/sources.md#bigkinds-2612
 [GAMEBASE-2612]: ../research/sources.md#gamebase-2612
 [CFAN-2612]: ../research/sources.md#cfan-2612
+[CONSOLE-2612]: ../research/sources.md#console-2612

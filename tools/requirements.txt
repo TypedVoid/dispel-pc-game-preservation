@@ -2,6 +2,9 @@
 # standard library, so anyone who finds this repo can run them with a bare
 # `python` install (3.7+), on any OS, with no `pip install` step.
 #
+# One exception: map_shot_find.py compares pictures and needs numpy and
+# opencv-python.
+#
 # Nothing is required here. This file exists only to document that fact and to
 # hold OPTIONAL niceties you may install if you want them:
 #

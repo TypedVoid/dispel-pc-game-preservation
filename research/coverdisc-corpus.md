@@ -121,8 +121,8 @@ The full call number adds the issue to the stem, and nearly always `=2`, as in `
 - [ ] **Redump packs (2026-12-24)** [REDUMP-PACKS-2612]: some 3,547 magazine and demo discs in 45 packs. 233 discs of 2000–2005 read in the open packs, no Dispel; 463 more need a login at the Internet Archive.
 - [ ] **July 2004 → December 2005 (2026-12-24)** [MAG0405-2612]: 482 images, 1,128,846 paths, no Dispel; the rest is being read.
 - [ ] **Whole disc sets under titles that say little (2026-12-24)** [DISC-SETS-2612]: 859 images read, no Dispel, among them *Bug* (Croatia) and *Moj mikro* (Slovenia) without a gap for the years that matter. 26,162 items that could hold the demo by size and date are left; the reading goes on.
-- [ ] **Lists that break off (2026-12-24)** [SHORT-LISTS-2612]: a list counts as read only if its files add up to 84% of the image. 65 images of the newer sweeps read again, no Dispel; 3,993 of the older sweeps are being checked, 75 done.
-- [ ] **Not filed as software, asked the other way round (2026-12-24)** [IA-MEDIATYPE-2612]: 8,480 items could hold the demo by size and date; the magazine discs among them are being read, 359 images so far, and 85 packed discs besides, no Dispel.
+- [ ] **Lists that break off (2026-12-24)** [SHORT-LISTS-2612]: a list counts as read only if its files add up to 84% of the image. 95 images of the newer sweeps read again, no Dispel; 3,993 of the older sweeps are being checked, 75 done.
+- [ ] **Not filed as software, asked the other way round (2026-12-24)** [IA-MEDIATYPE-2612]: 8,480 items could hold the demo by size and date; the magazine discs among them are being read, 622 images so far, and 85 packed discs besides, no Dispel.
 - [ ] **Brazil (2026-12-24)** [DATASSETTE-2612]: 484 discs of the archive Datassette, 785,104 paths, no Dispel.
 - [ ] **A collector's index outside the archives**: KultCDs, more than 8,000 discs, many German [KULTCDS-2612] — one question, the owner's decision ([manual-tasks](manual-tasks.md) 1.27).
 - ~~Locate PC파워진 / PC챔프 2001–2002 issues~~ *(deprioritized 2026-08-05 per the owner)*.

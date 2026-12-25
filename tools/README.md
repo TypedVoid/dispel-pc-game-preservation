@@ -1,6 +1,6 @@
 # Tools
 
-Small, **zero-dependency** Python 3 scripts (standard library only — no `pip install` needed) to help search for the lost *Dispel* demo and to preserve what is recoverable. They encode the methods that produced this repo's findings so anyone can reproduce and extend them.
+Small, **zero-dependency** Python 3 scripts (standard library only — no `pip install` needed; one exception, `map_shot_find.py`, works with pictures and needs `numpy` and `opencv-python`) to help search for the lost *Dispel* demo and to preserve what is recoverable. They encode the methods that produced this repo's findings so anyone can reproduce and extend them.
 
 Run any script with `-h` for full options.
 
@@ -21,6 +21,7 @@ Run any script with `-h` for full options.
 | [`udf_name_scan.py`](udf_name_scan.py) | **File names and sizes of UDF-only images** (no ISO9660 volume, which `iso_tree_walk.py` cannot read): scans the first 32 MB for UDF file identifiers and file entries. For the whole tree use `udf_tree_walk.py`. |
 | [`disc_hidden_data.py`](disc_hidden_data.py) | **What a local disc image holds below its file system**: marks every sector used by ISO9660 / Joliet and reports unreferenced non-zero sectors, non-zero file slack, what lies beyond the volume (audio, extra data) and identification strings in the raw image. Plain and raw (2352-byte) images; read-only. |
 | [`is5_cab_read.py`](is5_cab_read.py) | **What an InstallShield 5 disc installs, and which of those files the game never names**: reads `DATA1.CAB` straight from a local disc image (ISO, BIN, MDF, IMG, uncompressed MDX), read-only. `--list` finds files by pattern, `--orphans` lists those that neither `Dispel.exe` nor any data table mentions, `--extract … --png` saves them and turns `.spr` sprites into PNG. Found the unused multiplayer screens of the Korean disc. |
+| [`map_shot_find.py`](map_shot_find.py) | **Where on the finished game's maps was a screenshot taken, and what was different there?** Draws the maps from an installed copy's own files, looks for a picture on them in small pieces and puts both side by side (`find`); `draw` shows any place by its cell. Found that two early pictures show a Yam with other plants than the finished one [MAPS-2612](../research/sources.md#maps-2612). Needs `numpy` and `opencv-python`; about half a minute for each great map, and some hundred megabytes of memory. |
 | [`watchlist.py`](watchlist.py) | **Periodic alert sweep** (run quarterly): checks Wayback for NEW captures of the key lost files (demo, 1.2x/1.40 patches, ad video, ECTS media), watches archive.org item counts (incl. the coverdisc uploader), and pings watched hosts. Prints `NEW` alerts vs the 2026-08-05 baselines. First run 2026-08-05: **0 alerts**. **Extended 2026-10-07**: the English minisite's `.psd` files, the `/html2/` download staging of Sept 2001, Korean-title and magazine-disc IA queries, and a second uploader row; uploader queries embed addresses, so they are read from git-ignored `private/watch-queries.txt` (keys `uploader=`, `uploader2=`) or env vars. Run 2026-10-07: **0 alerts**. 2026-10-08: + two rows for the Spanish licensee's site (Zeta product sheets, files named after E2Soft games). |
 | [`integrity_check.py`](integrity_check.py) | **Repo consistency checker** (run after every writing session): source-tag ↔ footer-def ↔ `sources.md` anchor discipline, relative-link resolution, P-code cross-check against `private/contacts.md`, privacy-token leak sweep over public files, timeline duplicate-date scan. Target: `PROBLEMS: 0` (warnings = unused spare defs, harmless). |
 
@@ -53,6 +54,10 @@ python ia_packed_disc_read.py some-item-id          # discs packed in ZIP / RAR 
 # 6b) Files a disc installs but the game never uses (local image of an InstallShield 5 disc):
 python is5_cab_read.py Dispel_1.mdf --orphans
 python is5_cab_read.py Dispel_1.mdf --extract "^Menu/MBack" --out out --png
+
+# 6c) Lay an early screenshot on the finished maps (needs numpy and opencv-python):
+python map_shot_find.py find "C:/Games/Dispel" ../assets/beta-build/sohu_003.jpg --maps "map[123]" --out out
+python map_shot_find.py draw "C:/Games/Dispel" map3 371 94 --size 640x480 --out yam.png
 
 # 7) Quarterly alert sweep (new captures / new IA items / host liveness):
 python watchlist.py

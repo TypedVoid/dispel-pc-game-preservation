@@ -34,7 +34,7 @@
 | **2000-06-20 → 11-20** | **Taiwan**: Smec's entry returns under a Chinese title, **封魔誌 (Dispel)**, NT$780, due October, then November 2000; in the issue of 2000-12-20 it is gone. The game came out with another publisher and under another title in September 2001 | C [SMEC-TW-2612] |
 | **2000-06-21** | Official `feature.htm` live on e2soft.com | C [E2-SITE] |
 | **2000-06-24** | Gamemeca review published | C [GMECA-REV] |
-| **2000-07-04** | Patch **1.31** uploaded to the 자료실 (chronology corrected 2026-08-05 — the old "2001-03-07" figure was just e2soft.com's Wayback capture date) | C [GMECA-LIB] [E2-PATCHES] |
+| **2000-07-04** | Patch **1.31** uploaded to the 자료실 (chronology corrected 2026-08-05 — the old "2001-03-07" figure was just e2soft.com's Wayback capture date). Its program was linked on 30 June and brings the test console, with Korean answers | C [GMECA-LIB] [E2-PATCHES] [CONSOLE-2612] |
 | **≥2000-06 (inferred)** | **English data set made** — the English layer in the TW/ES data sits on 1.31-era Korean data (zero-padded fields; content frozen late June 2000); the same window in which the English master was due for delivery to Acclaim (PC파워진 2000-07) | C (inference) [STOREDB-EN] [KGMA] |
 | **2000-07-24** | **Dispel is entered in the Korean register of computer programs**, no. S-2000-004889 (응용프로그램). The law then required a copy of the program to be handed in with the application — that copy may still be under seal at the Korea Copyright Commission | C [KR-PROGREG-2612] |
 | **2000-08 (issue)** | **PC파워진's 5th-anniversary double-disc issue ships Patch 1.31 on disc 2** (`\Patch\Patch131.exe`, disc guide p.191 ⭑) — the print-confirmed carrier; the 게임파워/넷파워 September "1.31" lines are ads for it (corrected 2026-09-14). Same issue: mail-order ad, 29,700원 posted home ⭑ | C [KGMA] |
@@ -188,3 +188,4 @@ Previously flagged "unverified" here — **that was wrong**. The developers' own
 [GAMEBASE-2612]: ../research/sources.md#gamebase-2612
 [CFAN-2612]: ../research/sources.md#cfan-2612
 [JJSOFT-2612]: ../research/sources.md#jjsoft-2612
+[CONSOLE-2612]: ../research/sources.md#console-2612
