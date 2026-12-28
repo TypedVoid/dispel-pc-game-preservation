@@ -14,7 +14,7 @@ Every name, alias, filename and encoding used to hunt Dispel's lost media — in
 | China (simplified) | **神鬼战将** | GBK `%C9%F1%B9%ED%D5%BD%BD%AB` | [CANG-247]; in print since September 2001 [DNB-2001] |
 | China, before release | **封魔志** (the same characters as in Taiwan) | GBK `%B7%E2%C4%A7%D6%BE` | [SOHU-2612] |
 | Korea, register of programs | **S-2000-004889** (디스펠, 2000-07-24) | — | [KR-PROGREG-2612] |
-| Japan (press only) | ディスペル | UTF-8 `%E3%83%87%E3%82%A3%E3%82%B9%E3%83%9A%E3%83%AB` | *(no JP release [LOG])* |
+| Japan (press only) | ディスペル | UTF-8 `%E3%83%87%E3%82%A3%E3%82%B9%E3%83%9A%E3%83%AB` | *(no JP release [LOG])*. **2026-12-28:** this is also the organiser's spelling on the list of the Tokyo Game Show of March 1999; the Korean booth is 韓國ブース there, the corner for foreign firms 海外出展コーナー, the Korean games centre ゲーム総合支援センター [TGS99S-2612] |
 
 **Look-alikes, none of them ours:** the characters 封魔 also stand in 刀剑封魔录 (*Blade & Sword*), 東方封魔録 (*Touhou 2*) and 神剑封魔 (*Zeliard*); search for the full 封魔志 [IA-CAP-2612]. In the games magazines also 封魔传奇 (*Beyond the Beyond*), 封魔球 and 封魔阵 [CN-MAGS-2612].
 
@@ -126,7 +126,7 @@ Bandal Frondo  Beron Sron  Bercuss Yam  Ivan Shen  Arob Sennu  Abel Yam
 
 ## 8. Events & programs
 
-`DIFECA 2000` / `디페카` / `동아·LG 국제만화페스티벌` (SETEC, 2000-08) [DIFECA-2000] · `ECTS 2000` (London) [GMECA-ECTS] · `E3` / `동경 게임쇼` (TGS) [AB-NEWS-2000] · `게임사전지원제` (MCT grand prize) · `용산`/`여의도` launch events [AB-NEWS-2001]. **Added 2026-12-28:** `서울게임엑스포 2000` / `게임엑스포` / `SeoulGameExpo 2000` / `GAMEX 2000` (1–7 May 2000, the show of the launch event [GAMEEXPO-2000]); without *Dispel*: `코리아게임페스티벌`, `2000 사이버 게임쇼`, `전주국제컴퓨터게임축제` [SHOWS-KR-2612]; the association `한국게임개발자협회` [BIGKINDS-2612]; the shop `세고매니아존` / `세고존` [SEGOZONE-2612]; in BIGKinds `E2 게임` for the spelling E2소프트.
+`DIFECA 2000` / `디페카` / `동아·LG 국제만화페스티벌` (SETEC, 2000-08) [DIFECA-2000] · `ECTS 2000` (London) [GMECA-ECTS] · `E3` / `동경 게임쇼` (TGS) [AB-NEWS-2000] · `게임사전지원제` (MCT grand prize) · `용산`/`여의도` launch events [AB-NEWS-2001]. **Added 2026-12-28:** `서울게임엑스포 2000` / `게임엑스포` / `SeoulGameExpo 2000` / `GAMEX 2000` (1–7 May 2000, the show of the launch event [GAMEEXPO-2000]); without *Dispel*: `코리아게임페스티벌`, `2000 사이버 게임쇼`, `전주국제컴퓨터게임축제` [SHOWS-KR-2612]; the association `한국게임개발자협회` [BIGKINDS-2612], from 2000 on `한국게임개발사협회` / `KGCA` [KGCA-2612]; the picture archive of the press `뉴스뱅크` / `newsbank.co.kr` [NEWSBANK-2612]; the shop `세고매니아존` / `세고존` [SEGOZONE-2612]; in BIGKinds `E2 게임` for the spelling E2소프트. The books of the shows [SHOWBOOKS-2612]: `2000 동아 LG 국제 만화·게임 페스티벌` / `Dong-a LG international festival of comics, animation & games`, `서울국제만화 페스티벌` / `Challenge for the new millennium`, with `도록` or `가이드북`; on DIFECA's list of stands `이투소프트-아발론스튜디오` [DIFECA-SITE-2612]; without *Dispel*: `AMUSE WORLD` / `어뮤즈월드` / `국제 게임기기 및 어트랙션전`, `우수게임대상관`; the union catalogue of Korean libraries is `KOLIS-NET`, the loan between them `책바다`. **Discs of the Korean stands:** `Korean Games E3 1999`, `KOGA`, `한국PC게임개발사연합회`, `Game Infinity ECTS 1999`, `게임 인피니티`, `KGPC`; as a comparison `화이트데이 ECTS 데모`, `White Day ECTS demo` [SHOWDEMOS-2612]. **Korean sites from the newspapers:** `조이월드` / `JoyWorld`, `크레이지 파일` / `Crazyfile`, `엔존` / `Enzone`, `아하!게이머` / `아하게이머` / `ahagamer` [JOYWORLD-2612] [AHAGAMER-2612]. **From the fifth round:** the monthly `디쎄` / `DiSSe` and the show `컴덱스코리아` / `COMDEX Korea` [DISSE-2612]; the guide of the PC corner in Tokyo `PC-CORNER GUIDE`, and for the directory of exhibitors `出展社ディレクトリー` [TGS99S-2612]; the centre's video `E3 show. 2000`, and for press discs `EPK` [KOCCA-LIB-2612]. **From the sixth round:** `2차 베타테스트`, the second test of the game [BETA-2000]; `1차 버전`, the first version of November 1998; `암흑의 군주` / `Lord of Darkness`, the subtitle until July 1999 [POWERZINE-ADS-2612] (in the index KGDB only other games); `Dispel` in Latin letters and `양평동 4가 145-2`, the studio's address of 1998, for papers whose Korean was read badly; `게이머 발언대`, the column in *PC파워진* where firms answer readers [KR-PAGES-2612].
 
 ## Usage notes
 
@@ -216,3 +216,15 @@ Bandal Frondo  Beron Sron  Bercuss Yam  Ivan Shen  Arob Sennu  Abel Yam
 [SHOWS-KR-2612]: sources.md#shows-kr-2612
 [BIGKINDS-2612]: sources.md#bigkinds-2612
 [SEGOZONE-2612]: sources.md#segozone-2612
+[SHOWBOOKS-2612]: sources.md#showbooks-2612
+[DIFECA-SITE-2612]: sources.md#difeca-site-2612
+[SHOWDEMOS-2612]: sources.md#showdemos-2612
+[AHAGAMER-2612]: sources.md#ahagamer-2612
+[JOYWORLD-2612]: sources.md#joyworld-2612
+[TGS99S-2612]: sources.md#tgs99s-2612
+[KGCA-2612]: sources.md#kgca-2612
+[NEWSBANK-2612]: sources.md#newsbank-2612
+[DISSE-2612]: sources.md#disse-2612
+[KOCCA-LIB-2612]: sources.md#kocca-lib-2612
+[POWERZINE-ADS-2612]: sources.md#powerzine-ads-2612
+[KR-PAGES-2612]: sources.md#kr-pages-2612

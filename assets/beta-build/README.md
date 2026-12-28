@@ -119,7 +119,7 @@ Left a picture that the web magazine GameRepo had on its server since **18 April
 ![The title menu of the beta: NEW GAME, LOAD GAME, MULTI PLAY, REPLAY INTRO, QUIT](prints/2000-03_p204_title_multi_play.png)
 ![A stepped pyramid in the snow, with the words Beta Ver. in the corner](prints/2000-04_p206_pyramid_beta_ver.png)
 
-[`prints/`](prints/) holds **65 pictures of January to July 2000, each in its own file**: 60 from articles and advertisements and five drawings [PRINTS-2612]. If you have an old copy of the game, compare it with them.
+[`prints/`](prints/) holds **66 pictures of January to July 2000, each in its own file**: 61 from articles and advertisements and five drawings [PRINTS-2612]. If you have an old copy of the game, compare it with them.
 
 > ⚖️ Pictures © Abalon Studio / E2Soft, kept here for documentation and identification.
 

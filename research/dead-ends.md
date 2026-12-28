@@ -51,7 +51,7 @@ Every vector we have **checked and closed**, so nobody re-burns time on it. A do
 | **India** | ❌ the monthly *Digit*, 55 issues of 2001-06 → 2005-12 read as text (2026-12-24): no Dispel. *PC Quest* and *Chip* are not scanned on the Internet Archive. **2026-12-27:** four discs of these magazines are there and read, *PC Quest* of June and November 2001 and the Indian *CHIP* of January and March 2001: nothing [DISCMASTER-2612] | [MAGTEXT-2612] |
 | **Germany** | ❌ never contracted; GameStar/PC Games/PC Action coverdisc DBs: zero | [LOG] 2026-07-21 |
 | **France / Italy** | ❌ never contracted [E2-HIS]; no release evidence encountered in any sweep. France, 2026-12-24: the discs of the French magazine archive abandonware-magazines.org — its index of two million files and 432 discs read by us — zero; no review in the French press either | [LOG] 2026-07-31 [FR-DISCS-2612] |
-| **Japan** | ❌ no era coverage at all; TGS 1999 reports name no Korean PC title but Lineage; no JP release/体験版 | [LOG] 2026-07-30 |
+| **Japan** | ❌ no era coverage at all; TGS 1999 reports name no Korean PC title but Lineage; no JP release/体験版. **2026-12-28:** the organiser of the show does name it, first in the Korean booth of March 1999 [TGS99S-2612] | [LOG] 2026-07-30 |
 | **Taiwan demo (試玩版)** | ❌ none surfaced anywhere; TW vector = full 2-CD release only (held + mirrors) | [LOG] 2026-07-30 |
 | VeryCD / mainland-CN ed2k indexes | ❌ gutted/no entry; only TW-derived shares circulate. **2026-12-27:** the index as saved in January 2011 is read now: no *Dispel* [P2P-2608] | [CANG-247] [LOG] |
 
@@ -282,7 +282,16 @@ Every vector we have **checked and closed**, so nobody re-burns time on it. A do
 | **Lists of eDonkey and other networks** (2026-12-27): VeryCD of 2011, 1,722,352 links; isoHunt of 2013; the games on RuTracker in 2015; magnet links of 2018, TNTVillage of 2019; the DHT to the end of 2025, 4,617,338 torrents with all their files | ❌ no demo, no beta, no patch; the Russian *Dispel* as we know it, *Flying Superboard*, *Droiyan 2* and *Lamentation Sword* | [P2P-2608] |
 | **Things given away at Korean shows, second-hand** (2026-12-28): eleven words for shows on Bunjang | ❌ no disc, no guide | [SHOWS-KR-2612] |
 | **The Tokyo shows of 1999 and 2000** in PC Watch and ASCII, and four films on YouTube (2026-12-28) | ❌ the Korean stands are in five photographs, *Dispel* on none; the films pass them by | [SHOWS-JP-2612] |
-| **Six more Korean game shows** of November 1999 to June 2001 (2026-12-28): newspapers, news sites, lists of exhibitors, the shows' own sites | ❌ no stand of E2Soft or Abalon, no *Dispel* | [SHOWS-KR-2612] |
+| **The web site of DIFECA 2000** and Gamemeca's pages on it (2026-12-28) for a disc, a demo or photographs of the stand | ❌ the stand is on the list, but no picture of the hall is saved and no hand-out of E2Soft is named | [DIFECA-SITE-2612] |
+| **GameSpot UK, official news site of ECTS** 1999 and 2000 (2026-12-28), about 130 pages and the few saved photographs of the halls | ❌ nothing of ours, no Korean stand on a picture | [ECTS-WEB-2612] |
+| **Six more Korean game shows** of November 1999 to June 2001, and five of December 1998 to May 2000 (2026-12-28): newspapers, news sites, lists of exhibitors, the shows' own sites | ❌ no stand of E2Soft or Abalon, no *Dispel* | [SHOWS-KR-2612] |
+| **Pictures of the Korean press** in NewsBank (2026-12-28): 683 of 1999 to 2001 for the word game, and all our names | ❌ no *Dispel*, no Abalon, no stand in Tokyo, London or Los Angeles; one picture of the hall of DIFECA 2000 is worth a second look | [NEWSBANK-2612] |
+| **The monthly *Disse*** (디쎄, July 1999 to July 2000, two discs an issue) and its web site (2026-12-28) | ❌ eleven printed lists of the discs without *Dispel*; the first and the last issue print none | [DISSE-2612] |
+| **Films from the halls, stopped every few seconds**: Tokyo in spring 1999, ECTS 1999, E3 2000, COMDEX Korea '99 (2026-12-28) | ❌ no Korean stand with PC games but the counter at E3 2000, no *Dispel* | [SHOWS-JP-2612] [YT-SHOWS-2612] [DISSE-2612] |
+| **Japanese markets for the guide of Tokyo, March 1999**: 日本の古本屋, Mercari, Yahoo! Auctions through ZenMarket (2026-12-28) | ❌ guides of other years, and a PC-Corner Guide without the Korean booth | [TGS99S-2612] |
+| **일간스포츠 on the web** (2026-12-28): 46 saved pages on games, November 1999 to April 2000 | ❌ nothing of ours | [DAILIES-2611] |
+| **The index KGDB, hit by hit** for 디스펠, November 1998 to June 2001 (2026-12-28) | ❌ no trial, no demo and no patch disc that we did not know. ⭑ But a second beta test [BETA-2000], *Dispel* by name in London [SHOWS-9901] and the first advertisements [POWERZINE-ADS-2612] | [KGDB-2612] |
+| **A web site of the developers' association KGCA**, and pictures of its joint stands on the sites of its members (2026-12-28) | ❌ only its games school had a site; KRG's page of show pictures is saved without the pictures | [KGCA-2612] |
 | **PiPer, the database of unlicensed Russian discs** (2026-12-27): four cards for *Dispel*; the names of 6,754 games and 2,943 collections, thirty collections of role-playing games, one of demos | ❌ no demo and no second translation; the "unknown" disc is a copy of the first pressing, equal to our image | [PIPER-2612] |
 | **English newsgroups under `alt.`** (2026-12-27): 61 groups, 2,715,176 messages: games, cheats, role-playing, shareware, CD-ROMs, copied programs | ❌ one player asks for cheats on 14 May 2001; no demo, no beta | [USENET-PC] |
 | **A census of the open FTP servers of May 2018** (2026-12-27): 244,441 servers, 79 million files, read as text on the Internet Archive; nine more copies of game firms' servers | ❌ no name of ours, no program that fits by size | [FTP-IA-2611] |
@@ -325,6 +334,11 @@ Every vector we have **checked and closed**, so nobody re-burns time on it. A do
 | **Shareware Korea / Inuri** (`shareware.co.kr`, `gamecenter.inuri.com`, `softclub.inuri.com`): demo library and monthly member CD (2026-12-24) | ❌ no Dispel: 145 role-playing titles, complete for June 2001 → January 2002; seventeen CDs, May 2001 → October 2002, known by their games | [INURI-2612] |
 | **MyFolder, GameSpot Korea, Korilla** — Korean download portals, their lists read rather than their addresses searched (2026-12-24) | ❌ no Dispel: MyFolder's entries of 2001-09-21 → 2001-11-11 one by one and its 146 role-playing titles of 1998 → 2002-01; GameSpot Korea's 979 files of 2000-07-17 → 2002-01-31; Korilla's demo shelf to 2002-02 | [KRLIBS-2612] |
 | **File libraries of the Korean providers and portals**: Hitel, Daum, Lycos, ZDNet, Shinbiro, Unitel, Nownuri, Thrunet, Netsgo, Channel i … (2026-12-25) | ❌ no Dispel: Hitel's shelves, 1,367 files on 115 pages, June 2001 → May 2003, with weeks missing; Daum, Lycos and ZDNet = Inuri's catalogue; Shinbiro = MyFolder's; Unitel, Thrunet, Netsgo and Nownuri behind a login | [KR-PROVIDERS-2612] |
+| **Korean sites that only the newspapers name**: JoyWorld, Crazyfile, Enzone, iZONE, Game House, GameCraft, GameAtoZ, *Aha! gamer*, game119 and the games pages of 국민일보 (2026-12-28) | ❌ no demo of *Dispel*, no patch, no beta on any shelf that is saved. JoyWorld's list of adventure and role-playing games is complete from April 1999 to October 2000; of Crazyfile, 250,000 files, nothing is saved | [JOYWORLD-2612] [AHAGAMER-2612] |
+| **Small Korean file sites, and the own sites of eleven firms at the shows of 1999**, asked for addresses with our names (2026-12-28) | ❌ none; an address without the name proves little | [JOYWORLD-2612] |
+| **Tokyo Game Show, autumn 1999**, by the organiser's list of titles (2026-12-28) | ❌ all eleven Korean titles are known, ten from the organiser and the last one from a newspaper; *Dispel* is not among them | [TGS99S-2612] [JOYWORLD-2612] |
+| **Seventy-two web sites with demos of PC games**, asked in the Wayback Machine for addresses with our names (2026-12-28) | ❌ none in the 18 that answered; the rest are too large for the question or gave no answer | [DEMOSITES-2612] |
+| **Copies of the Korean PC networks on the Internet Archive**: 하이텔, 나우누리, 천리안, 유니텔, PC통신 (2026-12-28) | ❌ nobody has put a file library there. There are nine discs of the networks and their clubs, about 1998 to 2000, and two with dial-up programs; all of them were in our sweeps, no *Dispel* | [SHOWDEMOS-2612] |
 | Russian download pages bestgamer.ru and HisGames (2026-12-22) | ❌ the "Dispel demo" link of bestgamer.ru is an empty search; both offer the known Russian disc | [RU-WEB-2612] |
 | The National Library of Korea's disc catalogue, for the game itself: 디스펠, Dispel, 이투소프트, 드로이얀, 거울전쟁, 콜로세움 (2026-12-23) | ❌ no game disc of ours; the magazines' cover discs are another matter — [leads](leads.md) | [NLK-DISCS-2612] |
 | **Sina's demo library** (games.sina.com.cn), 2000-08 → 2003-03, all 570 titles, 107 single pages of 2001-09 → 2002-06 by company and size (2026-12-23) | ❌ no Dispel, no demo of E2Soft's circle, nothing of the demo's size | [SINA-DEMOS-2612] |
@@ -576,3 +590,16 @@ Every vector we have **checked and closed**, so nobody re-burns time on it. A do
 [SHOWS-KR-2612]: sources.md#shows-kr-2612
 [SHOWS-JP-2612]: sources.md#shows-jp-2612
 [TW-VER-2612]: sources.md#tw-ver-2612
+[ECTS-WEB-2612]: sources.md#ects-web-2612
+[DIFECA-SITE-2612]: sources.md#difeca-site-2612
+[AHAGAMER-2612]: sources.md#ahagamer-2612
+[JOYWORLD-2612]: sources.md#joyworld-2612
+[SHOWDEMOS-2612]: sources.md#showdemos-2612
+[TGS99S-2612]: sources.md#tgs99s-2612
+[DEMOSITES-2612]: sources.md#demosites-2612
+[NEWSBANK-2612]: sources.md#newsbank-2612
+[KGCA-2612]: sources.md#kgca-2612
+[DISSE-2612]: sources.md#disse-2612
+[YT-SHOWS-2612]: sources.md#yt-shows-2612
+[BETA-2000]: sources.md#beta-2000
+[POWERZINE-ADS-2612]: sources.md#powerzine-ads-2612

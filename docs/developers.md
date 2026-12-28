@@ -17,9 +17,9 @@ On **2000-05-04** **E2Soft took over all of Abalon Entertainment's shares** (abo
 **The founder in his own words (found 2026-12-23):** on 2000-07-25 the daily 디지털타임스 portrayed 박창식, then 30. The studio is named after Avalon, the hill where King Arthur lies. More than half of the team's effort went into planning, and every game had a project manager with full powers. He gave the wish to concentrate on development as the reason for joining E2Soft [BIGKINDS-2612].
 
 **How many they were (added 2026-12-25):** six in December 1998, among them one planner, two artists and two programmers [KR-PAGES-2612]; twelve in June 1999 [PICS-1999-2612].
-**In the developers' association (found 2026-12-28):** in August 1999 Abalon was one of the twelve firms of 한국게임개발자협회, with 손노리, 조이맥스, KRG, 하이콤 and others [BIGKINDS-2612].
+**In the developers' association (found 2026-12-28):** in August 1999 Abalon was one of the twelve firms of 한국게임개발자협회, with 손노리, 조이맥스, KRG, 하이콤 and others [BIGKINDS-2612]. The association, later called 한국게임개발사협회 or KGCA, names **Abalon Studio** among its sixteen firms still in December 2000 and January 2001, after the merger. On the site of its games school the studio stands first in the list of July 2001; from 23 August 2001 E2Soft stands there in its place [KGCA-2612].
 
-> Two secondary sources disagree with the press and are recorded here so they are not re-imported: a 2011 DCInside company chronology frames Abalon as *one of E2Soft's in-house teams* from Sept 1999 [DC-CHRONO], and a 2019 Korean blog dates the absorption to 2002 [JAMPURI]. The dated press (May 2000, ~1.3 bn won) stands. **Corroborating how close the companies sat:** in March 2001 Gamemeca's own CMS listed E2Soft and "our company" Gamemeca on **one phone number (02-3142-6811)** [GMECA-ADMIN], while E2Soft's ads printed Abalon's own line separately (02-335-2845) ⭑ [KGMA].
+> Two secondary sources disagree with the press and are recorded here so they are not re-imported: a 2011 DCInside company chronology frames Abalon as *one of E2Soft's in-house teams* from Sept 1999 [DC-CHRONO], and a 2019 Korean blog dates the absorption to 2002 [JAMPURI]. The dated press (May 2000, ~1.3 bn won) stands. **Corroborating how close the companies sat:** in March 2001 Gamemeca's own CMS listed E2Soft and "our company" Gamemeca on **one phone number (02-3142-6811)** [GMECA-ADMIN], while E2Soft's ads printed Abalon's own line separately (02-335-2845) ⭑ [KGMA]. **2026-12-28:** Gamemeca was E2Soft's own: by the trade press of April 2000 the publisher had just founded it, and in August 2001 it still ran it [INEWS-MERGER].
 
 | Person | Role | KO | Source |
 |---|---|---|---|
@@ -88,3 +88,5 @@ If you were part of **Abalon**, **E2Soft**, or worked on the **Acclaim** deal �
 [PICS-1999-2612]: ../research/sources.md#pics-1999-2612
 [AB-SITE-2612]: ../research/sources.md#ab-site-2612
 [POWERZINE-WEB-2612]: ../research/sources.md#powerzine-web-2612
+[INEWS-MERGER]: ../research/sources.md#inews-merger
+[KGCA-2612]: ../research/sources.md#kgca-2612

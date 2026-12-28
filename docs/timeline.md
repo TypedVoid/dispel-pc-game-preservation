@@ -5,20 +5,23 @@
 | Date | Event | Conf. / Source |
 |---|---|---|
 | 1998-09-17 → 10-30 | E2Soft's logo video — the one that still opens Dispel — is made on 09-17, eight days before the firm is incorporated (09-25); it is on the disc of 「날아라 슈퍼보드」, sold from 10-30 | C [IA-FLYINGSB] [KGPC-2611] |
+| **1998-11-11** | ⭐ The first number of the magazine 게임마니아 is out, by the National Library's record, with a preview of *Dispel* on p. 60: five days before the announcement. We know the page from an index, not by sight | C for the date, the page by the index [NLK-SHELF-2612] [KGDB-2612] |
 | **1998-11-16** | Abalon (founded early 1998, 대표 박창식) announces that the **first version** of the RPG *Dispel* is finished and that the game will be out in the first half of 1999, with online games to follow — the earliest press record | C [ETNEWS-ARCH] |
 | **1998-12** (issue) | The first picture of the game in print that we know, in *PC챔프*: a man in white throws a ball of fire before a wall of rock. Abalon has six people; an online edition is planned as well | C [PICS-1999-2612] |
+| **1998-12-25** | Abalon's first advertisement, in the January issue of *PC파워진*: a verse from *The Lord of the Rings*, the game named only faintly behind it. The second, out on 25 April 1999, says that *Dispel* was shown at the Tokyo Game Show and promises play for eight | C [POWERZINE-ADS-2612] |
 | **1999-01/02** | The first look at the whole screen, in *PC파워진*: a screen framed with bones, no panel, English text in the town and in the shop; by the text less than a tenth finished, and made for the American and European market | C [PICS-1999-2612] |
 | **Feb 1999** | *Dispel* previewed in **PC챔프/PC파워진** (feature + dev interview, pp. 199–203 per the KGMA scan; NAMU's older "199–202" superseded) → already in development | C [KGMA] [NAMU] |
-| **Spring 1999** | Shown at **Tokyo Game Show**, booth in the **Korea pavilion** — dev page says "3월", the era press report says "지난 4월" (PC게임매거진 1999-05 p.152) ⇒ **TGS Spring 1999, press-dated** | C [AB-NEWS-2000] [KGMA] |
+| **Spring 1999** | Shown at **Tokyo Game Show**, booth in the **Korea pavilion** — dev page says "3월", the era press report says "지난 4월" (PC게임매거진 1999-05 p.152) ⇒ **TGS Spring 1999, press-dated**. **2026-12-28:** ⭐ 19 to 21 March 1999; the organiser's own list names ディスペル first among nine titles in the Korean booth, which the software association KOSA ran [TGS99S-2612] | C [AB-NEWS-2000] [KGMA] |
 | **1999-03-31** | Ministry of Culture & Tourism's first pre-production grant: 11 works out of 72; *Dispel* is one of the three in the top tier (**₩30 million each**; certificates handed over 04-26) — Abalon's own page calls it the 대상 (grand prize) | C [ETNEWS-ARCH] [AB-NEWS-2000] |
 | **1999-05-13 → 15** | **E3, Los Angeles** — by Abalon's own account Dispel took part ("5월 LA에서 열린 E3쇼") and drew interest from overseas majors; the Korean joint booth's printed roster (16 firms) does not name Abalon, and with 한빛소프트 those sixteen are all seventeen Korean exhibitors — so Abalon did not exhibit; most likely its people showed the game in meetings | C (the developer's claim) [AB-NEWS-2000]; rosters [SHOWS-E3-1999] [ETNEWS-ARCH] |
 | **1999-05 (issue)** | PC파워진's own TGS report names the Korea-pavilion co-exhibitors (Hicom, KRG Soft, Grimsoft, Tarp System) ⭑; 이상균 (29) tells the grant story — the pitch stressed the **US/European market** ⭑ | C [KGMA] |
 | **1999-05 → 07** | *PC파워진* shows a second screen, with a panel of dark stone, and network play with English chat (May); the panel of the finished game appears in July. **Daemonlon is said to be the first country made** | C [PICS-1999-2612] |
+| **1999-06 → 07** (issues) | Abalon's advertisement in *PC파워진* bears the subtitle **Lord of Darkness**; the ones of January and May do not have it yet, and in the August issue it is gone | C [POWERZINE-ADS-2612] |
 | ~1999 / **1999-08** | Music production by **LYON MUSIC** announced; era press (1999-08 ⭑): the studio was founded Dec 1998 (대표 안용진), moved into games in May 1999, Dispel its first game score — **choir in the opening** | C [AB-NEWS-2000] [KGMA] |
 | **1999-08-01** | The day E2Soft later declares to the program register as Dispel's **date of creation** — two weeks before SICAF '99, and just inside the one-year limit for registering it | C (as declared) [KR-PROGREG-2612] |
 | **1999-08-13 → 20** | **SICAF '99** (COEX, Seoul) — Abalon among the first game companies at the festival; public play sessions of the games; a daily names Dispel among the demos to be shown | C [SHOWS-9901] [BIGKINDS-2612] |
 | **1999-08-17** | A daily portrays the Korean game developers' association: Abalon is one of its twelve firms, and *Dispel* one of the titles that players wait for | C [BIGKINDS-2612] |
-| **1999-09-05 → 07** | **ECTS 1999** (London) — Abalon in the Game Promotion Center's joint booth "Korea Infinity" | C [SHOWS-9901] |
+| **1999-09-05 → 07** | **ECTS 1999** (London) — Abalon in the Game Promotion Center's joint booth "Korea Infinity". **2026-12-28:** *PC Player* of October 1999 lists Abalon there with *Dispel* (known from an index, the page not seen) [KGDB-2612] | C [SHOWS-9901] |
 | **Sep 1999** | **PC파워진 1999-09 cover-CD** carries Dispel promo content incl. a **gameplay video**, `DISPEL_ad.exe` on disc 2; it shows the old Tomb of the Former Popes, rebuilt before the release, whose pieces still lie in the finished files | C [KGMA] [PICS-1999-2612] [POWERZINE-9909-2612] |
 | **1999-09-20** | ⭐ **Abalon's page with seven pictures goes up in the form saved on 7 October: four of them are screens of an English demo, with the mark DISPEL DEMO.** In Seoul it was the early morning of the 21st. Two weeks after ECTS | C for the page and the pictures; that the files of 1999 were already these is our inference [DEMO-SHOTS-2612] |
 | **by 1999-09-21** | The advertising film `dispel_ad4.zip`, lost today, is ready: Abalon's new Korean pages link it | C [AB-SITE-2612] |
@@ -34,6 +37,7 @@
 | **2000-01-21 → 02-13** | **The closed single-player beta runs**, two discs, forty-odd testers (*PC파워진*'s report has it end on 14 February) [BETA-2000]; bug reports via a password-protected tester board (its sole Wayback trace = a 401 capture); afterwards "98% of system bugs fixed", release then planned for April | C [KGMA] [AB-BETA] |
 | **2000-01-20** | ⭑ **977 files of the finished game are made in one afternoon, 14:38 to 17:17, the day before the beta discs are posted**: the second colour set, by our inference made for those discs. A list with checksums to test a found beta against | C for the dates [DISC-DATES-2612] |
 | **2000-03** | E2Soft already offers retail Dispel copies as map-contest prizes, ahead of the release (PC파워진 2000-03 p.361 ⭑) | C [KGMA] |
+| **~2000-03** | ⭐ **The second beta test of the base game**: Abalon speaks of it in the April issue of *PC파워진*, and the magazine counts two tests in all (found 2026-12-28) | C for the test, the month is our inference [BETA-2000] |
 | **2000-03-17** | Daum Communications allies with E2Soft; the Hyundai-Daum fund takes a stake — about ₩800m by Daum's release, 10% for ₩1 billion by 전자신문 [ETNEWS-ARCH]; E2Soft holds the online content of PC파워진 / 게임파워 / 넷파워 | C [DAUM-2000] |
 | **2000-03-27** | E2Soft sells two other games to Taiwan and says that **Acclaim is interested in *Dispel***; the earliest mention of Acclaim we know | C [POWERZINE-WEB-2612] |
 | **2000-04** | *PC파워진* prints pictures of builds marked "Beta Ver." and once "TEST VER 1.", with a Shereg that the finished game does not have; release planned for May | C [EARLYPICS-2612] [MAPS-2612] |
@@ -53,13 +57,14 @@
 | **2000-06-13** | 경향신문 reports **ten thousand-odd copies sold** within a month of the release | C (as reported) [BIGKINDS-2612] |
 | **2000-06-20 → 11-20** | **Taiwan**: Smec's entry returns under a Chinese title, **封魔誌 (Dispel)**, NT$780, due October, then November 2000; in the issue of 2000-12-20 it is gone. The game came out with another publisher and under another title in September 2001 | C [SMEC-TW-2612] |
 | **2000-06-21** | Official `feature.htm` live on e2soft.com | C [E2-SITE] |
+| **2000-06-21 and 23** | The web magazine *Aha! gamer* has a guide to *Dispel* (lost), and then E2Soft's plan: **the English master goes to Acclaim about the end of July 2000**, when the battle server is ready. That server came half a year later, as *Colosseum* (found 2026-12-28) | C, as announced [AHAGAMER-2612] |
 | **2000-06-24** | Gamemeca review published | C [GMECA-REV] |
 | **2000-07-04** | Patch **1.31** uploaded to the 자료실 (chronology corrected 2026-08-05 — the old "2001-03-07" figure was just e2soft.com's Wayback capture date). Its program was linked on 30 June and brings the test console, with Korean answers | C [GMECA-LIB] [E2-PATCHES] [CONSOLE-2612] |
 | **≥2000-06 (inferred)** | **A new English data set made** (the first English text is of 1999 [ENGLISH-9910-2612]) — the English layer in the TW/ES data sits on 1.31-era Korean data (zero-padded fields; content frozen late June 2000); the same window in which the English master was due for delivery to Acclaim (PC파워진 2000-07) | C (inference) [STOREDB-EN] [KGMA] |
 | **2000-07-24** | **Dispel is entered in the Korean register of computer programs**, no. S-2000-004889 (응용프로그램). The law then required a copy of the program to be handed in with the application — that copy may still be under seal at the Korea Copyright Commission | C [KR-PROGREG-2612] |
 | **2000-07 (issues)** | ⭐ **The lost patches go out on magazine discs:** 1.22 with *Net Power*, 1.23 with *PC파워진*, each on disc 2 | C, printed guides [NETPOWER-0007-2612] [POWERZINE-0007-2612] |
 | **2000-08 (issue)** | **PC파워진's 5th-anniversary double-disc issue ships Patch 1.31 on disc 2** (`\Patch\Patch131.exe`, disc guide p.191 ⭑) — the print-confirmed carrier; the 게임파워/넷파워 September "1.31" lines are ads for it (corrected 2026-09-14). Same issue: mail-order ad, 29,700원 posted home ⭑ | C [KGMA] |
-| **2000-08-09→15** | **DIFECA 2000** (동아·LG festival, SETEC Seoul) — **Abalon booth promotes Dispel**; fan-guild meetup at the booth (found 2026-08-04). **Press-confirmed 2026-09-14**: PC파워진's show report says a Dispel **video** ran throughout the festival ⭑ [KGMA]; Gamemeca's visitor poll gave away ~24 retail copies in Sept 2000 [GMECA-DIFECA-PRIZE] | C [DIFECA-2000] [HELLES-13QA] [KGMA] |
+| **2000-08-09→15** | **DIFECA 2000** (동아·LG festival, SETEC Seoul) — **Abalon booth promotes Dispel**; fan-guild meetup at the booth (found 2026-08-04). **Press-confirmed 2026-09-14**: PC파워진's show report says a Dispel **video** ran throughout the festival ⭑ [KGMA]; Gamemeca's visitor poll gave away ~24 retail copies in Sept 2000 [GMECA-DIFECA-PRIZE]. **2026-12-28:** by the show's own list stand no. 24, E2Soft and Abalon Studio together, with *Dispel* [DIFECA-SITE-2612] | C [DIFECA-2000] [HELLES-13QA] [KGMA] |
 | **2000-08-18** | E2Soft files the **E2NET** trademark — the name of the battle-net service Dispel's multiplayer was to run on (registered 2002-04-02, later lapsed); Abalon never filed any mark | C [TM-2610] |
 | **2000-08-29** | E2Soft's investor in print: the **Acclaim supply contract was signed at E3 2000**; E2Soft has "even set up a joint venture in Japan" | C [DAILIES-2611] |
 | **2000-08-30/31** | **English marketing site built & uploaded** (`/e2/english/dispel/` — WS_FTP logs; `main.htm` revised 09-18) — the export push ramping directly into ECTS 2000 | C [E2-ENG] |
@@ -103,6 +108,7 @@
 | **2001-07-20** | **Taiwan**: *軟體世界* 148 goes on sale with a full-page preview of 神鬼戰將, due in August from T-Time (光譜資訊) [SMEC-TW-2612]; the games site GameBase previews it the same day, with E2Soft's pictures and their English captions [GAMEBASE-2612] | C [SMEC-TW-2612] [GAMEBASE-2612] |
 | **2001-08-17** | The Korean game channel Ongamenet looks back at *Dispel* in a column on games that had bad luck: much hoped for, fairly judged, below expectations | C [ONGAME-2612] |
 | **2001-08-23** | Taiwanese `Dispel.exe` linked; the Taiwanese data was translated over an **English** `STORE.DB` ⇒ English game text existed by this date and went to licensees | C [STOREDB-EN] [IA-CANG-ISO] |
+| **2001-07-21 → 08-23** | The studio's name goes: on the site of the games school of the developers' association KGCA, E2Soft takes the place of Abalon Studio in the list of member firms | C [KGCA-2612] |
 | **2001-08-24** | **Taiwan**: T-Time puts the release off from 15 August to 20 September, as a player reports on GameBase's board; it came a week earlier than that | C [GAMEBASE-2612] |
 | **2001-08-25** | T-Time (光譜資訊) puts up its 神鬼戰將 page — planned release 08-15, NT$780, 2 CDs; one screenshot carries an English E2Soft marketing caption | C [TTIME-WEB] |
 | **2001-09-13** | **Taiwan**: 神鬼戰將 released by T-Time (discs mastered 2001-09-04; announced for 8/15) | C [TTIME-WEB] [DISCS] |
@@ -135,7 +141,7 @@ Previously flagged "unverified" here — **that was wrong**. The developers' own
 ## Open dating questions
 
 - Exact **Korean retail launch day** — narrowed to **2000-04-27 → 05-03** [KR-RELEASE]; the day itself is still open. **U**
-- ~~Pin the years of the 1999 shows~~ → **TGS 1999 pinned by era press 2026-08-05** (PC게임매거진 1999-05 show report [KGMA]); **E3 1999** stays inferred from the dev page (past tense, current Jan 2000) + the printed May-1999 attendance plan — a dated E3 catalogue/daily would fully close it. **2026-11-25:** the pavilion's printed roster does not name Abalon [SHOWS-E3-1999]; the open point is now *how* Dispel was shown there.
+- ~~Pin the years of the 1999 shows~~ → **TGS 1999 pinned by era press 2026-08-05** (PC게임매거진 1999-05 show report [KGMA]); **E3 1999** stays inferred from the dev page (past tense, current Jan 2000) + the printed May-1999 attendance plan — a dated E3 catalogue/daily would fully close it. **2026-11-25:** the pavilion's printed roster does not name Abalon [SHOWS-E3-1999]; the open point is now *how* Dispel was shown there. **2026-12-28:** Tokyo is settled by the organiser's own list [TGS99S-2612].
 - Precise dates of the **1.43 / 1.44** patches. **U**
 - **Colosseum**: 2001-01-29 service start [GMECA-5646] vs Ruliweb's DB date 2001-02-01 [RULIWEB-4213]; the public patch went out 2001-03-12 — both earlier dates are beta-era. **U**
 
@@ -252,3 +258,10 @@ Previously flagged "unverified" here — **that was wrong**. The developers' own
 [BUILDS-2612]: ../research/sources.md#builds-2612
 [POWERZINE-9909-2612]: ../research/sources.md#powerzine-9909-2612
 [GAMEEXPO-2000]: ../research/sources.md#gameexpo-2000
+[DIFECA-SITE-2612]: ../research/sources.md#difeca-site-2612
+[AHAGAMER-2612]: ../research/sources.md#ahagamer-2612
+[TGS99S-2612]: ../research/sources.md#tgs99s-2612
+[KGCA-2612]: ../research/sources.md#kgca-2612
+[POWERZINE-ADS-2612]: ../research/sources.md#powerzine-ads-2612
+[KGDB-2612]: ../research/sources.md#kgdb-2612
+[NLK-SHELF-2612]: ../research/sources.md#nlk-shelf-2612

@@ -1,6 +1,6 @@
 # The test builds in print, January to July 2000: every picture a file of its own
 
-65 pictures, saved one by one on 2026-12-25 so that each can be opened, measured and compared [PRINTS-2612]. No copy of these builds is known; what the pictures tell about them is in [`../README.md`](../README.md) and in [`../../../lost-media/03-beta.md`](../../../lost-media/03-beta.md). The advertisement of March, from which eighteen of them are cut, can be seen as whole pages in [`../../adverts/`](../../adverts/README.md), in the darker print of April.
+65 pictures, saved one by one on 2026-12-25 so that each can be opened, measured and compared [PRINTS-2612]. No copy of these builds is known; what the pictures tell about them is in [`../README.md`](../README.md) and in [`../../../lost-media/03-beta.md`](../../../lost-media/03-beta.md). The advertisement of March, from which eighteen of them are cut, can be seen as whole pages in [`../../adverts/`](../../adverts/README.md), in the darker print of April. **One more on 2026-12-28,** p. 269 of the April issue: 66 in all.
 
 They are cut from the pages of Gamemeca's magazine viewer, about 978×1350 pixels each, the largest copies we know: byte for byte the same pages lie in the Internet Archive. PNG, without loss; **nothing was enlarged or brightened.** The number after `p` is the printed page. Corners covered by another picture or by a caption are so in the magazine. ↻ = printed at an angle, turned upright by us and therefore a little softer.
 
@@ -110,6 +110,14 @@ They are cut from the pages of Gamemeca's magazine viewer, about 978×1350 pixel
 | <img src="2000-04_p207_inventory_1.png" width="230" alt="dressing the hero, step 1"> | dressing the hero, step 1 | [`2000-04_p207_inventory_1.png`](2000-04_p207_inventory_1.png)<br>239×187, 67,803 B<br>`40c8eb64062508413595940451ccfe4f` |
 | <img src="2000-04_p207_inventory_2.png" width="230" alt="step 2"> | step 2 | [`2000-04_p207_inventory_2.png`](2000-04_p207_inventory_2.png)<br>239×188, 71,420 B<br>`9053a86802f1ae7621682b42ea0ed429` |
 | <img src="2000-04_p207_inventory_3.png" width="230" alt="step 3"> | step 3 | [`2000-04_p207_inventory_3.png`](2000-04_p207_inventory_3.png)<br>240×189, 75,278 B<br>`87a4fe5231370cb4a12b850575d6adff` |
+
+## *PC파워진*, April 2000, p. 269 (added 2026-12-28)
+
+Picture 210 of the scan in <https://archive.org/details/gamechamp>. It stands beside a short text on *Dispel* in a piece on thirty Korean games, the text that speaks of **two beta tests** [BETA-2000].
+
+| Picture | What it shows | File |
+|---|---|---|
+| <img src="2000-04_p269_wall_of_fire.png" width="230" alt="a wall of fire in a dungeon, messages in the panel below; the left edge cut off"> | the wall of fire once more; here nothing covers its right half, as something does in the other prints, but the page cuts off the left edge. The panel says that a goblin takes 41 times the damage and dies | [`2000-04_p269_wall_of_fire.png`](2000-04_p269_wall_of_fire.png)<br>206×192, 55,101 B<br>`0304eef7b89416b81435cd6ef4ccff73` |
 
 ## Advertisement in *Game Power*, April 2000
 
