@@ -27,9 +27,9 @@ Made on 2001-03-18 (screens) and 2001-03-19 (caption slides). Overview: [`sheet_
 
 | Slide | What it shows |
 |---|---|
-| [`0.jpg`](slide_0.jpg) | **A map of the continent DMAN titled "DISPEL PLAYGUIDE"**, lettered in English — *shereg, aesh, yam, nahashi, the land of death, mountain karadia, maze of darkness, hill of earth, white dragon's lair, yeti's cave, remains of gods* and more. **Confirmed by the owner (2026-11-25): this is the map of DMAN that came as a bonus with the Korean edition** [OWNER] — the "world map" of the Korean box [NAMU]. The slide is the only reproduction of it we have (800×600) |
+| [`0.jpg`](slide_0.jpg) | **A map of the continent DMAN titled "DISPEL PLAYGUIDE"**, lettered in English — *shereg, aesh, yam, nahashi, the land of death, mountain karadia, maze of darkness, hill of earth, white dragon's lair, yeti's cave, remains of gods* and more; on the south coast of Yam *harl*, probably the port HARLOM of the first plan [AB-SITE-2612]. **Confirmed by the owner (2026-11-25): this is the map of DMAN that came as a bonus with the Korean edition** [OWNER] — the "world map" of the Korean box [NAMU]. The slide is the only reproduction of it we have (800×600) |
 | [`00.jpg`](slide_00.jpg) | Logo and hooded figure (Yass Hen) with the line **"Już 23 IV w Jubileuszowym Wydaniu PCWK!"** — the jubilee issue was announced for 23 April 2001 |
-| `1.jpg` | The in-game map of Aesh — tabs AESH / YAM / SHEREG; *barajel, tetae, mountain kardia, jeya, jaken, komae, guard camp, bandits' cave, goblins' cave* |
+| `1.jpg` | The in-game map of Aesh — tabs AESH / YAM / SHEREG; *barajel, tetae* (= FETAE)*, mountain kardia, jeya, jaken, komae, guard camp, bandits' cave, goblins' cave* |
 | `2.jpg` | **The character-creation screen with English labels** — CLASS: KNIGHT / WARRIOR / ARCHER / MAGICIAN; BONUS; SKILL: EDGED WEAP., BLUNTED WEAP., ARCHERY, POLE ARM, WIZARDRY; "CLASS Knight", H P 097, M P 026 |
 | `3.jpg` – `6.jpg`, `8.jpg` | Play: a walled town, a village, a smithy interior, a snowbound village with the spell bar open, a market |
 | `7.jpg` | The inventory and item screen — INVENTORY, H P / M P / STR / AGI / WIS / CON / OFF / DEF / TOH / TOD / MAG, DURATION, RESISTANCE, FLAME, DRAIN |
@@ -53,3 +53,4 @@ Made on 2001-03-18 (screens) and 2001-03-19 (caption slides). Overview: [`sheet_
 [ETNEWS-2001]: ../../research/sources.md#etnews-2001
 [GRAC-RATING]: ../../research/sources.md#grac-rating
 [OWNER]: ../../research/sources.md#owner
+[AB-SITE-2612]: ../../research/sources.md#ab-site-2612

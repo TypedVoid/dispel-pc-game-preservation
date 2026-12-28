@@ -57,6 +57,34 @@ Goal: a Dispel or Colosseum disc hiding in an unlabelled "box of old CDs". Such 
 | **Meshok** | Чернокнижник, Dispel | ❌ the known Russian jewel case ×3 |
 | 중고나라 · 번개장터 · Avito · Yahoo TW | — | not reachable today (403 / API gone / needs your click in the browser) |
 
+## Re-check 2026-12-26 and 27 — discs to buy, and Bunjang by photograph [MARKETS-2612C]
+
+⭐ **For sale: the discs with the lost Korean patches 1.22 and 1.23** [NETPOWER-0007-2612] [POWERZINE-0007-2612]**, and the disc with the first film of the game** [POWERZINE-9909-2612]. All five offers were still there on 2026-12-27.
+
+| What | Offer | Price without shipping |
+|---|---|---|
+| ***Net Power*, July 2000**, two CDs in one case, unused: disc 2 has **patch 1.22** | [Bunjang 380195742](https://globalbunjang.com/product/380195742), two sets | 15.87 dollars each |
+| ***PC파워진*, July 2000**, two CDs, used, both in the photographs: disc 2 has **patch 1.23** | [Bunjang 451357745](https://globalbunjang.com/product/451357745) | 7.94 dollars |
+| the same set, still sealed | [Bunjang 377306212](https://globalbunjang.com/product/377306212) | 7.94 dollars |
+| ***PC파워진*, September 1999**, two CDs, *Forgotten Saga* and *Metanyeo 2*, little used, **both discs in the photographs**: disc 2 has **the film `DISPEL_ad.exe`** | [Bunjang 310629167](https://globalbunjang.com/product/310629167) | 31.75 dollars |
+| the same set, much used; only the case is shown, not the discs | [Bunjang 439386579](https://globalbunjang.com/product/439386579) | 15.08 dollars |
+
+Shipping comes on top; the shop offers to join several purchases into one parcel. How to know the discs: [1.22](../assets/patch-1.22/README.md), [1.23](../assets/patch-1.23/README.md), [the film](../assets/trailer-1999-09/README.md). What to do with them: [manual-tasks.md](manual-tasks.md), 1.41 and 1.59. ⚠ *Forgotten Saga* and *Metanyeo 2* are also offered alone, in their shop boxes; those have no film.
+
+**How to search there:** by the full games that an issue gave away. Sellers seldom name the magazine.
+
+| Venue | How it was searched | Result |
+|---|---|---|
+| **Bunjang Global** (`globalbunjang.com`) | in the browser: by name, sold offers too; some 2,800 titles; 121 mixed offers and some twenty single supplements by photograph | ❌ no *Dispel*, no *Colosseum*, no beta; ⭐ the sets above |
+| **KOBAY** | both magazines, and the games on their discs | ❌ only the *Net Power* set of August 2000; nothing for *Forgotten Saga* and *Metanyeo 2* (27 December) |
+| **Hellomarket** | 넷파워 | ❌ nothing |
+| **eBay** | through a search engine only; its rules forbid automated visits | ❌ no *Dispel*; a few sellers have Korean PC games, some from magazine discs |
+| **Three more countries, asked for the first time (27 December)** | Okazii (Romania) and Marktplaats (Netherlands) by the name of the game, Mudah (Malaysia) for magazines with discs | ❌ nothing: Okazii turns *dispel* into *display*, Marktplaats shows fifteen unrelated computers |
+| 당근 (Daangn) · 중고나라 (Joongna) | not searched: the first closes its site to Claude, the second refuses our program (see [blocked-access.md](blocked-access.md)) | for the owner's own browser |
+| Kongfz (China) · Aukro (Czech Republic) · MercadoLibre (Latin America) · Leboncoin (France) · Wallapop (Spain) · Tradera (Sweden) · Carousell · Kleinanzeigen (Germany) · Subito (Italy) · Vatera (Hungary) | not searched: closed to programs, or no answer (see [blocked-access.md](blocked-access.md)) | for the owner's own browser, Kongfz first: [manual-tasks.md](manual-tasks.md), 1.53 |
+
+The search of Bunjang's shop looks at titles only, so a game inside a mixed lot shows only in the photographs. All the lots that the search found are looked at now (2026-12-27); new ones come every day.
+
 ## Re-check 2026-11-06 [MARKETS-2611]
 
 | Venue | New listings since 10-23 | Result |
@@ -150,3 +178,7 @@ Also seen: 하우PC 2001-08 and PC사랑 2002-03 cover CDs — the general-PC-ma
 [MARKETS-2612]: sources.md#markets-2612
 [MARKETS-2612B]: sources.md#markets-2612b
 [INFOREG-RU]: sources.md#inforeg-ru
+[MARKETS-2612C]: sources.md#markets-2612c
+[NETPOWER-0007-2612]: sources.md#netpower-0007-2612
+[POWERZINE-0007-2612]: sources.md#powerzine-0007-2612
+[POWERZINE-9909-2612]: sources.md#powerzine-9909-2612

@@ -9,10 +9,13 @@ the image out altogether, so there the script reads the archive's own header and
 
   python ia_packed_disc_read.py <item>                       every packed image of the item: volume, number of files, matches
   python ia_packed_disc_read.py <item> <archive>             one archive only
-  python ia_packed_disc_read.py <item> <archive> --all       print every path with date and size
+  python ia_packed_disc_read.py <item> <archive> --all       print every path with date and size, and the names of folders not reached
   python ia_packed_disc_read.py <item> --grep "demo|setup"   other search words (default: the names of the batch)
 
-What it cannot read: Macintosh (HFS) and UDF-only volumes, images whose directory lies more than 64 MB into the disc (most DVDs),
+A DVD that has only a UDF volume is read too, as far as its directory lies in the first 64 MB (added 2026-12-27).
+A disc has two directories, one with long names and one with DOS names; when the first lies at the end of the disc, the second is
+taken (added 2026-12-27; before that day such a disc gave no names, or only a few).
+What it cannot read: Macintosh (HFS) volumes, images whose directory lies more than 64 MB into the disc (many DVDs),
 and images that stand behind more than 200 MB of other data in a solid 7z file. For ZIP and RAR it warns when the packed file is much
 larger than its listed members.
 Keep it to one or two copies at a time: every image is unpacked on the Internet Archive's side.
@@ -22,6 +25,7 @@ sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ia_7z_members as Z
 import ia_listing_triage as T
+import udf_tree_walk as U
 from iso_tree_walk import Disc, geometry, walk
 
 UA = {'User-Agent': 'dispel-preservation/1.0 (lost-media research)'}
@@ -66,6 +70,25 @@ def folder_starts(disc, volume, joliet):
     return out
 
 
+def read_udf(buf, fill):
+    """The same answer as read_image() for an image that has a UDF volume only; buf grows by fill(n)."""
+    def fetch(_, start, n):
+        if start + n > FAR:
+            raise EOFError
+        fill(start + n)
+        if len(buf) < start + 1:
+            raise EOFError
+        return bytes(buf[start:start + n])
+    try:
+        v = U.Volume(U.Image('stream', fetch, keep=10 ** 6))
+        files = v.walk()
+    except EOFError:
+        return 'UDF only, the directory lies too deep in the image', '', [], []
+    except (ValueError, KeyError, IndexError, U.struct.error) as e:
+        return 'UDF only, not read: ' + str(e)[:60], '', [], []
+    return 'UDF, %.0f MB read' % (len(buf) / MB), v.label, [(name, when, size) for name, when, size in files if not name.endswith('/')], []
+
+
 def read_image(source, seconds=90, limit=36 * MB):
     """(note, volume name, [(path, date, size)], folders not reached) for one image, read from the start of its stream.
     source: an address, or a function that opens the stream."""
@@ -85,6 +108,8 @@ def read_image(source, seconds=90, limit=36 * MB):
     try:
         fill(5 * MB)
         g = geometry(bytes(buf))
+        if not g and any(bytes(buf[k * 2048 + 1:k * 2048 + 4]) == b'NSR' for k in range(16, 32)):
+            return read_udf(buf, fill)
         if not g:                                        # a disc for Macintosh and PC starts with 'ER' too, but has a volume
             return 'Macintosh disc, not read' if bytes(buf[:2]) == b'ER' else 'no ISO 9660 volume in the first %.0f MB' % (len(buf) / MB), '', [], []
         disc, plain, joliet = Part(source, bytes(buf), *g), None, None
@@ -97,6 +122,7 @@ def read_image(source, seconds=90, limit=36 * MB):
             elif v[0] == 2 and v[88:91] in (b'%/@', b'%/C', b'%/E'):
                 joliet = v
         end = lambda v: g[1] + (int.from_bytes(v[140:144], 'little') + int.from_bytes(v[132:136], 'little') // 2048 + 2) * g[0]
+        best = None                                      # one tree may lie at the end of the disc and the other at its start
         for volume, is_joliet in ((joliet, True), (plain, False)):
             if volume is None or end(volume) > FAR:
                 continue
@@ -109,8 +135,11 @@ def read_image(source, seconds=90, limit=36 * MB):
             files = walk(Part(source, bytes(buf), *g), volume[156:190], joliet=is_joliet)
             missing = [name for (s, name), stop in zip(folders, stops) if stop > len(buf)]
             name = volume[40:72].decode('utf-16-be' if is_joliet else 'latin-1', 'replace').strip('\0 ')
-            return '%.0f MB read' % (len(buf) / MB), name, files, missing
-        return 'the directory lies too deep in the image (a DVD?)', '', [], []
+            if best is None or len(missing) < len(best[3]):
+                best = ('%.0f MB read' % (len(buf) / MB), name, files, missing)
+            if not missing:
+                break
+        return best or ('the directory lies too deep in the image (a DVD?)', '', [], [])
     finally:
         stream.close()
 
@@ -177,8 +206,8 @@ def main():
                 if a.all or pattern.search(path):
                     print('    %s  %s  %d' % (path, date, n))
             for folder in missing:
-                if pattern.search(folder):
-                    print('    folder not reached but matching:', folder)
+                if a.all or pattern.search(folder):
+                    print('    folder not reached%s: %s' % (' but matching' if pattern.search(folder) else '', folder))
             time.sleep(1)
 
 

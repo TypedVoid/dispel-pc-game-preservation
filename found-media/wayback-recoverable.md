@@ -17,7 +17,7 @@ These *Dispel* materials are **live on the Wayback Machine** and can be pulled d
 
 > These patch a **Korean retail install** we don't yet have, but they are primary artifacts (build dates, version history). Patches also survive on **Abalon's own domain** [AB-CDX]: `…/20010419153851/http://www.abalonet.com/Patch141.exe` and `…/20010703114117/http://www.abalonet.com/Patch142.exe`. A **third independent Patch131.exe copy** survives on the HelleS fan-guild site (`…/20010524045144/http://helles.izky.net/dispel/download/Patch131.exe` [HELLES-DL]) — three-source checksum comparison possible. A later **v1.43** existed too (`DispelPatch143.exe` [CHOM]; Russian v1.43 reissue [OG-RU]). Patch **1.31's notes** record a **cut event** — *"Yam's Spooky Corn event had to be deleted"* [E2-PATCHES].
 
-> **Also archived:** Abalon's own site `abalonet.com/dispel/` (Korean redesign — `di_story1-3`, `di_features`, `di_faq`, `di_screenshot`, `di_character`, plus multiplayer pages `dispel_multi/`, `animation_multi`, `screenshot_multi`) [AB-SITE]. `wayback_grab.py` pulls these too.
+> **Also archived:** Abalon's own site `abalonet.com/dispel/` (Korean redesign — `di_story1-3`, `di_features`, `di_faq`, `di_screenshot`, `di_character`, plus multiplayer pages `dispel_multi/`, `animation_multi`, `screenshot_multi`) [AB-SITE]. **The page `dispel_multi/news.htm` of 6 February 2001 links to the program of the Colosseum beta; the file itself is not saved** (2026-12-25) [AB-MULTI-2612]. `wayback_grab.py` pulls these too.
 
 ## Russian publisher assets (found 2026-08-29, secured 2026-09-14) — [RU-PATCH101] [RUSSOBIT-NEWS]
 
@@ -51,13 +51,16 @@ These *Dispel* materials are **live on the Wayback Machine** and can be pulled d
 
 > Note: much on-page text is rendered as **images** (era-typical). The prologue is real text and has been paraphrased in [`docs/game.md`](../docs/game.md); scenario/system text likely needs OCR.
 
-## Art & screenshots (27 recoverable images) — [IMG-CDX]
+## Art & screenshots (63 addresses, 47 different pictures) — [IMG-CDX]
 
-The CDX contains ~120 image capture rows for `/dispel/img/`, but many are duplicate timestamps, 404s or redirects — **27 unique images are confirmed recoverable at HTTP 200**, including **7 character portraits** (`kisa-s01…s07`) and game screenshots (`steel/game1-s…game7-s`), plus `characterbig/`, icons and menu art. Full inventory with ready-to-use replay URLs: **[`../assets/image-manifest.tsv`](../assets/image-manifest.tsv)** (regenerate any time with the CDX API):
+~~The CDX contains ~120 image capture rows for `/dispel/img/`; 27 unique images are confirmed recoverable at HTTP 200, including 7 character portraits.~~ **Corrected 2026-12-25:** 16 of those 27 addresses led to HTML pages that the server had sent with status 200 when the pictures were gone. Asked by the *type* of the answer and on both names of the server, the archive holds **63 addresses with 47 different pictures** of the game: six small portraits and one large one, all seven small press pictures and three large ones, the menus of the Korean and the English page, the box, banners. All are kept: [`../assets/e2soft-site/`](../assets/e2soft-site/) and [`../assets/early-1999/`](../assets/early-1999/). Inventory with addresses and checksums: **[`../assets/image-manifest.tsv`](../assets/image-manifest.tsv)** (regenerate any time):
+
+**Added 2026-12-25:** the second name of the server, `ns.e2soft.com`, has saved what `www.e2soft.com` has not: three of the seven big screenshots, `steelbig/game2-b.gif`, `game3-b.gif` and `game5-b.gif` (640×480, July 2003), one of them **a screen of the English demo**, and a large character picture, `characterbig/kisa-b01.jpg` [DEMO-SHOTS-2612]. Ask both names, and look at the answer row by row.
 
 ```bash
-curl -s 'http://web.archive.org/cdx/search/cdx?url=e2soft.com/dispel/img&matchType=prefix&collapse=urlkey&output=text&fl=original,timestamp,statuscode' \
-  | grep -iE '\.(jpg|jpeg|gif|png)'
+for h in e2soft.com ns.e2soft.com; do
+  curl -s "http://web.archive.org/cdx/search/cdx?url=$h/dispel/img&matchType=prefix&filter=statuscode:200&filter=mimetype:image/.*&output=text&fl=original,timestamp,length"
+done
 ```
 
 Then download each as `https://web.archive.org/web/<timestamp>id_/<original>`.
@@ -99,3 +102,5 @@ Record `filename, bytes, md5, sha1, source_url, retrieved_date` in a `manifest.c
 [RUSSOBIT-NEWS]: ../research/sources.md#russobit-news
 [E2-ENG]: ../research/sources.md#e2-eng
 [TTIME-WEB]: ../research/sources.md#ttime-web
+[DEMO-SHOTS-2612]: ../research/sources.md#demo-shots-2612
+[AB-MULTI-2612]: ../research/sources.md#ab-multi-2612

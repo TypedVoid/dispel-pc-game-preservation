@@ -60,7 +60,7 @@ http://www.e2soft.com/kr/download/demo/demo00017_excalibug.exe  → 404
 ## 5. What the archive *does* have (see found-media)
 
 - Dispel retail patches **1.31 / 1.41 / 1.42** (real `.exe`, status 200).
-- The full `/dispel/html/` product mini‑site and ~27 recoverable `/dispel/img/` images (of ~120 capture rows) — inventory in [`../assets/image-manifest.tsv`](../assets/image-manifest.tsv).
+- The full `/dispel/html/` product mini‑site and ~~about 27 recoverable `/dispel/img/` images (of ~120 capture rows)~~ 47 different pictures *(corrected 2026-12-25)* — inventory in [`../assets/image-manifest.tsv`](../assets/image-manifest.tsv).
 - Other E2Soft games' demos/patches (Wanggun, War of Mirror, Samguk, Excalibug link, …).
 
 ## 6. Reproduce it yourself
@@ -78,7 +78,8 @@ curl -s 'http://web.archive.org/web/20011109172747id_/http://www.e2soft.com/kr/d
 
 ## 7. Domains checked
 
-- `e2soft.com` (+ `ns.e2soft.com`) — 14,002 CDX rows enumerated *(unfiltered `matchType=domain` query without `collapse`, run 2026-07-21; the commands in §6 show the narrower filtered variants)*.
+- `e2soft.com` (+ `ns.e2soft.com`) — 14,002 CDX rows enumerated *(unfiltered `matchType=domain` query without `collapse`, run 2026-07-21; the commands in §6 show the narrower filtered variants)*. ⚠ **2026-12-25:** the two names keep different things. The folder `/dispel/img/steelbig/` answers 404 at `e2soft.com`, but three of its seven pictures are saved at `ns.e2soft.com`, one of them a screen of the English demo [DEMO-SHOTS-2612]: "lost" has to be checked on every name of a server, row by row.
 - Possible Abalon domains: `abalonsoft.com`, `abalon.com`, `abalon-ent.com`, `abalongame.com` exist in CDX but are **unconfirmed** as the Korean studio (likely the unrelated western *AbalonSoft*). `abalon.co.kr` — 0 rows. Follow‑up in [`leads.md`](leads.md).
 
 **Conclusion:** the demo must be recovered from a third party (collector, magazine disc, mirror, foreign release). The rest of the search is organised in [`search-log.md`](search-log.md) and [`leads.md`](leads.md).
+[DEMO-SHOTS-2612]: sources.md#demo-shots-2612

@@ -6,7 +6,7 @@ Internet Archive, and write a checksum manifest.
 Zero dependencies (stdlib only). It downloads:
   * the confirmed Dispel retail patches (1.31 / 1.41 / 1.42),
   * the official product mini-sites (Korean e2soft.com + Abalon's own abalonet.com),
-  * (with --images) every archived image under both /dispel/img/ trees.
+  * (with --images) every archived image of the game's pages, from both names of E2Soft's server.
 
 For each file it records filename, byte size, MD5 and SHA-1 in output/manifest.csv,
 so the recovered set is verifiable and de-duplicated. Binaries are NOT committed to
@@ -57,10 +57,15 @@ CURATED = [
     ("ab_multi", "20010127184200", "http://www.abalonet.com/dispel_multi/dispel_multi.htm"),
 ]
 
-# Image trees to enumerate with --images
+# Image trees to enumerate with --images: (label, address prefix).
+# E2Soft's server answered under two names, and the Internet Archive kept different pictures of
+# each of them: the screen of the English demo is saved only under "ns." (found 2026-12-25).
 IMG_PREFIXES = [
-    "e2soft.com/dispel/img",
-    "abalonet.com/dispel/img",
+    ("img", "e2soft.com/dispel/img"),
+    ("img_ns", "ns.e2soft.com/dispel/img"),
+    ("img_kr", "e2soft.com/kr/games/dispel/image"),
+    ("img_en", "e2soft.com/e2/english/dispel"),
+    ("img_abalonet", "abalonet.com/dispel/img"),
 ]
 CDX = "http://web.archive.org/cdx/search/cdx"
 
@@ -81,20 +86,26 @@ def safe_name(label, original):
 
 
 def enumerate_images():
+    """The first real copy of every picture.
+
+    Status 200 is not enough: many later copies are empty HTML pages that the server sent with
+    status 200, so only answers of an image type count. The question must not use
+    collapse=urlkey, which would show the first copy only, good or bad.
+    """
     out = []
-    for pref in IMG_PREFIXES:
-        url = (f"{CDX}?url={pref}&matchType=prefix&collapse=urlkey&output=json"
-               f"&fl=original,timestamp,statuscode&limit=5000")
+    for label, pref in IMG_PREFIXES:
+        url = (f"{CDX}?url={pref}&matchType=prefix&output=json&filter=statuscode:200"
+               f"&filter=mimetype:image/.*&fl=original,timestamp&limit=5000")
         try:
-            data = json.loads(get(url, 60).decode("utf-8", "replace") or "[]")
+            data = json.loads(get(url, 60).decode("utf-8", "replace").strip() or "[]")
         except Exception as e:
             print(f"  ! CDX failed for {pref}: {e}", file=sys.stderr)
             continue
-        for row in data[1:]:
-            original, timestamp, status = row[0], row[1], row[2]
-            if status == "200" and original.lower().split("?")[0].endswith(
-                    (".jpg", ".jpeg", ".gif", ".png")):
-                label = "img_" + pref.split("/")[0].split(".")[0]
+        seen = set()
+        for original, timestamp in data[1:]:
+            path = original.split("://", 1)[-1].split("/", 1)[-1].split("?")[0].lower()
+            if path not in seen:
+                seen.add(path)
                 out.append((label, timestamp, original))
     return out
 
@@ -102,7 +113,7 @@ def enumerate_images():
 def main():
     ap = argparse.ArgumentParser(description="Grab recoverable Dispel assets from the Wayback Machine.")
     ap.add_argument("--out", default=os.path.join(os.path.dirname(__file__), "output"))
-    ap.add_argument("--images", action="store_true", help="also fetch all archived /dispel/img art")
+    ap.add_argument("--images", action="store_true", help="also fetch every archived picture of the game's pages")
     ap.add_argument("--list", action="store_true", help="list targets and exit")
     ap.add_argument("--sleep", type=float, default=0.5, help="delay between downloads (be polite)")
     args = ap.parse_args()

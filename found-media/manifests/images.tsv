@@ -1,5 +1,6 @@
 # Disc images: whole-image hashes, ISO9660 volume data and data-sector EDC check (computed 2026-10-08 by our own reader).
 # "owner" = the project owner's images (originals not in the repo). ES rows = the community CloneCD images inside the IA item Videogame_gghfgfrrr.
+# RU CD, added 2026-12-27: MD5 of the data alone (2048 bytes of each sector) 5a38e619a867e14bc735687a57e6fbc2 for all 280694 sectors, 754817005dbde1b60b6dbbdacb2d2f68 for the 280542 of the volume; both sums stand in a Russian database (PIPER-2612 in research/sources.md).
 # edc_* counts cover the data-track sectors of raw (2352-byte) images; 2048-byte images carry no EDC. See research/sources.md#discs.
 image	source	file	bytes	md5	sha1	crc32	sector_bytes	volume_label	pvd_created	volume_sectors	files	edc_ok	edc_bad	manifest
 KR CD1	owner	Dispel_1.mdf	649791744	38b3b73ea8244bbf00524be86d4e6e36	a8bb94c822661ea6521fdfe94b3e040b3aa9783b	13d5b49f	2352	DISPEL_1	20000427022603	276120	34	276120	0	dispel-kr-cd1.tsv

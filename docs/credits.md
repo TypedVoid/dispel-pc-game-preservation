@@ -30,8 +30,8 @@ Credits for *Dispel* (디스펠), presented by **Abalon Studio**. The staff list
 | Game engine | Jong‑hun Park, Dae‑woo Kim | C |
 | Network programming | Jung‑Baeck Park | C |
 | Editor programming | Dae‑woo Kim | C |
-| Sound & Music | **Yong‑jin An (안용진)** / **LYON MUSIC** — studio also credited for K‑pop group **god** and film/TV scores [AB-NEWS-2000]; era press (1999-08 ⭑): LYON MUSIC founded Dec 1998 with 안용진 as 대표, Dispel its first game score, choir in the opening [KGMA]; the commission for music and sound effects is reported in 전자신문 of 1999-09-08 [BIGKINDS-2612] | C |
-| Special Thanks | In‑seok Seo (E2Soft CEO), Chris Ryu, Kim Dae‑yeon, Rachel Ko, Lee Teack‑kyo, "Dark Son", Robert Lee — the full list as rolled in `Credit.avi` [DISCS] | C |
+| Sound & Music | **Yong‑jin An (안용진)** / **LYON MUSIC** — studio also credited for K‑pop group **god** and film/TV scores [AB-NEWS-2000]; era press (1999-08 ⭑): LYON MUSIC founded Dec 1998 with 안용진 as 대표, Dispel its first game score, choir in the opening [KGMA]; the commission for music and sound effects is reported in 전자신문 of 1999-09-08 [BIGKINDS-2612]. Planned in January 2000 as well: a choir of about thirty for the opening, and for the staff roll a song by the group Crushed Skull (크러쉬드 스컬) with the session guitarists Ham Chun-ho (함춘호) and Lee Geun-hyung (이근형), with a music video that did not reach the game [AB-SITE-2612] | C |
+| Special Thanks | In‑seok Seo (E2Soft CEO), Chris Ryu, Kim Dae‑yeon, Rachel Ko, Lee Teack‑kyo, "Dark Son", Robert Lee — the full list as rolled in `Credit.avi` [DISCS]. **2026-12-26:** a "Chris" was the contact for foreign distributors at E2Soft's parent in 1999, perhaps Chris Ryu [POWERZINE-WEB-2612] | C |
 | *Not in the credits* | **장홍탁** — by a seminar notice of 2002-08-21 made Dispel's videos and part of the game in 1999, later at Wemade [DAUM-CAFE-2612] | C (own account) |
 
 > A "Movie Directing & Editing" credit strongly implies the game contained **FMV / intro movies** *(inference from the credit role; the retail ISOs confirm it in practice)* — a preservation target in its own right (see [`../lost-media/04-trailers-press.md`](../lost-media/04-trailers-press.md)).
@@ -93,3 +93,5 @@ The list above is not exhaustive and some English↔Korean identities are unconf
 [BETA-2000]: ../research/sources.md#beta-2000
 [BIGKINDS-2612]: ../research/sources.md#bigkinds-2612
 [DAUM-CAFE-2612]: ../research/sources.md#daum-cafe-2612
+[AB-SITE-2612]: ../research/sources.md#ab-site-2612
+[POWERZINE-WEB-2612]: ../research/sources.md#powerzine-web-2612

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """iso_tree_walk.py — full ISO9660/Joliet tree walk over HTTP Range for raw disc images IA cannot list (.bin/.mdf/.img/.nrg,
-and PowerISO "DAA" images, which people upload with the name .iso).
+PowerISO "DAA" images, which people upload with the name .iso, and UltraISO's packed .isz).
 
 Reads the first --mb MB, detects sector geometry (2048/2352/2448/2336/2340/2368, data offset up to 1 MB),
 prefers the Joliet tree (long names), walks every directory (extents outside the buffer fetched by Range,
@@ -10,9 +10,10 @@ capped), and greps every path + flags big exe/zip by size/date like p19_ia_listi
   python iso_tree_walk.py run          # walk every item ia_listing_triage.py left as 'fail' -> output/ia_listing/state_raw.json
   python iso_tree_walk.py one <url>    # print the tree of one image (http(s) URL of a .bin/.mdf/.img/.nrg/.iso)
   python iso_tree_walk.py gz <url>     # same for a compressed .iso.gz / .iso.xz, streaming only its start
+A raw image that begins with music (a game with CD audio, a CD Extra) is searched for its data track (added 2026-12-27).
 Stdlib only. Extends iso_dir_probe.py (path table only) to every file name, with Joliet long names.
 """
-import json, os, re, struct, sys, time, urllib.parse, urllib.request, zlib
+import bz2, json, os, re, struct, sys, time, urllib.parse, urllib.request, zlib
 sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 UA = {'User-Agent': 'dispel-preservation/raw-tree-probe (lost-media research; 1 req/s)'}
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'output', 'ia_listing'); os.makedirs(D, exist_ok=True)
@@ -77,6 +78,36 @@ def geometry(buf):
     return None
 
 
+def data_track(url):
+    """(sector size, base, hdr, first sector) of the data track in a raw image that begins with music, or None. Sectors carry their own address."""
+    def at(start, n):
+        return rng(url, start, n)
+
+    def syncs(b):
+        return [m.start() for m in re.finditer(re.escape(b'\0' + b'\xff' * 10 + b'\0'), b)]
+    with urllib.request.urlopen(urllib.request.Request(url, headers=dict(UA, Range='bytes=0-0')), timeout=90) as r:
+        size, url = int(r.headers.get('Content-Range', '/0').rsplit('/', 1)[-1]), r.geturl()
+    step, hit = max(size // 48, 1 << 20), None
+    for start in range(0, size - 40000, step):
+        found = syncs(at(start, 32768))
+        if found:
+            hit = start + found[0]; break
+    if hit is None:
+        return None
+    ss = min([b - a for a, b in zip(found, found[1:])] or [2352])
+    if ss not in (2352, 2448):
+        return None
+    base, lo = hit % ss, max(0, hit - step) // ss
+    hi = (hit - base) // ss
+    while hi - lo > 1:                                   # music before, data after: halve the distance
+        mid = (lo + hi) // 2
+        lo, hi = (lo, mid) if syncs(at(base + mid * ss, 16)) == [0] else (mid, hi)
+    head = at(base + hi * ss, 16)
+    m, s, f = ((x >> 4) * 10 + (x & 15) for x in head[12:15])
+    first = (m * 60 + s) * 75 + f - 150
+    return ss, base + (hi - first) * ss, 24 if head[15] == 2 else 16, first
+
+
 class Daa:
     """PowerISO image (magic "DAA", usually uploaded with the name .iso): the disc is cut into chunks packed with raw
     deflate, and a table of their packed sizes stands before the data - so any part can be read by Range requests."""
@@ -101,8 +132,36 @@ class Daa:
         return out[start - a * self.chunk:][:n]
 
 
+class Isz:
+    """UltraISO image (magic "IsZ!"): chunks packed with zlib or bzip2, stored as they are, or left out because they are all
+    zero. The table of their sizes and kinds is masked with the inverted magic."""
+
+    def __init__(self, url, head):
+        _, _, _, _, _, _, locked, _, count, self.chunk, w, _, po, _, do, _ = struct.unpack('<4s2BIHIBQ2I2B3IB', head[:48])
+        if locked or not po or not 2 <= w <= 4:
+            raise ValueError('isz-locked-or-unknown')
+        t = head[po:po + count * w] if len(head) >= po + count * w else rng(url, po, count * w)
+        key = bytes(255 - c for c in b'IsZ!')
+        t = bytes(c ^ key[i & 3] for i, c in enumerate(t))
+        self.url, self.pos, p = url, [], do
+        for i in range(0, len(t) - w + 1, w):
+            v = int.from_bytes(t[i:i + w], 'little'); kind, n = v >> (8 * w - 2), v & ((1 << (8 * w - 2)) - 1)
+            self.pos.append((p, n, kind)); p += n if kind else 0
+
+    def read(self, start, n):
+        a, b = start // self.chunk, min((start + n - 1) // self.chunk, len(self.pos) - 1)
+        if a > b:
+            return b''
+        p0, (pe, ne, ke) = self.pos[a][0], self.pos[b]
+        raw, out = (rng(self.url, p0, pe + (ne if ke else 0) - p0) if pe + (ne if ke else 0) > p0 else b''), []
+        for p, k, kind in self.pos[a:b + 1]:
+            d = raw[p - p0:p - p0 + k]
+            out.append(bytes(k) if kind == 0 else d if kind == 1 else zlib.decompress(d) if kind == 2 else bz2.decompress(b'BZh' + d[3:]))
+        return b''.join(out)[start - a * self.chunk:][:n]
+
+
 def fetch(url, start, n):
-    return url.read(start, n) if isinstance(url, Daa) else rng(url, start, n)
+    return url.read(start, n) if isinstance(url, (Daa, Isz)) else rng(url, start, n)
 
 
 class Disc:
@@ -213,19 +272,23 @@ def tree(url):
     buf = rng(url, 0, MB * 1024 * 1024)
     if len(buf) < 65536:  # short read (connection dropped): one retry
         time.sleep(5); buf = rng(url, 0, MB * 1024 * 1024)
-    if buf[:4] == b'DAA\0':
+    if buf[:4] in (b'DAA\0', b'IsZ!'):
         try:
-            url = Daa(url, buf); buf = url.read(0, int(MB * 1024 * 1024))
-        except (ValueError, zlib.error) as e:
+            url = (Daa if buf[:3] == b'DAA' else Isz)(url, buf); buf = url.read(0, int(MB * 1024 * 1024))
+        except (ValueError, OSError, zlib.error) as e:
             return None, str(e)
-    g = geometry(buf)
+    g, first = geometry(buf), 0
+    if not g and isinstance(url, str) and RAWEXT.search(url):
+        *g, first = data_track(url) or (None,)
     if not g:
         return None, 'no-iso9660'
     disc = Disc(url, buf, *g)
     pvd = root = None; jol = None
-    for k in range(16, 40):
+    for k in range(first + 16 - 2 * bool(first), first + 40):
         vd = disc.read(k, 2048)
         if vd[1:6] != b'CD001':
+            if first and pvd is None and k < first + 20:
+                continue                                 # the track's own start may lie a sector or two off
             break
         if vd[0] == 1 and pvd is None:
             pvd = vd

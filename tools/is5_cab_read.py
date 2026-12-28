@@ -7,14 +7,17 @@ read-only, and can
   (1) list every file with its folder and size;
   (2) list the "orphans": files whose name occurs neither in Dispel.exe nor in any data table. Names that the
       program builds at run time (maps, numbered armour, faces) show up here too - judge the groups, not the lines;
-  (3) extract files, and turn .spr sprites into PNG (needs Pillow).
+  (3) extract files, and turn .spr sprites into PNG (needs Pillow);
+  (4) write a manifest: path, size, MD5 and the date the cabinet keeps for every file. The date is that of the
+      file on the maker's machine, so it tells what already existed when an earlier build was made.
 
     python is5_cab_read.py <image>                                   # summary per cabinet
     python is5_cab_read.py <image> --list "menu"                     # files whose folder or name matches
     python is5_cab_read.py <image> --orphans
     python is5_cab_read.py <image> --extract "^Menu/M" --out <dir> --png
+    python is5_cab_read.py <image> --manifest <file.tsv>
 """
-import argparse, os, re, struct, sys, zlib
+import argparse, hashlib, os, re, struct, sys, zlib
 sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 GEOMETRIES = ((2048, 0), (2352, 16), (2352, 24), (2448, 16), (2448, 24))
 NOT_TABLES = ('.spr', '.snf', '.map', '.gtl', '.btl', '.avi', '.bmp', '.img')
@@ -71,12 +74,14 @@ class Cab:
         table = desc + struct.unpack_from('<I', head, desc + 12)[0]
         dirs, count = struct.unpack_from('<I', head, desc + 28)[0], struct.unpack_from('<I', head, desc + 40)[0]
         offsets = struct.unpack_from('<%dI' % (dirs + count), head, table)
-        folders = [self.text(table + o) for o in offsets[:dirs]]; self.files = []
+        folders = [self.text(table + o) for o in offsets[:dirs]]; self.files = []; self.dates = []
         for o in offsets[dirs:]:
             name, folder, flags, full, packed = struct.unpack_from('<IIHII', head, table + o)
             start = struct.unpack_from('<I', head, table + o + 38)[0]; name = self.text(table + name)
             if name and folder < dirs:
                 self.files.append(((folders[folder].replace('\\', '/') + '/' + name).lstrip('/'), flags, full, packed, start))
+                day, clock = struct.unpack_from('<H2xH', head, table + o + 22)
+                self.dates.append('%04d-%02d-%02d %02d:%02d' % ((day >> 9) + 1980, day >> 5 & 15, day & 31, clock >> 11, clock >> 5 & 63))
 
     def read(self, start, length):
         return self.img.read(self.lba, start, min(length, self.size - start))
@@ -113,8 +118,9 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('image'); ap.add_argument('--list', metavar='REGEX'); ap.add_argument('--orphans', action='store_true')
     ap.add_argument('--extract', metavar='REGEX'); ap.add_argument('--out', default='cab_files'); ap.add_argument('--png', action='store_true')
+    ap.add_argument('--manifest', metavar='TSV', help='write path, size, date and MD5 of every file (some minutes)')
     ap.add_argument('--colour', choices=('555', '565'), help='pixel format for --png (default: 565 for DATA1S, 555 for DATA2F)')
-    a = ap.parse_args(); img = Img(a.image)
+    a = ap.parse_args(); img = Img(a.image); rows = []
     for path, lba, size in img.files():
         if not path.upper().endswith('/DATA1.CAB'):
             continue
@@ -145,6 +151,14 @@ def main():
                         for n, im in enumerate(sprite(data, sixteen)):
                             im.save('%s_%d.png' % (target[:-4], n))
                     print('extracted', target)
+        if a.manifest:
+            for f, date in zip(cab.files, cab.dates):
+                data = cab.get(f); assert len(data) == f[2], f[0]
+                rows.append((path.split('/')[0], f[0], str(f[2]), date, hashlib.md5(data).hexdigest()))
+    if a.manifest:
+        with open(a.manifest, 'w', encoding='utf-8', newline='\n') as out:
+            out.write('cabinet\tpath\tsize\tdate\tmd5\n' + ''.join('\t'.join(r) + '\n' for r in rows))
+        print('\n%d files written to %s' % (len(rows), a.manifest))
 
 
 if __name__ == '__main__':
